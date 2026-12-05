@@ -12,7 +12,7 @@ Uso en una terminal (equipo propio o servidor, con el repositorio clonado):
 Todo es reanudable: si se corta, vuelva a ejecutar lo mismo y seguirá donde quedó.
   - ERA5: una solicitud por celda de 0,25° (≈ 450 celdas para Ecuador con Galápagos). Las celdas de borde
     compartidas por dos provincias se descargan una sola vez (`trabajo/celdas_era5`).
-  - CORe: un año diario de Ecuador por vez (1 460 archivos de 6 h, solo 8 campos de cada uno).
+  - CORe: un año diario de Ecuador por vez (365 archivos diarios de NOAA, solo 9 campos de cada uno).
 """
 from __future__ import annotations
 
@@ -98,7 +98,7 @@ Generado el {dt.date.today().isoformat()} con `herramientas/reanalisis/preparar_
 {filas}
 
 - ERA5: series horarias por punto del Climate Data Store, día local UTC-5 (00–24 h), celdas de 0,25° que tocan la provincia.
-- CORe: NOAA/NCEP CPC, flujos de 6 h, día 06–06 UTC (01:00–01:00 hora local), recuadro de la provincia.
+- CORe: NOAA/NCEP CPC, archivo NODD, malla gaussiana nativa (~0,7°), medias diarias de NOAA, día 00–24 UTC (19:00–19:00 hora local), recuadro de la provincia.
 - Variables: tmed, tmax, tmin (°C), pr (mm/día; mm/mes en los mensuales), hr (%), q (g/kg), ps (hPa), u10, v10, ws (m/s).
 
 Uso: cuaderno común `CR01_descarga_reanalisis` con `MODO_DATOS = "release"` y la etiqueta `{etiqueta}`.

@@ -7,7 +7,7 @@ Un solo release de datos (etiqueta `ETIQUETA`, p. ej. `datos-v1`) con cinco arch
     era5_diario_<provincia>.nc     día local (UTC-5), 00–24 h, celdas de 0,25° que tocan la provincia
     era5_mensual_<provincia>.nc    medias mensuales de las diarias; pr en mm/mes
     era5_terreno_<provincia>.nc    altura del terreno del modelo (m), recuadro de la provincia
-    core_diario_<provincia>.nc     día 06–06 UTC (01:00–01:00 hora local), recuadro de la provincia
+    core_diario_<provincia>.nc     malla nativa ~0,7°, día 00–24 UTC (19:00–19:00 hora local), recuadro de la provincia
     core_mensual_<provincia>.nc    medias mensuales de las diarias; pr en mm/mes
     manifiesto.json                tamaño, suma SHA-256, periodo y versión de cada archivo
 
@@ -24,9 +24,9 @@ import shutil
 import urllib.request
 
 REPO = "crispaliz/cambio-climatico-espam"
-ETIQUETA = os.environ.get("CC_DATOS_TAG", "datos-v1")
+ETIQUETA = os.environ.get("CC_DATOS_TAG", "datos-v2")  # v2: CORe en malla nativa (~0,7°); v1 lo tenía a ~1,9°
 PRODUCTOS = [("era5", "diario"), ("era5", "mensual"), ("era5", "terreno"), ("core", "diario"), ("core", "mensual")]
-RESOLUCION = {"era5": 0.25, "core": 1.875}
+RESOLUCION = {"era5": 0.25, "core": 0.703125}  # CORe: malla gaussiana F128 (core.RESOLUCION)
 
 
 def nombre(fuente: str, frecuencia: str, slug_zona: str) -> str:

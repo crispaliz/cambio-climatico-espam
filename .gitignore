@@ -2,6 +2,7 @@
 *.nc
 *.grib
 *.grb
+*.grb2
 *.idx
 CC_datos/
 CC_Ambiental/
