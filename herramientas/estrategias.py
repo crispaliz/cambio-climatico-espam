@@ -129,13 +129,16 @@ def puntuar(ev: pd.DataFrame, pesos=PESOS) -> pd.Series:
 DESEMPATE = ["efectividad", "factibilidad", "mala_adaptacion"]
 
 
-def ordenar(ev: pd.DataFrame, columna: str = "puntaje", desempate=DESEMPATE) -> pd.DataFrame:
-    """Ordena por puntaje y, en empate, por los criterios de `desempate` (en ese orden).
+def ordenar(ev: pd.DataFrame, columna: str = "puntaje", desempate=None) -> pd.DataFrame:
+    """Ordena por puntaje y, en empate, por los criterios de `desempate` (por defecto: pertinencia, si está,
+    efectividad, factibilidad y mala adaptación).
 
     Agrega `rango` (los empatados en puntaje comparten el número) y `empata_con` (ids con el mismo puntaje),
     para que el empate se vea en la tabla en lugar de resolverse en silencio por el orden de las líneas.
     """
     ev = ev.copy()
+    if desempate is None:
+        desempate = (["pertinencia"] if "pertinencia" in ev else []) + DESEMPATE
     cols = [columna, *[c for c in desempate if c in ev]]
     ev = ev.sort_values(cols, ascending=False, kind="mergesort")
     ev["rango"] = ev[columna].rank(ascending=False, method="min").astype(int)
@@ -160,8 +163,64 @@ def diagnostico(ev: pd.DataFrame, corte: int = 6, columna: str = "puntaje") -> l
         fuera = ev.index[corte:][ev[columna].iloc[corte:] == ultimo].tolist()
         if fuera:
             avisos.append(f"Empate en el corte de la cartera (puntaje {ultimo:.2f}): entran {', '.join(dentro)} y queda fuera "
-                          f"{', '.join(fuera)} solo por el desempate ({', '.join(DESEMPATE)}). Revise esas calificaciones.")
+                          f"{', '.join(fuera)} solo por el desempate. Revise esas calificaciones.")
     grupos = ev[ev.duplicated(columna, keep=False)].groupby(columna).groups
     for v, ids in sorted(grupos.items(), reverse=True):
         avisos.append(f"Empatan con {v:.2f}: {', '.join(ids)}.")
     return avisos
+
+
+# ------------------------------------------------------------------ pertinencia al riesgo (RD2_03)
+W_PERTINENCIA = 0.20  # peso por defecto; los demás criterios se reparten el resto
+
+
+def pertinencia(cat: pd.DataFrame, riesgo_canton: pd.DataFrame, factores_criticos) -> pd.Series:
+    """Pertinencia (1–5) de cada medida de adaptación al riesgo del cantón, calculada de RD2_02.
+
+    Base: el riesgo R más alto entre las amenazas del cantón que atiende la medida (R ya va de 1 a 5, se
+    conserva con un decimal para no igualar riesgos distintos); 1 si no atiende ninguna amenaza evaluada.
+    +0,5 (hasta 5) si atiende un indicador crítico de la vulnerabilidad (sensibilidad 4–5 o capacidad 1–2). Las medidas de mitigación pura (M) no
+    reducen el riesgo local: su pertinencia no aplica (NaN) y se ordenan aparte.
+    `riesgo_canton`: filas de RD2_02 del cantón, con columnas `clave` (amenaza) y `R`.
+    """
+    r = riesgo_canton.groupby("clave")["R"].max().to_dict()
+    crit = set(factores_criticos)
+    out = {}
+    for i, fila in cat.iterrows():
+        if fila.tipo == "M":
+            out[i] = float("nan")
+            continue
+        rs = [r[a] for a in fila.amenazas if a in r]
+        base = min(5.0, max(1.0, float(max(rs)))) if rs else 1.0
+        out[i] = round(min(5.0, base + (0.5 if crit & set(fila.factores) else 0)), 1)
+    return pd.Series(out, name="pertinencia")
+
+
+def puntuar_pertinencia(ev: pd.DataFrame, pesos=PESOS, w_pert: float = W_PERTINENCIA) -> pd.Series:
+    """Puntaje 1–5: (1 − w_pert) · puntaje de los criterios del equipo + w_pert · pertinencia.
+
+    En las medidas sin pertinencia (mitigación pura) se usa solo el puntaje de los criterios.
+    """
+    base = puntuar(ev, pesos)
+    if "pertinencia" not in ev:
+        return base
+    p = ev["pertinencia"]
+    return base.where(p.isna(), (1 - w_pert) * base + w_pert * p)
+
+
+def cartera_riesgo(ev: pd.DataFrame, n: int = 6, min_mitigacion: int = 2) -> list[str]:
+    """Cartera: las mejores medidas de adaptación (A o MA) por puntaje y la mejor de mitigación pura (M).
+
+    `ev` ya ordenado con `ordenar`. Se garantizan al menos `min_mitigacion` medidas que mitigan (M o MA):
+    si faltan, la última de adaptación pura se cambia por la mejor MA que quedó fuera.
+    """
+    ad = [i for i in ev.index if ev.at[i, "tipo"] in ("A", "MA")]
+    mp = [i for i in ev.index if ev.at[i, "tipo"] == "M"]
+    cartera = ad[: n - (1 if mp else 0)] + mp[:1]
+    while sum(ev.at[i, "tipo"] in ("M", "MA") for i in cartera) < min_mitigacion:
+        fuera = [i for i in ad if i not in cartera and ev.at[i, "tipo"] == "MA"]
+        dentro = [i for i in cartera if ev.at[i, "tipo"] == "A"]
+        if not fuera or not dentro:
+            break
+        cartera[cartera.index(dentro[-1])] = fuera[0]
+    return ev.loc[cartera].index.tolist()  # en el orden del ranking

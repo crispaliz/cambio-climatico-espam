@@ -76,6 +76,7 @@ M14; 2; 4; 3; 3; 1; 5; 3; Compostaje de orgánicos, reduce metano del botadero y
 3. **Mala adaptación**: 5 quiere decir **riesgo bajo** de efectos no deseados. A02 tiene 2 porque canalizar sin espacio para el río traslada la inundación aguas abajo. Si el catálogo trae una alerta (como la de M11 sobre especies exóticas) y usted califica 4 o 5, el cuaderno le pide explicarlo: en el capítulo diga cómo se evita (en el ejemplo, «solo especies nativas»).
 4. **Alineación**: 5 si la medida aparece como prioridad en la Segunda NDC, el PLANACC o el PDOT del cantón; búsquela en esos documentos.
 5. **La justificación**, una frase con **un dato** de sus cuadernos o de una fuente. **Sin punto y coma**: el punto y coma separa las columnas.
+6. **Pertinencia al riesgo**: no la califica el equipo. El cuaderno la calcula de RD2_02 para cada medida A o MA: el riesgo R más alto entre las amenazas del cantón que atiende, más 0,5 si atiende un indicador crítico (máximo 5). Entra al puntaje con el peso `W_PERTINENCIA` (0,20 por defecto). Por eso una alerta temprana para la inundación de riesgo muy alto supera a una medida igual de bien calificada que atiende un riesgo medio. La mitigación pura (M) no tiene pertinencia y se ordena aparte.
 
 ## 5. Cómo leer cada salida
 
@@ -83,9 +84,9 @@ Los resultados de esta sección vienen del ejemplo ilustrativo de Chone.
 
 ### 5.1 Matriz y ranking (`RD2_03_matriz_*.png`, `RD2_03_evaluacion_*.csv`)
 
-**Qué muestra:** el puntaje ponderado de cada medida y su rango, con los pesos del equipo y con pesos iguales.
+**Qué muestra:** el puntaje de cada medida (criterios del equipo más la pertinencia al riesgo) y su rango, con los pesos del equipo y con pesos iguales. Las medidas A y MA van en una tabla y la mitigación pura en otra. La cartera toma las 5 mejores A o MA y la mejor M, con al menos 2 que mitiguen.
 
-> **Ejemplo.** Las primeras son A01 (alerta temprana, 4,00) y A12 (planes de contingencia y simulacros, 3,85): muy efectivas, baratas y factibles. Les siguen dos medidas MA, M11 (3,70) y M10 (3,60), con menos efectividad inmediata, pero con más cobeneficios y sinergia. La mitigación pura M14 quedó última (2,85): su efecto sobre el riesgo del cantón es casi nulo.
+> **Ejemplo** (puntajes ilustrativos). Las primeras son A01 (alerta temprana, 4,00) y A12 (planes de contingencia y simulacros, 3,85): muy efectivas, baratas y factibles. Les siguen dos medidas MA, M11 (3,70) y M10 (3,60), con menos efectividad inmediata, pero con más cobeneficios y sinergia. La mitigación pura M14 quedó última (2,85): su efecto sobre el riesgo del cantón es casi nulo.
 
 **Empates:** la columna `empata_con` muestra las medidas con el mismo puntaje. En empate decide la efectividad, luego la factibilidad y la mala adaptación; si el empate cae justo en el corte de la cartera, el cuaderno lo avisa: revise esas calificaciones antes de aceptar el orden.
 
