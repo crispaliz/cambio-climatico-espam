@@ -84,6 +84,14 @@ def sugerir(categorias_principales, amenazas_relevantes, factores_criticos) -> p
     return s
 
 
+VACIO = "_"  # marca de «sin calificar» en el bloque que imprime el cuaderno
+
+
+def linea_plantilla(id_: str, opcion: str, comentar: bool = False) -> str:
+    """Línea del bloque para copiar: los puntajes van vacíos («_») para que el estudiante los ponga todos."""
+    return f"{'# ' if comentar else ''}{id_}; " + "; ".join([VACIO] * len(CRITERIOS)) + f"; {opcion[:55]}: justifique aquí"
+
+
 def leer_evaluacion(texto: str) -> pd.DataFrame:
     """Lee el bloque «id; efectividad; costo; ...; justificación» que escribe el estudiante."""
     filas = []
@@ -93,14 +101,22 @@ def leer_evaluacion(texto: str) -> pd.DataFrame:
         p = [x.strip() for x in linea.split(";")]
         if len(p) < 1 + len(CRITERIOS):
             raise ValueError(f"Línea {n}: faltan columnas ({len(p)}); se esperan id, {len(CRITERIOS)} puntajes y una justificación")
+        crudos = p[1:1 + len(CRITERIOS)]
+        sin = [c for c, x in zip(CRITERIOS, crudos) if x in ("", VACIO)]
+        if sin:
+            raise ValueError(f"Línea {n} ({p[0]}): falta calificar {', '.join(sin)}. Cambie cada «{VACIO}» por un entero de 1 a 5.")
         try:
-            puntos = [int(x) for x in p[1:1 + len(CRITERIOS)]]
+            puntos = [int(x) for x in crudos]
         except ValueError:
-            raise ValueError(f"Línea {n}: los puntajes deben ser enteros de 1 a 5") from None
+            raise ValueError(f"Línea {n} ({p[0]}): los puntajes deben ser enteros de 1 a 5") from None
         if any(not 1 <= x <= 5 for x in puntos):
-            raise ValueError(f"Línea {n}: los puntajes van de 1 a 5")
+            raise ValueError(f"Línea {n} ({p[0]}): los puntajes van de 1 a 5")
         filas.append([p[0], *puntos, ";".join(p[1 + len(CRITERIOS):]).strip()])
-    return pd.DataFrame(filas, columns=["id", *CRITERIOS, "justificacion"]).set_index("id")
+    ev = pd.DataFrame(filas, columns=["id", *CRITERIOS, "justificacion"]).set_index("id")
+    rep = ev.index[ev.index.duplicated()].unique().tolist()
+    if rep:
+        raise ValueError(f"Medidas repetidas en la evaluación: {', '.join(rep)}. Deje una línea por medida.")
+    return ev
 
 
 def puntuar(ev: pd.DataFrame, pesos=PESOS) -> pd.Series:
@@ -108,3 +124,44 @@ def puntuar(ev: pd.DataFrame, pesos=PESOS) -> pd.Series:
     if abs(w.sum() - 1) > 1e-6:
         raise ValueError(f"Los pesos suman {w.sum():.2f}; deben sumar 1")
     return (ev[list(w.index)] * w).sum(axis=1)
+
+
+DESEMPATE = ["efectividad", "factibilidad", "mala_adaptacion"]
+
+
+def ordenar(ev: pd.DataFrame, columna: str = "puntaje", desempate=DESEMPATE) -> pd.DataFrame:
+    """Ordena por puntaje y, en empate, por los criterios de `desempate` (en ese orden).
+
+    Agrega `rango` (los empatados en puntaje comparten el número) y `empata_con` (ids con el mismo puntaje),
+    para que el empate se vea en la tabla en lugar de resolverse en silencio por el orden de las líneas.
+    """
+    ev = ev.copy()
+    cols = [columna, *[c for c in desempate if c in ev]]
+    ev = ev.sort_values(cols, ascending=False, kind="mergesort")
+    ev["rango"] = ev[columna].rank(ascending=False, method="min").astype(int)
+    ev["empata_con"] = [", ".join(j for j in ev.index[ev[columna] == v] if j != i) for i, v in ev[columna].items()]
+    return ev
+
+
+def diagnostico(ev: pd.DataFrame, corte: int = 6, columna: str = "puntaje") -> list[str]:
+    """Avisos de una evaluación que no permite priorizar: criterios sin variación, muchos 3 y empates en el corte."""
+    avisos = []
+    crit = [c for c in CRITERIOS if c in ev]
+    planos = [c for c in crit if ev[c].nunique() == 1 and len(ev) > 1]
+    if planos:
+        avisos.append(f"Estos criterios tienen el mismo valor en todas las medidas y no ayudan a priorizar: {', '.join(planos)}.")
+    tres = float((ev[crit] == 3).to_numpy().mean()) if crit else 0
+    if tres >= 0.5:
+        avisos.append(f"El {100 * tres:.0f} % de las calificaciones es 3: con tantas notas intermedias el ranking casi no discrimina. "
+                      "Use todo el rango 1–5 cuando el dato lo respalde.")
+    if len(ev) > corte:
+        ultimo = ev[columna].iloc[corte - 1]
+        dentro = ev.index[:corte][ev[columna].iloc[:corte] == ultimo].tolist()
+        fuera = ev.index[corte:][ev[columna].iloc[corte:] == ultimo].tolist()
+        if fuera:
+            avisos.append(f"Empate en el corte de la cartera (puntaje {ultimo:.2f}): entran {', '.join(dentro)} y queda fuera "
+                          f"{', '.join(fuera)} solo por el desempate ({', '.join(DESEMPATE)}). Revise esas calificaciones.")
+    grupos = ev[ev.duplicated(columna, keep=False)].groupby(columna).groups
+    for v, ids in sorted(grupos.items(), reverse=True):
+        avisos.append(f"Empatan con {v:.2f}: {', '.join(ids)}.")
+    return avisos

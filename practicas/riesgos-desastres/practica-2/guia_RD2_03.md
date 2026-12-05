@@ -47,7 +47,7 @@ Algunas medidas hacen las dos cosas (**MA**): restaurar riberas reduce la erosi�
 | **3. Punto de partida** | Lee el riesgo del cantón y sus indicadores críticos (◀) | Tabla de riesgo e indicadores | — |
 | **4. Mitigación y adaptación** | Lee la tabla | Tabla de alcance | — |
 | **5. Medidas sugeridas** | Lee las sugerencias y el catálogo de mitigación pura; **copia el bloque** impreso al final | Dos tablas y un bloque de texto | — |
-| **6. Evaluación** | Ajusta los pesos (o deja los propuestos) y **escribe por qué**; pega el bloque en `EVALUACION`, deja entre 6 y 10 medidas, quita el `#` de al menos una M y califica | — | Vea el ejemplo de la sección 4 de esta guía |
+| **6. Evaluación** | Ajusta los pesos (o deja los propuestos) y **escribe por qué**; pega el bloque en `EVALUACION`, deja entre 6 y 10 medidas, quita el `#` de al menos una M y **cambia cada `_` por un entero de 1 a 5** (el bloque sale sin notas a propósito) | — | Vea el ejemplo de la sección 4 de esta guía |
 | **7. Matriz** | Ejecuta | Tabla con puntajes, robustez y «Revise antes de entregar» | Atienda cada aviso o explíquelo en el capítulo |
 | **8. Figuras** | Ejecuta | Matriz de colores y gráfico efectividad–factibilidad | — |
 | **9. Marco normativo** | Revisa la prioridad de Sendai y el actor; corrige el actor si lo sabe (`id; actor`) | Tabla del marco normativo | — |
@@ -86,6 +86,8 @@ Los resultados de esta sección vienen del ejemplo ilustrativo de Chone.
 **Qué muestra:** el puntaje ponderado de cada medida y su rango, con los pesos del equipo y con pesos iguales.
 
 > **Ejemplo.** Las primeras son A01 (alerta temprana, 4,00) y A12 (planes de contingencia y simulacros, 3,85): muy efectivas, baratas y factibles. Les siguen dos medidas MA, M11 (3,70) y M10 (3,60), con menos efectividad inmediata, pero con más cobeneficios y sinergia. La mitigación pura M14 quedó última (2,85): su efecto sobre el riesgo del cantón es casi nulo.
+
+**Empates:** la columna `empata_con` muestra las medidas con el mismo puntaje. En empate decide la efectividad, luego la factibilidad y la mala adaptación; si el empate cae justo en el corte de la cartera, el cuaderno lo avisa: revise esas calificaciones antes de aceptar el orden.
 
 **Robustez:** si 4 o 5 de las 5 primeras se mantienen con pesos iguales, el ranking no depende de los pesos que eligió. Si cambia mucho, explique qué criterio lo mueve.
 
@@ -132,10 +134,13 @@ Los resultados de esta sección vienen del ejemplo ilustrativo de Chone.
 | Problema | Solución |
 |---|---|
 | «Línea n: faltan columnas» | Faltan puntajes o puso un punto y coma de más o de menos. Deben ser 9 campos: id, 7 puntajes y la justificación |
+| «Falta calificar …» | Quedó algún `_` en la línea: cámbielo por su calificación |
 | «Los puntajes deben ser enteros de 1 a 5» | Escribió 3,5 o 0. Use enteros de 1 a 5 |
 | «Ids que no están en el catálogo» | Escribió mal el id (por ejemplo, `A1` en vez de `A01`) o dejó el `#` delante del id |
 | «No evaluó ninguna medida de mitigación pura» | Quite el `#` de una línea M del bloque y califíquela |
 | «EVALUACIÓN POR DEFECTO» en el título de la figura | La celda `EVALUACION` está vacía o solo tiene comentarios. No es válida para entregar |
+| «El … % de las calificaciones es 3» o «Estos criterios tienen el mismo valor en todas las medidas» | Con notas intermedias en todo el ranking no discrimina. Use el rango 1–5 según los datos de RD2_01 y RD2_02 (por ejemplo, efectividad 5 para la medida que atiende la amenaza de riesgo más alto) |
+| «Empate en el corte de la cartera» | Dos medidas con el mismo puntaje quedan dentro y fuera solo por el desempate. Revise sus calificaciones o justifique la elección en el capítulo |
 | La cartera no tiene la medida que el equipo quería | La cartera la arma el puntaje. Si el equipo cree que debería estar, revise sus calificaciones o discútalo en el capítulo |
 
 ## 8. Lista de verificación
