@@ -1,10 +1,16 @@
 {
-  "etiqueta": "datos-v1",
-  "periodo": [1981, 2024],
-  "fuentes": ["era5", "core"],
+  "etiqueta": "datos-v2",
+  "periodo": [
+    1981,
+    2024
+  ],
+  "fuentes": [
+    "core"
+  ],
   "provincias": "todas",
   "inicio_dia": 0,
   "hilos_core": 2,
   "reemplazar": false,
-  "nota": "Al cambiar y subir este archivo, GitHub Actions regenera y publica el release (.github/workflows/datos-release.yml)."
+  "nota": "datos-v2: CORe en su malla nativa (~0,7°, archivos diarios de NOAA en NODD) y ERA5 copiado de datos-v1 sin volver al CDS. Al cambiar y subir este archivo, GitHub Actions regenera y publica el release (.github/workflows/datos-release.yml).",
+  "era5_desde": "datos-v1"
 }

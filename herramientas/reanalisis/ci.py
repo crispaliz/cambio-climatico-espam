@@ -95,12 +95,43 @@ def core_provincias(c, entrada, salida) -> list[pathlib.Path]:
     return release.por_provincia("core", anuales, salida, mensual=core.mensual_desde_diario, provincias=provs)
 
 
+def limites_slug(nombre: str) -> str:
+    from herramientas import limites
+    return limites.slug(nombre)
+
+
+def traer_era5(etiqueta: str, destino) -> list[pathlib.Path]:
+    """Copia los archivos era5_* de un release anterior (cuando solo se regenera CORe, sin volver al CDS)."""
+    import urllib.request
+
+    from herramientas.reanalisis import release
+
+    destino = pathlib.Path(destino)
+    destino.mkdir(parents=True, exist_ok=True)
+    req = urllib.request.Request(f"https://api.github.com/repos/{os.environ.get('GITHUB_REPOSITORY', release.REPO)}/releases/tags/{etiqueta}",
+                                 headers={"Accept": "application/vnd.github+json",
+                                          **({"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"} if os.environ.get("GITHUB_TOKEN") else {})})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        assets = [a for a in json.load(r)["assets"] if a["name"].startswith("era5_") and a["name"].endswith(".nc")]
+    hechos = []
+    for a in assets:
+        f = destino / a["name"]
+        if not (f.exists() and f.stat().st_size == a["size"]):
+            urllib.request.urlretrieve(a["browser_download_url"], f)
+        hechos.append(f)
+    print(f"ERA5 reutilizado de {etiqueta}: {len(hechos)} archivos ({sum(f.stat().st_size for f in hechos) / 1e6:.0f} MB)")
+    return hechos
+
+
 def publicar(c, entrada, simular: bool = False) -> dict:
     from herramientas import publicar as P
     from herramientas.reanalisis import preparar_releases as PR
     from herramientas.reanalisis import release
 
     entrada = pathlib.Path(entrada)
+    origen_era5 = c.get("era5_desde")
+    if origen_era5 and "era5" not in c["fuentes"]:
+        traer_era5(origen_era5, entrada)
     archivos = sorted(f for f in entrada.rglob("*.nc") if not f.name.startswith("core_ecuador_"))
     if not archivos:
         sys.exit("No hay archivos para publicar.")
@@ -108,7 +139,9 @@ def publicar(c, entrada, simular: bool = False) -> dict:
     man = P.manifiesto(archivos, destino, {"etiqueta": c["etiqueta"], "periodo": c["periodo"],
                                            "fecha": dt.date.today().isoformat(),
                                            "generado_por": "GitHub Actions, .github/workflows/datos-release.yml"})
-    esperados = {release.nombre(f, fr, p["slug"]) for p in plan(c)["provincias"] for f, fr in release.PRODUCTOS if f == "era5"}
+    provs_era5 = plan(c)["provincias"] or ([{"slug": limites_slug(n)} for n in PR.lista_provincias(c["provincias"])]
+                                           if origen_era5 else [])
+    esperados = {release.nombre(f, fr, p["slug"]) for p in provs_era5 for f, fr in release.PRODUCTOS if f == "era5"}
     if c["provincias"] in ("todas", ["todas"]) and "core" in c["fuentes"]:
         from herramientas import limites
         esperados |= {release.nombre("core", fr, limites.slug(n)) for n in PR.lista_provincias("todas") for fr in ("diario", "mensual")}

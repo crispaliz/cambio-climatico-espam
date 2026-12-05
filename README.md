@@ -35,7 +35,7 @@ Los datos grandes (reanálisis, salidas de modelos) no se guardan en el reposito
 | | Opción A: `MODO_DATOS = "propio"` | Opción B: `MODO_DATOS = "release"` (predeterminada) |
 |---|---|---|
 | Quién descarga | Cada estudiante, con su cuenta del CDS, en su Colab | El docente, una vez, para todas las provincias |
-| Dónde | Su Drive, solo su zona | Release `datos-v1` del repositorio; el estudiante trae su provincia y la recorta |
+| Dónde | Su Drive, solo su zona | Release `datos-v2` del repositorio; el estudiante trae su provincia y la recorta |
 | ERA5 | Diario y mensual (series por punto, una solicitud por celda) | Diario y mensual |
 | CORe | Diario y mensual (o solo mensual, más rápido) | Diario y mensual |
 

@@ -24,7 +24,7 @@ import shutil
 import urllib.request
 
 REPO = "crispaliz/cambio-climatico-espam"
-ETIQUETA = os.environ.get("CC_DATOS_TAG", "datos-v1")
+ETIQUETA = os.environ.get("CC_DATOS_TAG", "datos-v2")  # v2: CORe en malla nativa (~0,7°); v1 lo tenía a ~1,9°
 PRODUCTOS = [("era5", "diario"), ("era5", "mensual"), ("era5", "terreno"), ("core", "diario"), ("core", "mensual")]
 RESOLUCION = {"era5": 0.25, "core": 0.703125}  # CORe: malla gaussiana F128 (core.RESOLUCION)
 

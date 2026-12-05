@@ -67,11 +67,12 @@ En ERA5, la precipitación de cada hora es la acumulada en la hora que termina e
 
 ## Release de datos con GitHub Actions
 
-`.github/workflows/datos-release.yml` prepara y publica el release `datos-v1` sin Colab ni token personal de GitHub:
+`.github/workflows/datos-release.yml` prepara y publica el release de datos (`datos-v2` desde dic. 2026) sin Colab ni token personal de GitHub:
 
 1. Una sola vez: *Settings › Secrets and variables › Actions › New repository secret*, nombre `CDSAPI_KEY`, valor: el API Token del Climate Data Store del docente (con las licencias de ERA5 aceptadas).
 2. Parámetros en `datos/release.json` (etiqueta, periodo, fuentes, provincias). Al subir un cambio de ese archivo, el flujo se ejecuta solo; también se puede lanzar desde *Actions › Release de datos › Run workflow*.
 3. Trabajos: `plan` → `era5` (24 provincias, 4 a la vez) y `core-anio` (44 años, 6 a la vez) → `core-provincias` → `publicar`. Duración aproximada: unas 4 a 8 horas, casi todo ERA5 (CORe: unos minutos por año).
-4. Si algún trabajo falla, *Re-run failed jobs* repite solo esos y vuelve a publicar; los archivos ya publicados con el mismo tamaño no se suben de nuevo.
+4. Para regenerar solo CORe sin volver a pedir ERA5 al CDS: `"fuentes": ["core"]` y `"era5_desde": "datos-v1"` (copia los `era5_*` de ese release). Así se generó `datos-v2`. El repositorio es público: los minutos de Actions no se cobran.
+5. Si algún trabajo falla, *Re-run failed jobs* repite solo esos y vuelve a publicar; los archivos ya publicados con el mismo tamaño no se suben de nuevo.
 
 El código es `herramientas/reanalisis/ci.py`, que llama a las mismas funciones que `preparar_releases.py` y que la opción A de los estudiantes.
