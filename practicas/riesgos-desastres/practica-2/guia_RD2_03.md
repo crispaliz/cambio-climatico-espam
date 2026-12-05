@@ -43,11 +43,11 @@ Algunas medidas hacen las dos cosas (**MA**): restaurar riberas reduce la erosi�
 | Sección | Qué hace usted | Qué debe ver | Si algo sale mal |
 |---|---|---|---|
 | **1. Datos** | Nombres, provincia y `CANTON_FOCO` **vacío** (usa el cantón crítico de `RD2_02`) | «Equipo: …» | Escriba otro cantón solo si lo justifica en el capítulo |
-| **2. Entorno** | Ejecuta | «Cantón de trabajo: …» | «RD2_02 está marcado como PROVISIONAL»: complete la planilla de vulnerabilidad |
+| **2. Entorno** | Ejecuta | «Cantón de trabajo: …» | «RD2_02 está marcado como PROVISIONAL» (el cuaderno se detiene): complete la planilla de vulnerabilidad y vuelva a ejecutar RD2_02. Para probar en clase, `MODO_ENSAYO` |
 | **3. Punto de partida** | Lee el riesgo del cantón y sus indicadores críticos (◀) | Tabla de riesgo e indicadores | — |
 | **4. Mitigación y adaptación** | Lee la tabla | Tabla de alcance | — |
 | **5. Medidas sugeridas** | Lee las sugerencias y el catálogo de mitigación pura; **copia el bloque** impreso al final | Dos tablas y un bloque de texto | — |
-| **6. Evaluación** | Ajusta los pesos (o deja los propuestos) y **escribe por qué**; pega el bloque en `EVALUACION`, deja entre 6 y 10 medidas, quita el `#` de al menos una M y califica | — | Vea el ejemplo de la sección 4 de esta guía |
+| **6. Evaluación** | Ajusta los pesos (o deja los propuestos) y **escribe por qué**; pega el bloque en `EVALUACION`, deja entre 6 y 10 medidas, quita el `#` de al menos una M y **cambia cada `_` por un entero de 1 a 5** (el bloque sale sin notas a propósito) | — | Vea el ejemplo de la sección 4 de esta guía |
 | **7. Matriz** | Ejecuta | Tabla con puntajes, robustez y «Revise antes de entregar» | Atienda cada aviso o explíquelo en el capítulo |
 | **8. Figuras** | Ejecuta | Matriz de colores y gráfico efectividad–factibilidad | — |
 | **9. Marco normativo** | Revisa la prioridad de Sendai y el actor; corrige el actor si lo sabe (`id; actor`) | Tabla del marco normativo | — |
@@ -76,6 +76,7 @@ M14; 2; 4; 3; 3; 1; 5; 3; Compostaje de orgánicos, reduce metano del botadero y
 3. **Mala adaptación**: 5 quiere decir **riesgo bajo** de efectos no deseados. A02 tiene 2 porque canalizar sin espacio para el río traslada la inundación aguas abajo. Si el catálogo trae una alerta (como la de M11 sobre especies exóticas) y usted califica 4 o 5, el cuaderno le pide explicarlo: en el capítulo diga cómo se evita (en el ejemplo, «solo especies nativas»).
 4. **Alineación**: 5 si la medida aparece como prioridad en la Segunda NDC, el PLANACC o el PDOT del cantón; búsquela en esos documentos.
 5. **La justificación**, una frase con **un dato** de sus cuadernos o de una fuente. **Sin punto y coma**: el punto y coma separa las columnas.
+6. **Pertinencia al riesgo**: no la califica el equipo. El cuaderno la calcula de RD2_02 para cada medida A o MA: el riesgo R más alto entre las amenazas del cantón que atiende, más 0,5 si atiende un indicador crítico (máximo 5). Entra al puntaje con el peso `W_PERTINENCIA` (0,20 por defecto). Por eso una alerta temprana para la inundación de riesgo muy alto supera a una medida igual de bien calificada que atiende un riesgo medio. La mitigación pura (M) no tiene pertinencia y se ordena aparte.
 
 ## 5. Cómo leer cada salida
 
@@ -83,9 +84,11 @@ Los resultados de esta sección vienen del ejemplo ilustrativo de Chone.
 
 ### 5.1 Matriz y ranking (`RD2_03_matriz_*.png`, `RD2_03_evaluacion_*.csv`)
 
-**Qué muestra:** el puntaje ponderado de cada medida y su rango, con los pesos del equipo y con pesos iguales.
+**Qué muestra:** el puntaje de cada medida (criterios del equipo más la pertinencia al riesgo) y su rango, con los pesos del equipo y con pesos iguales. Las medidas A y MA van en una tabla y la mitigación pura en otra. La cartera toma las 5 mejores A o MA y la mejor M, con al menos 2 que mitiguen.
 
-> **Ejemplo.** Las primeras son A01 (alerta temprana, 4,00) y A12 (planes de contingencia y simulacros, 3,85): muy efectivas, baratas y factibles. Les siguen dos medidas MA, M11 (3,70) y M10 (3,60), con menos efectividad inmediata, pero con más cobeneficios y sinergia. La mitigación pura M14 quedó última (2,85): su efecto sobre el riesgo del cantón es casi nulo.
+> **Ejemplo** (puntajes ilustrativos). Las primeras son A01 (alerta temprana, 4,00) y A12 (planes de contingencia y simulacros, 3,85): muy efectivas, baratas y factibles. Les siguen dos medidas MA, M11 (3,70) y M10 (3,60), con menos efectividad inmediata, pero con más cobeneficios y sinergia. La mitigación pura M14 quedó última (2,85): su efecto sobre el riesgo del cantón es casi nulo.
+
+**Empates:** la columna `empata_con` muestra las medidas con el mismo puntaje. En empate decide la efectividad, luego la factibilidad y la mala adaptación; si el empate cae justo en el corte de la cartera, el cuaderno lo avisa: revise esas calificaciones antes de aceptar el orden.
 
 **Robustez:** si 4 o 5 de las 5 primeras se mantienen con pesos iguales, el ranking no depende de los pesos que eligió. Si cambia mucho, explique qué criterio lo mueve.
 
@@ -132,10 +135,13 @@ Los resultados de esta sección vienen del ejemplo ilustrativo de Chone.
 | Problema | Solución |
 |---|---|
 | «Línea n: faltan columnas» | Faltan puntajes o puso un punto y coma de más o de menos. Deben ser 9 campos: id, 7 puntajes y la justificación |
+| «Falta calificar …» | Quedó algún `_` en la línea: cámbielo por su calificación |
 | «Los puntajes deben ser enteros de 1 a 5» | Escribió 3,5 o 0. Use enteros de 1 a 5 |
 | «Ids que no están en el catálogo» | Escribió mal el id (por ejemplo, `A1` en vez de `A01`) o dejó el `#` delante del id |
 | «No evaluó ninguna medida de mitigación pura» | Quite el `#` de una línea M del bloque y califíquela |
 | «EVALUACIÓN POR DEFECTO» en el título de la figura | La celda `EVALUACION` está vacía o solo tiene comentarios. No es válida para entregar |
+| «El … % de las calificaciones es 3» o «Estos criterios tienen el mismo valor en todas las medidas» | Con notas intermedias en todo el ranking no discrimina. Use el rango 1–5 según los datos de RD2_01 y RD2_02 (por ejemplo, efectividad 5 para la medida que atiende la amenaza de riesgo más alto) |
+| «Empate en el corte de la cartera» | Dos medidas con el mismo puntaje quedan dentro y fuera solo por el desempate. Revise sus calificaciones o justifique la elección en el capítulo |
 | La cartera no tiene la medida que el equipo quería | La cartera la arma el puntaje. Si el equipo cree que debería estar, revise sus calificaciones o discútalo en el capítulo |
 
 ## 8. Lista de verificación

@@ -180,6 +180,35 @@ def leer_calificaciones(p: pd.DataFrame, cantones) -> tuple[pd.DataFrame, list, 
     return p, avisos, provisional
 
 
+def revisar_planilla(p: pd.DataFrame, ruta, ensayo: bool = False) -> None:
+    """Detiene el cuaderno si la planilla no tiene NINGUNA calificación (salvo en modo ensayo).
+
+    Con la planilla vacía, todas las calificaciones pasarían a 3: V = 3 en todos los cantones, ningún
+    indicador crítico y un riesgo que solo depende de A y E. Eso no permite priorizar medidas en RD2_03.
+    Busca además una copia en formato de Google Sheets junto a la planilla (en Drive aparece como .gsheet),
+    que es lo que pasa si se abrió el .xlsx con «Guardar como Hojas de cálculo de Google».
+    """
+    import pathlib
+
+    valores = p["valor"].map(_num)
+    if valores.notna().any():
+        return
+    ruta = pathlib.Path(ruta)
+    copias = sorted(x.name for x in ruta.parent.glob("*.gsheet") if "vulnerabilidad" in x.name.lower())
+    msj = (f"La planilla {ruta.name} no tiene ninguna calificación en la columna «valor». Con ella vacía, todos los "
+           "indicadores valdrían 3, la vulnerabilidad sería igual (3,0) en todos los cantones y RD2_03 no podría priorizar.")
+    if copias:
+        msj += (f"\nEn la carpeta hay una copia en Google Sheets ({', '.join(copias)}): el cuaderno no lee ese formato. "
+                "Ábrala y use Archivo › Descargar › Microsoft Excel (.xlsx), y suba el archivo con el nombre exacto "
+                f"{ruta.name} a la misma carpeta, reemplazando el original.")
+    else:
+        msj += "\nLlene la planilla (sección 6), guárdela con el mismo nombre y vuelva a ejecutar desde la sección 7."
+    if ensayo:
+        print("⚠ MODO_ENSAYO: " + msj.split("\n")[0] + " Se sigue con 3 solo para probar el flujo.")
+        return
+    raise ValueError(msj + "\nSolo para probar el flujo en clase: marque MODO_ENSAYO en la celda 1.")
+
+
 def vulnerabilidad(cal: pd.DataFrame) -> pd.DataFrame:
     """S, CA y V por cantón, con el indicador de sensibilidad más alto y el de capacidad más bajo."""
     filas = []
