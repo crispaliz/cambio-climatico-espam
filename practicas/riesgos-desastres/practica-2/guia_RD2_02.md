@@ -140,6 +140,7 @@ Guarda el cantón y la amenaza críticos, los indicadores críticos y si el resu
 | Problema | Solución |
 |---|---|
 | «Valores fuera de 1–5 en la planilla» | Revise la fila que indica el mensaje: escribió un porcentaje en `valor`. El porcentaje va en `dato_encontrado`; en `valor`, la calificación de 1 a 5 |
+| «La planilla … no tiene ninguna calificación» (el cuaderno se detiene) | La planilla está vacía o la llenó en una copia de Google Sheets. Llénela, o descargue la copia como Excel con el nombre exacto, y vuelva a ejecutar desde la sección 7. `MODO_ENSAYO` (celda 1) deja seguir con 3 solo para probar en clase |
 | Todo sale PROVISIONAL aunque llené la planilla | Guardó la planilla con otro nombre o en otra carpeta. Debe llamarse exactamente `RD2_02_vulnerabilidad_<provincia>.xlsx` |
 | Edité en Google Sheets y el cuaderno no ve los cambios | Sheets crea una copia en otro formato. Use **Archivo › Descargar › Microsoft Excel** y suba el archivo a la misma carpeta, reemplazando el original |
 | «La planilla no tiene filas para…» | Volvió a ejecutar `RD2_01` y cambiaron los cantones prioritarios. Ejecute la sección 6: el cuaderno agrega las filas que faltan sin borrar las suyas |

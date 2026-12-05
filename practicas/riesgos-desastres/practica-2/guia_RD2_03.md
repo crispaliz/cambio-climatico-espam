@@ -43,7 +43,7 @@ Algunas medidas hacen las dos cosas (**MA**): restaurar riberas reduce la erosi�
 | Sección | Qué hace usted | Qué debe ver | Si algo sale mal |
 |---|---|---|---|
 | **1. Datos** | Nombres, provincia y `CANTON_FOCO` **vacío** (usa el cantón crítico de `RD2_02`) | «Equipo: …» | Escriba otro cantón solo si lo justifica en el capítulo |
-| **2. Entorno** | Ejecuta | «Cantón de trabajo: …» | «RD2_02 está marcado como PROVISIONAL»: complete la planilla de vulnerabilidad |
+| **2. Entorno** | Ejecuta | «Cantón de trabajo: …» | «RD2_02 está marcado como PROVISIONAL» (el cuaderno se detiene): complete la planilla de vulnerabilidad y vuelva a ejecutar RD2_02. Para probar en clase, `MODO_ENSAYO` |
 | **3. Punto de partida** | Lee el riesgo del cantón y sus indicadores críticos (◀) | Tabla de riesgo e indicadores | — |
 | **4. Mitigación y adaptación** | Lee la tabla | Tabla de alcance | — |
 | **5. Medidas sugeridas** | Lee las sugerencias y el catálogo de mitigación pura; **copia el bloque** impreso al final | Dos tablas y un bloque de texto | — |
