@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulador de balance de energía · Cambio Climático ESPAM MFL</title>
+<style>
+  :root { --azul:#1d3557; --verde:#2a9d8f; --naranja:#e76f51; --gris:#6b7280; --fondo:#f7f8fa; --borde:#d8dde3; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color:#1f2937; background:var(--fondo); line-height:1.45; }
+  header { background:var(--azul); color:#fff; padding:14px 22px; }
+  header h1 { margin:0; font-size:1.35rem; }
+  header p { margin:4px 0 0; font-size:.9rem; opacity:.9; }
+  main { max-width:1200px; margin:0 auto; padding:16px; display:grid; grid-template-columns: 340px 1fr; gap:16px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  section, aside { background:#fff; border:1px solid var(--borde); border-radius:8px; padding:14px 16px; }
+  h2 { font-size:1.05rem; margin:0 0 8px; color:var(--azul); }
+  h3 { font-size:.95rem; margin:14px 0 6px; color:var(--azul); }
+  label { display:block; font-weight:600; font-size:.9rem; margin-top:12px; }
+  .ayuda { font-size:.8rem; color:var(--gris); margin:2px 0 4px; }
+  .fila { display:flex; gap:8px; align-items:center; }
+  .fila input[type=range] { flex:1; }
+  input[type=number] { width:90px; padding:4px; border:1px solid var(--borde); border-radius:4px; font-size:.9rem; }
+  input[type=text], select, textarea { width:100%; padding:5px; border:1px solid var(--borde); border-radius:4px; font-size:.9rem; font-family:inherit; }
+  button { cursor:pointer; border:0; border-radius:5px; padding:7px 11px; font-size:.85rem; font-weight:600; }
+  .principal { background:var(--verde); color:#fff; }
+  .secundario { background:#e8eef4; color:var(--azul); }
+  .peligro { background:#fbe3dc; color:#9b2c12; }
+  .presets { display:flex; flex-wrap:wrap; gap:5px; }
+  .presets button { padding:4px 7px; font-size:.78rem; background:#e8eef4; color:var(--azul); }
+  .tarjetas { display:grid; grid-template-columns: repeat(auto-fit, minmax(150px,1fr)); gap:8px; }
+  .tarjeta { border:1px solid var(--borde); border-radius:6px; padding:8px 10px; background:#fbfcfd; }
+  .tarjeta .t { font-size:.75rem; color:var(--gris); }
+  .tarjeta .v { font-size:1.25rem; font-weight:700; color:var(--azul); }
+  .tarjeta .u { font-size:.75rem; color:var(--gris); }
+  .pasos { font-family: ui-monospace, Consolas, monospace; font-size:.8rem; background:#f3f5f8; border-radius:6px; padding:8px 10px; white-space:pre-wrap; }
+  table { border-collapse:collapse; width:100%; font-size:.78rem; }
+  th, td { border:1px solid var(--borde); padding:3px 5px; text-align:right; }
+  th { background:#eef2f6; color:var(--azul); }
+  td.txt, th.txt { text-align:left; }
+  .grafica { width:100%; height:auto; }
+  .aviso { background:#fff6e5; border-left:4px solid #f4a261; padding:8px 10px; font-size:.85rem; border-radius:4px; }
+  .ecuacion { font-family: Cambria, "Times New Roman", serif; font-size:1rem; text-align:center; margin:8px 0; }
+  .leyenda-ec { display:grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap:4px 14px; font-size:.82rem; }
+  .botones { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+  details { margin-top:8px; }
+  summary { cursor:pointer; font-weight:600; color:var(--azul); }
+  footer { max-width:1200px; margin:0 auto 20px; padding:0 16px; font-size:.75rem; color:var(--gris); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Simulador de balance de energía de la Tierra</h1>
+  <p>Cambio Climático · ESPAM MFL · Práctica 3, paso 1 · Material CC-COM-P3-SIM · Versión 1.0 · diciembre de 2026 · Funciona sin internet: todo ocurre en este archivo.</p>
+</header>
+
+<main>
+<aside>
+  <h2>1. Elija las condiciones</h2>
+  <p class="ayuda">Cada simulación empieza en el clima <b>preindustrial</b> en equilibrio (14 °C, 280 ppm, albedo 0,30) y muestra cómo cambia la temperatura cuando usted cambia el CO₂ o el albedo.</p>
+
+  <label>Experimentos de la guía</label>
+  <p class="ayuda">Un clic llena los controles con los valores del experimento (y pone océano = 50 m y 100 años, igual que el cuaderno). Después pulse «Simular».</p>
+  <div class="presets" id="presets"></div>
+
+  <label for="nombre">Nombre del experimento</label>
+  <input type="text" id="nombre" value="Mi experimento">
+
+  <label for="co2">Concentración de CO₂ (ppm)</label>
+  <p class="ayuda">280 = preindustrial · ≈ 423 = año 2024 · 560 = el doble del preindustrial.</p>
+  <div class="fila"><input type="range" id="co2r" min="180" max="1200" step="1" value="560"><input type="number" id="co2" min="180" max="1200" step="1" value="560"></div>
+
+  <label for="alb">Albedo planetario (fracción de la luz solar que la Tierra refleja)</label>
+  <p class="ayuda">0,30 = valor actual. Más hielo, nubes bajas o aerosoles lo suben; menos hielo lo baja. Es el promedio de <b>todo el planeta</b>, no el de un lugar.</p>
+  <div class="fila"><input type="range" id="albr" min="0.25" max="0.35" step="0.001" value="0.30"><input type="number" id="alb" min="0.25" max="0.35" step="0.001" value="0.30"></div>
+
+  <label for="ecs">Sensibilidad climática (retroalimentaciones)</label>
+  <p class="ayuda">Cuánto se calienta la Tierra en equilibrio si se duplica el CO₂. El IPCC (AR6) da 3 °C como mejor estimación y 2,5–4 °C como rango probable.</p>
+  <select id="ecs">
+    <option value="planck">Solo Planck: sin retroalimentaciones (≈ 1,1 °C)</option>
+    <option value="2.5">Baja: 2,5 °C (límite inferior del rango probable)</option>
+    <option value="3" selected>Central: 3 °C (mejor estimación del AR6)</option>
+    <option value="4">Alta: 4 °C (límite superior del rango probable)</option>
+  </select>
+
+  <label for="h">Profundidad del océano que se calienta (m)</label>
+  <p class="ayuda">Más agua = más energía para calentarla = respuesta más lenta. 50 m es la capa de mezcla típica.</p>
+  <div class="fila"><input type="range" id="hr" min="10" max="200" step="5" value="50"><input type="number" id="h" min="10" max="200" step="5" value="50"></div>
+
+  <label for="anios">Años a simular</label>
+  <div class="fila"><input type="range" id="aniosr" min="10" max="300" step="10" value="100"><input type="number" id="anios" min="10" max="300" step="10" value="100"></div>
+
+  <div class="botones">
+    <button class="principal" id="simular">Simular</button>
+    <button class="secundario" id="guardar">Agregar al registro</button>
+  </div>
+  <p class="ayuda" id="estado"></p>
+</aside>
+
+<div style="display:grid; gap:16px;">
+<section>
+  <h2>2. Resultado de la simulación</h2>
+  <div class="tarjetas" id="tarjetas"></div>
+  <h3>Gráfica A · Temperatura media global</h3>
+  <p class="ayuda">Línea continua: la simulación actual. Línea punteada: la temperatura de equilibrio a la que tiende. Líneas grises: las simulaciones del registro, para comparar.</p>
+  <div id="grafT"></div>
+  <h3>Gráfica B · Desequilibrio de energía N (lo que entra menos lo que sale)</h3>
+  <p class="ayuda">Si N es positivo, la Tierra gana energía y se calienta. Cuando N llega a 0, la temperatura deja de cambiar: eso es el equilibrio.</p>
+  <div id="grafN"></div>
+  <div class="botones"><button class="secundario" id="png">Descargar las gráficas (PNG)</button></div>
+  <details>
+    <summary>Ver el cálculo paso a paso de esta simulación</summary>
+    <div class="pasos" id="pasos"></div>
+  </details>
+</section>
+
+<section>
+  <h2>3. Registro de simulaciones (es su evidencia de la TAC)</h2>
+  <p class="ayuda">Cada vez que pulse «Agregar al registro» se guarda una fila. El registro se conserva en este navegador aunque cierre la página, pero en algunos celulares se puede perder: <b>descargue el CSV cada 2 o 3 experimentos</b>. Al terminar, renómbrelo como <code>IA3_01_registro_simulaciones_&lt;provincia&gt;.csv</code> (Ambiental) o <code>RD3_01_registro_simulaciones_&lt;provincia&gt;.csv</code> (Riesgos) y súbalo a su carpeta de la Práctica 3.</p>
+  <label for="obs">Observación de la simulación actual (qué notó, en una frase)</label>
+  <textarea id="obs" rows="2" placeholder="Ej.: con solo Planck el calentamiento es casi tres veces menor que con retroalimentaciones."></textarea>
+  <div style="overflow-x:auto; margin-top:8px;"><table id="tabla"></table></div>
+  <div class="botones">
+    <button class="principal" id="csv">Descargar registro (CSV)</button>
+    <button class="peligro" id="borrar">Borrar todo el registro</button>
+  </div>
+</section>
+
+<section>
+  <h2>4. Qué calcula este simulador</h2>
+  <p>Es un modelo de <b>una sola caja</b> (cero dimensiones): toda la Tierra es un punto con una temperatura. Es el peldaño más simple de la jerarquía de modelos que vimos en la sesión 3.1. Cada año, la temperatura cambia según la diferencia entre la energía que entra y la que sale:</p>
+  <p class="ecuacion">C · ΔT/Δt = (S₀/4)(1 − α) − ε σ T⁴ + ΔF<sub>CO₂</sub> + λ<sub>r</sub> (T − T₀)</p>
+  <div class="leyenda-ec">
+    <div><b>C</b> · capacidad calorífica del océano = 1000 kg/m³ × 4186 J/(kg·K) × profundidad</div>
+    <div><b>S₀/4</b> · luz solar promedio sobre la esfera = 1361 / 4 = 340,25 W/m²</div>
+    <div><b>α</b> · albedo planetario</div>
+    <div><b>ε σ T⁴</b> · energía que la Tierra emite al espacio (Stefan-Boltzmann); ε = 0,618 resume el efecto invernadero natural</div>
+    <div><b>ΔF<sub>CO₂</sub></b> = 5,35 × ln(CO₂ / 280) · forzamiento radiativo del CO₂ (W/m²)</div>
+    <div><b>λ<sub>r</sub> (T − T₀)</b> · retroalimentaciones del vapor de agua, las nubes y el hielo: energía extra que el propio calentamiento retiene</div>
+  </div>
+  <div class="aviso" style="margin-top:10px;">
+    <b>Lo que este modelo NO tiene (léalo antes de interpretar):</b>
+    <ul style="margin:4px 0 0 18px; padding:0;">
+      <li>No tiene geografía: no puede decir nada de Manabí, de la Sierra ni de ningún lugar. Da <b>un solo número para todo el planeta</b>.</li>
+      <li>No tiene lluvia, vientos, nubes que se muevan ni El Niño.</li>
+      <li>Con el CO₂ de hoy da más calentamiento (≈ 1,8 °C) que el observado (≈ 1,3–1,4 °C de largo plazo, WMO 2025). La razón principal: ese 1,8 °C es el <b>equilibrio</b>, y la Tierra real todavía no llega a él. Además, el modelo solo tiene el CO₂: en la realidad los aerosoles enfrían y otros gases (metano, óxido nitroso) calientan, y se compensan en parte.</li>
+      <li>Solo calienta la capa superior del océano: llega al equilibrio en pocas décadas. El océano profundo real hace que tarde siglos.</li>
+      <li>El CO₂ o el albedo cambian <b>de golpe</b> en el año 0. En la realidad cambian poco a poco.</li>
+      <li>No tiene ciclo del carbono: no puede simular qué pasa si se detienen las <b>emisiones</b>, solo qué pasa con una <b>concentración</b> fija.</li>
+      <li>Las retroalimentaciones no salen de la física del modelo: se ajustan para que la sensibilidad sea la que usted elige. Un modelo de circulación general (GCM) las calcula; por eso los GCM difieren entre sí.</li>
+    </ul>
+  </div>
+</section>
+</div>
+</main>
+<footer>
+  Fuentes: Kopp y Lean (2011), constante solar 1361 W/m² · WMO (2025), State of the Global Climate 2024 · Myhre et al. (1998), ΔF = 5,35 ln(C/C₀) · IPCC (2021) AR6 GTI, cap. 7: sensibilidad climática de equilibrio 3 °C (rango probable 2,5–4 °C) · NOAA GML: CO₂ global medio de 2024 ≈ 423 ppm.
+  El mismo modelo está en Python en <code>herramientas/modelos/balance.py</code> del repositorio crispaliz/cambio-climatico-espam y da los mismos números.
+</footer>
+
+<script>
+"use strict";
+// ---- Constantes (las mismas de herramientas/modelos/balance.py) ----
+const S0 = 1361.0, SIGMA = 5.670374e-8, ALB0 = 0.30, CO2_0 = 280.0, T0 = 287.15;
+const RHO_CP = 1000.0 * 4186.0, SEG_ANIO = 365.25 * 86400.0, DT = 0.05;
+const F2X = 5.35 * Math.log(2.0);
+const EPS = (S0 / 4) * (1 - ALB0) / (SIGMA * Math.pow(T0, 4));
+
+const fCO2 = c => 5.35 * Math.log(c / CO2_0);
+const fAlb = a => -(S0 / 4) * (a - ALB0);
+const lamR = ecs => ecs === null ? 0 : (EPS * SIGMA * (Math.pow(T0 + ecs, 4) - Math.pow(T0, 4)) - F2X) / ecs;
+const N = (T, c, a, lam) => (S0 / 4) * (1 - a) - EPS * SIGMA * Math.pow(T, 4) + fCO2(c) + lam * (T - T0);
+function equilibrio(c, a, ecs) {
+  const lam = lamR(ecs); let lo = 150, hi = 400;
+  for (let i = 0; i < 200; i++) { const m = (lo + hi) / 2; if (N(m, c, a, lam) > 0) lo = m; else hi = m; }
+  return (lo + hi) / 2;
+}
+function simular(p) {
+  const lam = lamR(p.ecs), C = RHO_CP * p.h, n = Math.round(p.anios / DT);
+  let T = T0; const t = [0], TT = [T], NN = [N(T, p.co2, p.alb, lam)];
+  for (let i = 1; i <= n; i++) {
+    T = T + N(T, p.co2, p.alb, lam) / C * DT * SEG_ANIO;
+    t.push(+(i * DT).toFixed(4)); TT.push(T); NN.push(N(T, p.co2, p.alb, lam));
+  }
+  const Teq = equilibrio(p.co2, p.alb, p.ecs), obj = T0 + 0.632 * (Teq - T0);
+  let t63 = 0;
+  if (Math.abs(Teq - T0) > 1e-6) { t63 = NaN; for (let i = 0; i < TT.length; i++) { if ((Teq > T0 && TT[i] >= obj) || (Teq < T0 && TT[i] <= obj)) { t63 = t[i]; break; } } }
+  return { p, lam, C, t, TT, NN, Teq, t63 };
+}
+
+// ---- Formato en español ----
+const fmt = (x, d = 2) => (Math.round(x * Math.pow(10, d)) / Math.pow(10, d) + 0).toFixed(d).replace(".", ",");
+const ecsTexto = e => e === null ? "solo Planck" : fmt(e, 1);
+
+// ---- Experimentos de la guía (iguales a EXPERIMENTOS_COMUNES en Python) ----
+const PRESETS = [
+  ["E0 Preindustrial", 280, 0.30, 3], ["E1 CO2 actual (423 ppm)", 423, 0.30, 3], ["E2 CO2 doble (560 ppm)", 560, 0.30, 3],
+  ["E3 CO2 doble, solo Planck", 560, 0.30, null], ["E4 CO2 doble, ECS baja", 560, 0.30, 2.5], ["E5 CO2 doble, ECS alta", 560, 0.30, 4],
+  ["E6 Albedo 0,31", 280, 0.31, 3], ["E7 Albedo 0,29", 280, 0.29, 3], ["E8 CO2 cuádruple (1120 ppm)", 1120, 0.30, 3],
+];
+
+const $ = id => document.getElementById(id);
+function enlazar(r, n) { $(r).addEventListener("input", () => { $(n).value = $(r).value; }); $(n).addEventListener("change", () => { $(r).value = $(n).value; }); }
+enlazar("co2r", "co2"); enlazar("albr", "alb"); enlazar("hr", "h"); enlazar("aniosr", "anios");
+
+function leer() {
+  const lim = (v, a, b) => Math.min(b, Math.max(a, v));
+  const co2 = lim(parseFloat($("co2").value) || 280, 180, 1200), alb = lim(parseFloat($("alb").value) || 0.30, 0.25, 0.35);
+  const h = lim(parseFloat($("h").value) || 50, 10, 200), anios = lim(parseInt($("anios").value) || 100, 10, 300);
+  $("co2").value = co2; $("co2r").value = co2; $("alb").value = alb; $("albr").value = alb; $("h").value = h; $("hr").value = h; $("anios").value = anios; $("aniosr").value = anios;
+  return { nombre: $("nombre").value.trim() || "Sin nombre", co2, alb, ecs: $("ecs").value === "planck" ? null : parseFloat($("ecs").value), h, anios };
+}
+function poner(nombre, co2, alb, ecs) {
+  $("nombre").value = nombre; $("co2").value = co2; $("co2r").value = co2; $("alb").value = alb; $("albr").value = alb;
+  $("ecs").value = ecs === null ? "planck" : String(ecs);
+  $("h").value = 50; $("hr").value = 50; $("anios").value = 100; $("aniosr").value = 100;
+  $("estado").textContent = "Valores de «" + nombre + "» cargados (océano de 50 m, 100 años, como en el cuaderno). Pulse «Simular».";
+}
+PRESETS.forEach(([n, c, a, e]) => { const b = document.createElement("button"); b.textContent = n.split(" ")[0]; b.title = n; b.onclick = () => poner(n, c, a, e); $("presets").appendChild(b); });
+
+// ---- Gráficas en SVG (sin librerías) ----
+function grafica(cont, series, opts) {
+  const W = 760, H = 280, m = { l: 58, r: 16, t: 32, b: 40 };
+  const xs = series.flatMap(s => s.x), ys = series.flatMap(s => s.y).concat(opts.extraY || []);
+  let x0 = 0, x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  if (y1 - y0 < 0.5) { const c = (y0 + y1) / 2; y0 = c - 0.25; y1 = c + 0.25; }
+  const pad = (y1 - y0) * 0.08; y0 -= pad; y1 += pad;
+  const X = v => m.l + (v - x0) / (x1 - x0) * (W - m.l - m.r), Y = v => H - m.b - (v - y0) / (y1 - y0) * (H - m.t - m.b);
+  const paso = (a, b, n) => { const r = (b - a) / n, p = Math.pow(10, Math.floor(Math.log10(r))), f = r / p; return (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * p; };
+  let s = `<svg class="grafica" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="12">`;
+  s += `<rect x="0" y="0" width="${W}" height="${H}" fill="#fff"/>`;
+  const dy = paso(y0, y1, 5); for (let v = Math.ceil(y0 / dy) * dy; v <= y1; v += dy) { s += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e5e7eb"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end" fill="#374151">${fmt(v, dy < 1 ? 1 : 0)}</text>`; }
+  const dx = paso(x0, x1, 8); for (let v = 0; v <= x1 + 1e-9; v += dx) { s += `<line x1="${X(v)}" x2="${X(v)}" y1="${H - m.b}" y2="${H - m.b + 4}" stroke="#374151"/><text x="${X(v)}" y="${H - m.b + 17}" text-anchor="middle" fill="#374151">${Math.round(v)}</text>`; }
+  if (opts.cero && y0 < 0 && y1 > 0) s += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="#374151" stroke-width="1"/>`;
+  s += `<line x1="${m.l}" x2="${m.l}" y1="${m.t}" y2="${H - m.b}" stroke="#374151"/><line x1="${m.l}" x2="${W - m.r}" y1="${H - m.b}" y2="${H - m.b}" stroke="#374151"/>`;
+  s += `<text x="${(W + m.l) / 2}" y="${H - 6}" text-anchor="middle" fill="#111">Años desde el cambio</text>`;
+  s += `<text transform="translate(14 ${(H - m.b + m.t) / 2}) rotate(-90)" text-anchor="middle" fill="#111">${opts.yLabel}</text>`;
+  series.forEach(se => {
+    const d = se.x.map((x, i) => (i ? "L" : "M") + X(x).toFixed(1) + " " + Y(se.y[i]).toFixed(1)).join(" ");
+    s += `<path d="${d}" fill="none" stroke="${se.color}" stroke-width="${se.w || 2}" ${se.dash ? `stroke-dasharray="${se.dash}"` : ""}/>`;
+  });
+  let lx = m.l; series.filter(se => se.label).reverse().forEach(se => {
+    s += `<line x1="${lx}" x2="${lx + 22}" y1="14" y2="14" stroke="${se.color}" stroke-width="3" ${se.dash ? `stroke-dasharray="${se.dash}"` : ""}/><text x="${lx + 28}" y="18" fill="#111">${esc(se.label)}</text>`;
+    lx += 40 + 7 * se.label.length; });
+  s += "</svg>"; $(cont).innerHTML = s;
+}
+
+// ---- Registro (se guarda en el navegador) ----
+const CLAVE = "cc_espam_registro_balance_v1";
+const esc = v => String(v).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let registro = JSON.parse(localStorage.getItem(CLAVE) || "[]");
+let actual = null;
+const COLS = [["experimento", "Experimento"], ["co2_ppm", "CO₂ ppm"], ["albedo", "Albedo"], ["ecs_C", "ECS °C"], ["profundidad_m", "Prof. m"], ["F_co2_Wm2", "ΔF CO₂"], ["F_albedo_Wm2", "ΔF albedo"], ["F_total_Wm2", "ΔF total"], ["T_equilibrio_C", "T equil. °C"], ["dT_equilibrio_C", "ΔT equil. °C"], ["T_final_C", "T final °C"], ["anios_simulados", "Años"], ["anios_al_63pct", "Años al 63 %"], ["observacion", "Observación"]];
+function fila(r) {
+  const p = r.p;
+  return { experimento: p.nombre, co2_ppm: fmt(p.co2, 0), albedo: fmt(p.alb, 3), ecs_C: ecsTexto(p.ecs), profundidad_m: fmt(p.h, 0), F_co2_Wm2: fmt(fCO2(p.co2)), F_albedo_Wm2: fmt(fAlb(p.alb)), F_total_Wm2: fmt(fCO2(p.co2) + fAlb(p.alb)), T_equilibrio_C: fmt(r.Teq - 273.15), dT_equilibrio_C: fmt(r.Teq - T0), T_final_C: fmt(r.TT[r.TT.length - 1] - 273.15), anios_simulados: p.anios, anios_al_63pct: isNaN(r.t63) ? "no llega" : fmt(r.t63, 1), observacion: $("obs").value.trim(), _p: p };
+}
+function pintarTabla() {
+  let s = "<tr><th>#</th>" + COLS.map(([k, t]) => `<th class="${k === "experimento" || k === "observacion" ? "txt" : ""}">${t}</th>`).join("") + "</tr>";
+  registro.forEach((f, i) => { s += `<tr><td>${i + 1}</td>` + COLS.map(([k]) => `<td class="${k === "experimento" || k === "observacion" ? "txt" : ""}">${esc(f[k])}</td>`).join("") + "</tr>"; });
+  if (!registro.length) s += `<tr><td colspan="${COLS.length + 1}" class="txt">Todavía no hay simulaciones en el registro.</td></tr>`;
+  $("tabla").innerHTML = s;
+}
+
+function mostrar(r) {
+  const p = r.p, dTeq = r.Teq - T0;
+  const tarj = [["ΔF del CO₂", fmt(fCO2(p.co2)), "W/m²"], ["ΔF del albedo", fmt(fAlb(p.alb)), "W/m²"], ["ΔF total", fmt(fCO2(p.co2) + fAlb(p.alb)), "W/m²"], ["T de equilibrio", fmt(r.Teq - 273.15), "°C"], ["ΔT de equilibrio", (dTeq >= 0 ? "+" : "") + fmt(dTeq), "°C respecto a 14 °C"], ["Años al 63 % del cambio", isNaN(r.t63) ? "no llega" : fmt(r.t63, 1), "años"]];
+  $("tarjetas").innerHTML = tarj.map(([t, v, u]) => `<div class="tarjeta"><div class="t">${t}</div><div class="v">${v}</div><div class="u">${u}</div></div>`).join("");
+  const prev = registro.slice(-5).map(f => simular(f._p));
+  const sT = prev.map(q => ({ x: q.t, y: q.TT.map(v => v - 273.15), color: "#c4cad3", w: 1.5 }));
+  sT.push({ x: [0, p.anios], y: [r.Teq - 273.15, r.Teq - 273.15], color: "#e76f51", dash: "6 4", label: "Equilibrio: " + fmt(r.Teq - 273.15) + " °C" });
+  sT.push({ x: r.t, y: r.TT.map(v => v - 273.15), color: "#1d3557", w: 2.5, label: p.nombre });
+  grafica("grafT", sT, { yLabel: "Temperatura (°C)", extraY: [14] });
+  const sN = prev.map(q => ({ x: q.t, y: q.NN, color: "#c4cad3", w: 1.5 }));
+  sN.push({ x: r.t, y: r.NN, color: "#2a9d8f", w: 2.5, label: p.nombre });
+  grafica("grafN", sN, { yLabel: "N (W/m²)", extraY: [0], cero: true });
+  const entra = (S0 / 4) * (1 - p.alb), sale0 = EPS * SIGMA * Math.pow(T0, 4);
+  $("pasos").textContent =
+`1) Forzamiento del CO₂:    ΔF_CO₂ = 5,35 × ln(${fmt(p.co2, 0)} / 280) = ${fmt(fCO2(p.co2))} W/m²
+2) Forzamiento del albedo: ΔF_α  = −340,25 × (${fmt(p.alb, 3)} − 0,300) = ${fmt(fAlb(p.alb))} W/m²
+   (energía solar absorbida: 340,25 × (1 − ${fmt(p.alb, 3)}) = ${fmt(entra)} W/m²; en el preindustrial era ${fmt(sale0)} W/m²)
+3) Forzamiento total:      ΔF = ${fmt(fCO2(p.co2))} + ${fmt(fAlb(p.alb))} = ${fmt(fCO2(p.co2) + fAlb(p.alb))} W/m²
+4) Al inicio la Tierra está a 14 °C y recibe ese ΔF de golpe: N(año 0) = ${fmt(r.NN[0])} W/m² (desequilibrio).
+5) Retroalimentaciones: λ_r = ${fmt(r.lam, 3)} W/m²/K (${p.ecs === null ? "ninguna: solo responde la emisión de Stefan-Boltzmann" : "ajustada para que 2×CO₂ dé " + fmt(p.ecs, 1) + " °C"}).
+6) Capacidad calorífica: C = 1000 × 4186 × ${fmt(p.h, 0)} m = ${(r.C / 1e8).toFixed(2).replace(".", ",")} × 10⁸ J/(m²·K).
+7) Cada paso de ${fmt(DT, 2)} años: T nueva = T + N / C × Δt.  Se repite ${Math.round(p.anios / DT)} veces.
+8) Equilibrio (N = 0): T = ${fmt(r.Teq - 273.15)} °C, es decir ΔT = ${fmt(dTeq)} °C.
+9) Al final de ${p.anios} años: T = ${fmt(r.TT[r.TT.length - 1] - 273.15)} °C y N = ${fmt(r.NN[r.NN.length - 1], 3)} W/m².`;
+}
+
+$("simular").onclick = () => { actual = simular(leer()); mostrar(actual); $("estado").textContent = "Simulación lista. Si quiere conservarla, pulse «Agregar al registro»."; };
+$("guardar").onclick = () => {
+  if (!actual) actual = simular(leer());
+  const p = leer(); if (JSON.stringify(p) !== JSON.stringify(actual.p)) actual = simular(p);
+  registro.push(fila(actual)); localStorage.setItem(CLAVE, JSON.stringify(registro)); pintarTabla(); mostrar(actual);
+  $("obs").value = ""; $("estado").textContent = "Guardada como fila " + registro.length + " del registro.";
+};
+$("borrar").onclick = () => { if (registro.length && confirm("¿Borrar las " + registro.length + " filas del registro? No se puede deshacer.")) { registro = []; localStorage.removeItem(CLAVE); pintarTabla(); } };
+$("csv").onclick = () => {
+  if (!registro.length) { $("estado").textContent = "El registro está vacío: agregue al menos una simulación."; return; }
+  const escCsv = v => { v = String(v); return /[;"\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+  const txt = "﻿" + COLS.map(c => c[0]).join(";") + "\n" + registro.map(f => COLS.map(([k]) => escCsv(f[k])).join(";")).join("\n") + "\n";
+  descargar(new Blob([txt], { type: "text/csv;charset=utf-8" }), "registro_simulaciones_balance.csv");
+};
+$("png").onclick = () => {
+  ["grafT", "grafN"].forEach((id, i) => {
+    const svg = $(id).querySelector("svg"); if (!svg) return;
+    const img = new Image(), url = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg.outerHTML);
+    img.onload = () => { const c = document.createElement("canvas"); c.width = 1520; c.height = 520; const g = c.getContext("2d"); g.drawImage(img, 0, 0, 1520, 520); c.toBlob(b => descargar(b, (i ? "grafica_B_desequilibrio_" : "grafica_A_temperatura_") + (actual ? actual.p.nombre.split(" ")[0] : "sim") + ".png")); };
+    img.src = url;
+  });
+};
+function descargar(blob, nombre) { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nombre; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500); }
+
+pintarTabla(); actual = simular(leer()); mostrar(actual);
+</script>
+</body>
+</html>
