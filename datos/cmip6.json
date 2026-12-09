@@ -1,0 +1,6 @@
+{
+  "etiqueta": "cmip6-v1",
+  "periodo": [1981, 2014],
+  "modelos": "los 12 de herramientas/modelos/cmip6.py (MODELOS)",
+  "nota": "Salidas históricas de CMIP6 (Pangeo, copia del ESGF) promediadas por provincia: tas y pr mensuales, pr diaria y Niño 3.4. Al cambiar y subir este archivo a main, GitHub Actions regenera y publica el release (.github/workflows/cmip6-release.yml)."
+}
