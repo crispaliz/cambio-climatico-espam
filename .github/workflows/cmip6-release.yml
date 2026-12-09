@@ -1,0 +1,49 @@
+# Release de salidas históricas de CMIP6 por provincia (Práctica 3, pasos 2 y 3).
+# © 2026 Cristian Omar Paliz Acosta · ESPAM MFL
+#
+# Se ejecuta al subir un cambio de datos/cmip6.json a main o a mano (Actions › Release CMIP6 › Run workflow).
+# Lee el archivo público de CMIP6 en Google Cloud (Pangeo), sin credenciales. Tarda unos 10 minutos.
+
+name: Release CMIP6
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["datos/cmip6.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cmip6-release
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -q xarray zarr gcsfs pandas numpy shapely geopandas cftime
+      - name: Extraer los 12 modelos para las 24 provincias
+        run: |
+          python - <<'PY'
+          import json, sys
+          sys.path.insert(0, ".")
+          from herramientas import limites
+          from herramientas.modelos import cmip6
+          gdf = limites.cargar("provincias")
+          zonas = {limites.slug(n): g for n, g in zip(gdf["nombre"], gdf.geometry)}
+          cmip6.preparar("salida", zonas)
+          PY
+      - name: Publicar el release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG=$(python -c "import json; print(json.load(open('datos/cmip6.json'))['etiqueta'])")
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG: CMIP6 histórico por provincia" \
+            --notes "Salidas históricas (1981–2014) de 12 modelos CMIP6 promediadas por provincia. Ver herramientas/modelos/cmip6.py."
+          gh release upload "$TAG" salida/*.csv --clobber
