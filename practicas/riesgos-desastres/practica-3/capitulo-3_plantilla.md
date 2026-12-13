@@ -13,23 +13,23 @@ Se escribe para un lector externo: **la unidad de gestión de riesgos del GAD**,
 | | Borrador (formativa, 2 pts) · [guía y rúbrica](guia_formativa.md) | Capítulo definitivo (sumativa, 8 pts) · [guía y rúbrica](guia_sumativa.md) |
 |---|---|---|
 | Cuándo | Hasta el domingo 20 de diciembre de 2026, 23:59, o la fecha que fije el docente en el aula virtual | Capítulo hasta el domingo 17 de enero de 2027, 23:59; caso y presentación el lunes 18 de enero de 2027, 10:00–12:00 (virtual) |
-| Qué se entrega | Introducción, secciones 1 a 3 y anexos A y B | El capítulo completo, corregido con la retroalimentación, con las secciones 4 y 5 y el anexo C; además, la nota técnica del caso y la presentación |
-| Qué se revisa | Que los cuadernos estén bien ejecutados y que cada figura y cada número estén bien leídos | Que el análisis compare los modelos, justifique cuáles usar, atienda las observaciones y que el equipo resuelva un problema nuevo con sus resultados |
+| Qué se entrega | Introducción, secciones 1 a 3 (con la 3.6, decisión preliminar) y anexos A y B | El capítulo completo, corregido con la retroalimentación, con las secciones 4 y 5 y el anexo C; además, la nota técnica del caso y la presentación |
+| Qué se revisa | Que los cuadernos estén bien ejecutados, que cada figura y cada número estén bien leídos y que el equipo decida con criterios explícitos qué modelos usar (habilidad blanda: **resolución de problemas complejos**) | Que el análisis compare los modelos, justifique cuáles usar, atienda las observaciones y que el equipo resuelva un problema nuevo con sus resultados |
 | Extensión orientativa | 6 a 9 páginas sin portada ni anexos | 10 a 14 páginas sin portada ni anexos |
 | Si se pasa de la extensión | No se penaliza por sí mismo; pero un texto que repite o que no lee sus figuras baja en el criterio de forma | Igual |
 
 ## Cadena de trabajo
 
 ```
-Capítulo 1 (observaciones)  →  paso 1: balance de energía  →  paso 2: CMIP6 histórico y evaluación  →  paso 3: downscaling  →  Capítulo 3
-                                  (sección 1)                    (secciones 2 y 3)                   (sección 4)
+Capítulo 1 (observaciones)  →  paso 1: balance de energía  →  pasos 2 y 3: CMIP6 histórico, evaluación y decisión  →  paso 4: downscaling  →  Capítulo 3
+                                  (sección 1)                    (secciones 2 y 3)                                    (sección 4)
 ```
 
 | Paso | Fecha | Cuaderno | Guía del cuaderno | Qué hace | Sección del capítulo |
 |---|---|---|---|---|---|
 | 1 | Vie 11 dic | `RD3_01_balance_energia`  | [guia_RD3_01](guia_RD3_01.md) | Modelo de balance de energía (TAC) y lluvia extrema | 1 |
-| 2 | Vie 18 dic | `RD3_02_evaluacion_modelos`  | [guia_RD3_02](guia_RD3_02.md) | Simulación histórica de CMIP6 y evaluación: medias, extremos y El Niño | 2 y 3 |
-| 3 | Vie 25 dic (feriado, sin docente) | `RD3_03_downscaling_sesgo` (en preparación) | guia_RD3_03 (se publica con el cuaderno) | Downscaling y corrección de sesgo en los extremos | 4 |
+| 2 y 3 | Vie 18 dic | `RD3_02_evaluacion_modelos`  | [guia_RD3_02](guia_RD3_02.md) | Paso 2: simulación histórica de CMIP6 frente a la observación. Paso 3: métricas, extremos, El Niño, rankings, incertidumbre y decisión con criterios propios | 2 y 3 |
+| 4 | Vie 25 dic (feriado, sin docente) | `RD3_03_downscaling_sesgo` (en preparación) | guia_RD3_03 (se publica con el cuaderno) | Downscaling y corrección de sesgo en los extremos | 4 |
 
 Cada cuaderno tiene su guía con el paso a paso, lo que debe ver después de cada celda, cómo leer cada salida y qué hacer si algo sale mal. Las guías de los pasos que dicen «en preparación» se publican junto con su cuaderno. Todos los productos quedan en `Mi unidad/CC_Riesgos/practica-3/<provincia>/`.
 
@@ -47,6 +47,7 @@ Cada cuaderno tiene su guía con el paso a paso, lo que debe ver después de cad
 | 2 | Integrante 2 | Integrante 1 |
 | 3.1, 3.4 y 3.5 | Integrante 1 | Integrante 2 |
 | 3.2 y 3.3 (extremos y El Niño) | Integrante 2 | Integrante 1 |
+| 3.6 (decisión preliminar) | Los dos, juntos | — |
 | 4 *(definitivo)* | Integrante 1 | Integrante 2 |
 | 5 *(definitivo)* | Los dos, juntos | — |
 | Anexos | Quien tiene la versión oficial | El otro |
@@ -75,7 +76,7 @@ Ajústelo a las fechas del aula virtual: esas son las que valen.
 | **Introducción** (media página) | La pregunta del capítulo; por qué la gestión del riesgo necesita modelos climáticos; la amenaza del capítulo 1 que sirve de referencia (con sus números: Rx1day, factor de El Niño, CDD); la cadena del análisis | Capítulo 1; sesión 3.1 | — | ✔ | ✔ |
 | **1. El modelo más simple** | 1.1 La ecuación del balance de energía y sus términos · 1.2 Qué produce el CO₂ y qué las retroalimentaciones (E2 frente a E3; E4 y E5) · 1.3 La inercia del océano y lo que implica para los plazos de la gestión del riesgo · 1.4 Primera estimación del cambio del Rx1day de 25 años (Clausius-Clapeyron) y sus supuestos | `RD3_01_registro_simulaciones_*.csv`, `RD3_01_rx1day_clausius_clapeyron_*.csv`, gráficas `RD3_01_g1` a `g5` | `RD3_01`, preguntas 1–7 | ✔ | ✔ |
 | **2. Los modelos CMIP6 frente a su provincia** | 2.1 Los modelos usados (centro, resolución, sensibilidad) · 2.2 Climatología y ciclo anual 1995–2014 de los modelos frente a ERA5 y la estación del capítulo 1 | Productos de `RD3_02` (primera parte) | `RD3_02` | ✔ | ✔ |
-| **3. Evaluación de los modelos para la amenaza** | 3.1 Métricas en las medias, sobre la climatología 1995–2014 (12 valores mensuales del modelo frente a 12 de la observación): sesgo, RMSE, correlación y variabilidad, con su fórmula y su lectura · 3.2 Extremos: Rx1day, R95p y CDD de los modelos frente a ERA5 y CORe 1995–2014 (el capítulo 1 como contraste), recordando que el valor de una celda de 100 a 500 km es un promedio de área: por la escala se esperaría menor que el de ERA5 y que el de una estación; si es mayor, la escala no lo explica · 3.3 El Niño: si cada modelo reproduce el aumento de la lluvia en **sus propios** años de El Niño (factor del modelo frente al observado) · 3.4 Ranking para la amenaza y por qué difiere del ranking en las medias · 3.5 Incertidumbre: por qué los modelos no coinciden (relación con E4 y E5 del paso 1) | Productos de `RD3_02` (segunda parte) | `RD3_02` | ✔ | ✔ |
+| **3. Evaluación de los modelos para la amenaza** | 3.1 Métricas en las medias, sobre la climatología 1995–2014 (12 valores mensuales del modelo frente a 12 de la observación): sesgo, RMSE, correlación y variabilidad, con su fórmula y su lectura · 3.2 Extremos: Rx1day, R95p y CDD de los modelos frente a ERA5 y CORe 1995–2014 (el capítulo 1 como contraste), recordando que el valor de una celda de 100 a 500 km es un promedio de área: por la escala se esperaría menor que el de ERA5 y que el de una estación; si es mayor, la escala no lo explica · 3.3 El Niño: si cada modelo reproduce el aumento de la lluvia en **sus propios** años de El Niño (factor del modelo frente al observado) · 3.4 Ranking para la amenaza y por qué difiere del ranking en las medias · 3.5 Incertidumbre: por qué los modelos no coinciden (relación con E4 y E5 del paso 1) · 3.6 **Decisión preliminar**: qué modelos usar para proyectar la amenaza, razonada en cinco etapas (problema, alternativas, criterios y comprobación, consecuencias, aplicación); es la evidencia de la habilidad blanda **resolución de problemas complejos** | Productos de `RD3_02` (segunda parte y sección 12) | `RD3_02`, preguntas 3–8 | ✔ | ✔ |
 | **4. Downscaling y corrección de sesgo en los extremos** | 4.1 Las tres versiones de los extremos de su provincia: CMIP6 sin ajustar, CORDEX (dinámico) y corrección con la estación (estadístico); NEX-GDDP como referencia · 4.2 Cuánto cambian el Rx1day y el R95p con cada método · 4.3 Qué método conviene para diseñar medidas y por qué | Productos de `RD3_03` | `RD3_03` | — | ✔ |
 | **5. Discusión y conclusiones** | Qué modelos y qué método usará en la Unidad IV para proyectar la amenaza, y por qué; limitaciones (resolución, extremos de un día, estación única, CMIP5 en CORDEX); qué implica para las medidas del capítulo 2; respuesta a la pregunta del capítulo | Todo lo anterior | — | — | ✔ |
 | **Anexo A** | Registro de simulaciones de `RD3_01` (evidencia de la TAC) | `RD3_01_registro_simulaciones_*.csv` | — | ✔ | ✔ |
@@ -99,7 +100,7 @@ Nada de esto se da por sabido: úselo tal como está y cítelo en su texto cuand
 | **Variabilidad** (cociente de desviaciones) | Si el modelo tiene un ciclo anual tan marcado como el observado | σ_M / σ_O, con σ = desviación estándar poblacional de los 12 meses (÷ 12, como DESVEST.P en Excel) | Sin unidad | 1 es lo ideal; < 1, ciclo anual más plano; > 1, más exagerado |
 | **Diagrama de Taylor** | Una sola figura que muestra a la vez la correlación, la variabilidad y el RMSE centrado de cada modelo | Lo dibuja el cuaderno | — | La observación es la estrella; el modelo más cercano a ella reproduce mejor la **forma y la amplitud** del ciclo anual. El diagrama **no muestra el sesgo**: léalo junto con la tabla de métricas |
 | **RMSE centrado** | El error que queda después de quitar el sesgo: errores de forma y de amplitud del ciclo anual | √[Σ((Mᵢ − M̄) − (Oᵢ − Ō))² / 12]. Se cumple RMSE² = sesgo² + RMSE centrado² | La de la variable | Es la distancia a la estrella en el diagrama de Taylor (dividida por σ_O) |
-| **Media del conjunto** | El promedio de los 12 modelos, mes por mes | Suma de los 12 valores del mes ÷ 12 | La de la variable | Suele equivocarse menos que la mayoría de los modelos porque los errores de unos compensan los de otros; no es un modelo físico |
+| **Media del conjunto** | El promedio de los 12 modelos, mes por mes | Suma de los 12 valores del mes ÷ 12 | La de la variable | Se equivoca menos que la mayoría de los modelos **cuando sus errores van en sentidos distintos** y se compensan; si casi todos se equivocan hacia el mismo lado (por ejemplo, todos llueven de más), hereda ese error. No es un modelo físico |
 | **Ranking** | Orden de los modelos de mejor a peor | Para cada métrica se ordenan los modelos (1 = mejor); se suman los puestos; la menor suma va primero | Puestos | Diga siempre con qué variable y qué métricas se hizo: con otra variable el orden puede cambiar |
 | **Dispersión entre modelos** | Cuánto difieren los modelos entre sí | Del valor menor al mayor de los modelos (rango) | La de la variable | Es la **incertidumbre de modelo**; no es lo mismo que el sesgo de un modelo |
 | **Rx1day** | Lluvia máxima de un día en el año | Máximo anual de la lluvia diaria | mm | Se compara su promedio 1995–2014 del modelo con el de ERA5 y CORe promediados sobre la provincia |
@@ -118,6 +119,10 @@ Nada de esto se da por sabido: úselo tal como está y cítelo en su texto cuand
 | **NEX-GDDP-CMIP6** | Producto de la NASA con modelos CMIP6 ya corregidos y llevados a ~25 km | — | — | Se usa como referencia de un downscaling estadístico ya hecho |
 | **Doble ZCIT** | Error común de los GCM: simulan dos bandas de lluvia tropical, una a cada lado del ecuador, en lugar de una | — | — | Suele dar demasiada lluvia en la costa de Ecuador y Perú en ciertos meses |
 | **Región NWS** | Región «noroeste de Sudamérica» del AR6 (incluye la costa y la sierra de Ecuador) | — | — | Es la región que se consulta en el Atlas del IPCC |
+| **Alternativa** | En la decisión de la sección 3.6, un conjunto de modelos para proyectar la amenaza (uno solo, tres, los 12…) | La sección 12 de `RD3_02` calcula el error y el rango de cada una | — | Se comparan al menos tres; una alternativa con los mismos modelos que otra no cuenta como distinta |
+| **Peso** | Cuánto cuenta un criterio (Rx1day, R95p, CDD, El Niño, ranking en las medias) en la decisión | Se elige de 0 (no cuenta) a 5 (cuenta mucho) según la amenaza prioritaria | — | Cada peso lleva una razón escrita ligada a la amenaza, no a un modelo |
+| **Puntaje** | El puesto promedio ponderado de un modelo con los pesos del equipo | Σ (peso × puesto) / Σ pesos; ejemplo: 2.º con peso 3 y 5.º con peso 1 → (6 + 5) / 4 = 2,75 | Puestos | Menor es mejor; 1 = primero en todos los criterios |
+| **Decisión robusta** | Una decisión que se mantiene al cambiar los pesos de forma razonable | Se comprueba comparando el criterio del equipo (C2) con la línea base (C1) | — | Si los primeros puestos cambian, la decisión no es robusta en esa parte: se dice como consecuencia |
 | **TAC** | Tecnologías del aprendizaje y el conocimiento; aquí, la simulación digital del paso 1 | — | — | Su evidencia es el registro del anexo A |
 
 **Si la estación del capítulo 1 tiene menos de 15 años completos en 1995–2014**, use ERA5 como referencia de la comparación y dígalo en la sección 2. El cuaderno recalcula la observación para 1995–2014: no use la climatología 1981–2024 del capítulo 1 para comparar con los modelos.
@@ -158,6 +163,7 @@ Nada de esto se da por sabido: úselo tal como está y cítelo en su texto cuand
 | Las respuestas de los cuadernos están integradas en las secciones | ✔ | ✔ |
 | Los enlaces a los cuadernos se abren (compartidos «cualquier persona con el enlace») | ✔ | ✔ |
 | Declaración de uso de IA en el anexo B | ✔ | ✔ |
+| La sección 3.6 tiene las cinco etapas y el registro de decisiones tiene la línea base C1 y el criterio del equipo C2 | ✔ | ✔ |
 | Secciones 4 y 5 | — | ✔ |
 | Cada observación del borrador tiene su fila en el anexo C | — | ✔ |
 

@@ -87,6 +87,65 @@ def ordenar(puestos: pd.DataFrame, desempate=None) -> pd.DataFrame:
     return p.drop(columns="desempate")
 
 
+def ranking_ponderado(errores: pd.DataFrame, pesos: dict, excluidos=(), desempate: str = "Rx1day") -> pd.DataFrame:
+    """Ranking con los criterios y pesos que elige el equipo (sección 12 de RD3_02, resolución de problemas).
+
+    `errores`: una fila por modelo y una columna por criterio, con el error SIN signo (menor = mejor); por ejemplo,
+    el error en % del Rx1day frente a ERA5 o la diferencia con el factor de El Niño observado.
+    `pesos`: {criterio: peso}; los criterios con peso 0 no cuentan. `excluidos`: modelos que se dejan fuera antes
+    de ordenar (no reciben puesto).
+
+    Para cada criterio con peso se ordenan los modelos que quedan (1 = mejor; un empate recibe el mismo puesto).
+    Puntaje = Σ (peso × puesto) / Σ pesos: es un «puesto promedio ponderado» (1 = primero en todo). El menor puntaje
+    va primero; a igual puntaje, el de menor error en `desempate`. Con pesos iguales da el mismo orden que la suma de puestos.
+    """
+    usados = {c: float(w) for c, w in pesos.items() if c in errores and float(w) > 0}
+    if not usados:
+        raise ValueError("Ningún criterio disponible tiene peso: dé un peso mayor que 0 a por lo menos un criterio "
+                         "que tenga datos (sin el ONI no hay criterio El Niño).")
+    e = errores.drop(index=[m for m in excluidos if m in errores.index]).astype(float)
+    if e.empty:
+        raise ValueError("Se excluyeron todos los modelos: afloje las reglas de exclusión.")
+    out = pd.DataFrame({f"puesto_{c}": e[c].rank(method="min") for c in usados}, index=e.index)
+    total = sum(usados.values())
+    out["puntaje"] = sum(out[f"puesto_{c}"] * w for c, w in usados.items()) / total
+    out["desempate"] = e[desempate] if desempate in e else 0
+    out = out.sort_values(["puntaje", "desempate"]).drop(columns="desempate")
+    out["orden"] = range(1, len(out) + 1)
+    return out
+
+
+def comparar_alternativas(alternativas: dict, clim_pr: pd.DataFrame, obs_pr12: pd.Series, extremos: pd.DataFrame,
+                          factor: pd.Series, obs: str = "ERA5") -> pd.DataFrame:
+    """Cuánto se equivoca y cuánto discrepa cada alternativa (un conjunto de modelos) en tres indicadores de la amenaza.
+
+    Para cada alternativa se promedian los modelos que la forman y se compara con la observación:
+      - lluvia media: sesgo en % del promedio de las climatologías 1995–2014 de esos modelos;
+      - Rx1day, R95p y CDD: error en % del promedio de sus índices, y el rango (mayor − menor) entre ellos;
+      - factor de El Niño: diferencia entre el promedio de sus factores y el observado, y el rango entre ellos.
+    Con un solo modelo el rango es 0: no quiere decir que no haya incertidumbre, sino que no se puede ver.
+    """
+    o_pr = float(obs_pr12.mean())
+    o_f = float(factor[obs]) if obs in factor.index else np.nan
+    indices = (("Rx1day", "Rx1day_mm", "mm"), ("R95p", "R95p_mm", "mm"), ("CDD", "CDD_dias", "días"))
+    filas = {}
+    for nombre, mods in alternativas.items():
+        mods = list(dict.fromkeys(m for m in mods if m in clim_pr.columns))   # sin repetidos
+        if not mods:
+            continue
+        fila = {"Modelos": ", ".join(mods), "N": len(mods),
+                "Sesgo lluvia media (%)": 100 * (float(clim_pr[mods].mean(axis=1).mean()) - o_pr) / o_pr}
+        for nom, col, u in indices:
+            v = extremos.loc[mods, col].astype(float); o = float(extremos.loc[obs, col])
+            fila[f"Error {nom} (%)"] = 100 * (float(v.mean()) - o) / o
+            fila[f"Rango {nom} ({u})"] = float(v.max() - v.min())
+        f = factor.reindex(mods).astype(float)
+        fila["Diferencia factor El Niño"] = float(f.mean()) - o_f
+        fila["Rango factor El Niño"] = float(f.max() - f.min())
+        filas[nombre] = fila
+    return pd.DataFrame(filas).T
+
+
 def frases_ciclo(clim_mod: pd.DataFrame, clim_obs: pd.Series, unidad: str, relativa: bool = False, n: int = 2) -> list[str]:
     """Frases listas para leer: en qué meses se equivoca más cada modelo, cuánto y en qué dirección."""
     out = []
