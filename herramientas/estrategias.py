@@ -84,6 +84,14 @@ def sugerir(categorias_principales, amenazas_relevantes, factores_criticos) -> p
     return s
 
 
+VACIO = "_"  # marca de «sin calificar» en el bloque que imprime el cuaderno
+
+
+def linea_plantilla(id_: str, opcion: str, comentar: bool = False) -> str:
+    """Línea del bloque para copiar: los puntajes van vacíos («_») para que el estudiante los ponga todos."""
+    return f"{'# ' if comentar else ''}{id_}; " + "; ".join([VACIO] * len(CRITERIOS)) + f"; {opcion[:55]}: justifique aquí"
+
+
 def leer_evaluacion(texto: str) -> pd.DataFrame:
     """Lee el bloque «id; efectividad; costo; ...; justificación» que escribe el estudiante."""
     filas = []
@@ -93,14 +101,22 @@ def leer_evaluacion(texto: str) -> pd.DataFrame:
         p = [x.strip() for x in linea.split(";")]
         if len(p) < 1 + len(CRITERIOS):
             raise ValueError(f"Línea {n}: faltan columnas ({len(p)}); se esperan id, {len(CRITERIOS)} puntajes y una justificación")
+        crudos = p[1:1 + len(CRITERIOS)]
+        sin = [c for c, x in zip(CRITERIOS, crudos) if x in ("", VACIO)]
+        if sin:
+            raise ValueError(f"Línea {n} ({p[0]}): falta calificar {', '.join(sin)}. Cambie cada «{VACIO}» por un entero de 1 a 5.")
         try:
-            puntos = [int(x) for x in p[1:1 + len(CRITERIOS)]]
+            puntos = [int(x) for x in crudos]
         except ValueError:
-            raise ValueError(f"Línea {n}: los puntajes deben ser enteros de 1 a 5") from None
+            raise ValueError(f"Línea {n} ({p[0]}): los puntajes deben ser enteros de 1 a 5") from None
         if any(not 1 <= x <= 5 for x in puntos):
-            raise ValueError(f"Línea {n}: los puntajes van de 1 a 5")
+            raise ValueError(f"Línea {n} ({p[0]}): los puntajes van de 1 a 5")
         filas.append([p[0], *puntos, ";".join(p[1 + len(CRITERIOS):]).strip()])
-    return pd.DataFrame(filas, columns=["id", *CRITERIOS, "justificacion"]).set_index("id")
+    ev = pd.DataFrame(filas, columns=["id", *CRITERIOS, "justificacion"]).set_index("id")
+    rep = ev.index[ev.index.duplicated()].unique().tolist()
+    if rep:
+        raise ValueError(f"Medidas repetidas en la evaluación: {', '.join(rep)}. Deje una línea por medida.")
+    return ev
 
 
 def puntuar(ev: pd.DataFrame, pesos=PESOS) -> pd.Series:
@@ -108,3 +124,103 @@ def puntuar(ev: pd.DataFrame, pesos=PESOS) -> pd.Series:
     if abs(w.sum() - 1) > 1e-6:
         raise ValueError(f"Los pesos suman {w.sum():.2f}; deben sumar 1")
     return (ev[list(w.index)] * w).sum(axis=1)
+
+
+DESEMPATE = ["efectividad", "factibilidad", "mala_adaptacion"]
+
+
+def ordenar(ev: pd.DataFrame, columna: str = "puntaje", desempate=None) -> pd.DataFrame:
+    """Ordena por puntaje y, en empate, por los criterios de `desempate` (por defecto: pertinencia, si está,
+    efectividad, factibilidad y mala adaptación).
+
+    Agrega `rango` (los empatados en puntaje comparten el número) y `empata_con` (ids con el mismo puntaje),
+    para que el empate se vea en la tabla en lugar de resolverse en silencio por el orden de las líneas.
+    """
+    ev = ev.copy()
+    if desempate is None:
+        desempate = (["pertinencia"] if "pertinencia" in ev else []) + DESEMPATE
+    cols = [columna, *[c for c in desempate if c in ev]]
+    ev = ev.sort_values(cols, ascending=False, kind="mergesort")
+    ev["rango"] = ev[columna].rank(ascending=False, method="min").astype(int)
+    ev["empata_con"] = [", ".join(j for j in ev.index[ev[columna] == v] if j != i) for i, v in ev[columna].items()]
+    return ev
+
+
+def diagnostico(ev: pd.DataFrame, corte: int = 6, columna: str = "puntaje") -> list[str]:
+    """Avisos de una evaluación que no permite priorizar: criterios sin variación, muchos 3 y empates en el corte."""
+    avisos = []
+    crit = [c for c in CRITERIOS if c in ev]
+    planos = [c for c in crit if ev[c].nunique() == 1 and len(ev) > 1]
+    if planos:
+        avisos.append(f"Estos criterios tienen el mismo valor en todas las medidas y no ayudan a priorizar: {', '.join(planos)}.")
+    tres = float((ev[crit] == 3).to_numpy().mean()) if crit else 0
+    if tres >= 0.5:
+        avisos.append(f"El {100 * tres:.0f} % de las calificaciones es 3: con tantas notas intermedias el ranking casi no discrimina. "
+                      "Use todo el rango 1–5 cuando el dato lo respalde.")
+    if len(ev) > corte:
+        ultimo = ev[columna].iloc[corte - 1]
+        dentro = ev.index[:corte][ev[columna].iloc[:corte] == ultimo].tolist()
+        fuera = ev.index[corte:][ev[columna].iloc[corte:] == ultimo].tolist()
+        if fuera:
+            avisos.append(f"Empate en el corte de la cartera (puntaje {ultimo:.2f}): entran {', '.join(dentro)} y queda fuera "
+                          f"{', '.join(fuera)} solo por el desempate. Revise esas calificaciones.")
+    grupos = ev[ev.duplicated(columna, keep=False)].groupby(columna).groups
+    for v, ids in sorted(grupos.items(), reverse=True):
+        avisos.append(f"Empatan con {v:.2f}: {', '.join(ids)}.")
+    return avisos
+
+
+# ------------------------------------------------------------------ pertinencia al riesgo (RD2_03)
+W_PERTINENCIA = 0.20  # peso por defecto; los demás criterios se reparten el resto
+
+
+def pertinencia(cat: pd.DataFrame, riesgo_canton: pd.DataFrame, factores_criticos) -> pd.Series:
+    """Pertinencia (1–5) de cada medida de adaptación al riesgo del cantón, calculada de RD2_02.
+
+    Base: el riesgo R más alto entre las amenazas del cantón que atiende la medida (R ya va de 1 a 5, se
+    conserva con un decimal para no igualar riesgos distintos); 1 si no atiende ninguna amenaza evaluada.
+    +0,5 (hasta 5) si atiende un indicador crítico de la vulnerabilidad (sensibilidad 4–5 o capacidad 1–2). Las medidas de mitigación pura (M) no
+    reducen el riesgo local: su pertinencia no aplica (NaN) y se ordenan aparte.
+    `riesgo_canton`: filas de RD2_02 del cantón, con columnas `clave` (amenaza) y `R`.
+    """
+    r = riesgo_canton.groupby("clave")["R"].max().to_dict()
+    crit = set(factores_criticos)
+    out = {}
+    for i, fila in cat.iterrows():
+        if fila.tipo == "M":
+            out[i] = float("nan")
+            continue
+        rs = [r[a] for a in fila.amenazas if a in r]
+        base = min(5.0, max(1.0, float(max(rs)))) if rs else 1.0
+        out[i] = round(min(5.0, base + (0.5 if crit & set(fila.factores) else 0)), 1)
+    return pd.Series(out, name="pertinencia")
+
+
+def puntuar_pertinencia(ev: pd.DataFrame, pesos=PESOS, w_pert: float = W_PERTINENCIA) -> pd.Series:
+    """Puntaje 1–5: (1 − w_pert) · puntaje de los criterios del equipo + w_pert · pertinencia.
+
+    En las medidas sin pertinencia (mitigación pura) se usa solo el puntaje de los criterios.
+    """
+    base = puntuar(ev, pesos)
+    if "pertinencia" not in ev:
+        return base
+    p = ev["pertinencia"]
+    return base.where(p.isna(), (1 - w_pert) * base + w_pert * p)
+
+
+def cartera_riesgo(ev: pd.DataFrame, n: int = 6, min_mitigacion: int = 2) -> list[str]:
+    """Cartera: las mejores medidas de adaptación (A o MA) por puntaje y la mejor de mitigación pura (M).
+
+    `ev` ya ordenado con `ordenar`. Se garantizan al menos `min_mitigacion` medidas que mitigan (M o MA):
+    si faltan, la última de adaptación pura se cambia por la mejor MA que quedó fuera.
+    """
+    ad = [i for i in ev.index if ev.at[i, "tipo"] in ("A", "MA")]
+    mp = [i for i in ev.index if ev.at[i, "tipo"] == "M"]
+    cartera = ad[: n - (1 if mp else 0)] + mp[:1]
+    while sum(ev.at[i, "tipo"] in ("M", "MA") for i in cartera) < min_mitigacion:
+        fuera = [i for i in ad if i not in cartera and ev.at[i, "tipo"] == "MA"]
+        dentro = [i for i in cartera if ev.at[i, "tipo"] == "A"]
+        if not fuera or not dentro:
+            break
+        cartera[cartera.index(dentro[-1])] = fuera[0]
+    return ev.loc[cartera].index.tolist()  # en el orden del ranking
