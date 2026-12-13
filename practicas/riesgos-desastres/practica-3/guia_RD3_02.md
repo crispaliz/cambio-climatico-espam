@@ -224,7 +224,7 @@ Esta sección explica la sección 12 del cuaderno y cómo se escribe la sección
 
 ### 5.1 Por qué es un problema complejo
 
-En la Unidad IV tendrán que proyectar la amenaza de su provincia con algunos de estos 12 modelos. No hay una respuesta única: el modelo que mejor reproduce la lluvia media no es el que mejor reproduce los extremos; el que acierta El Niño puede tener el ciclo al revés; promediar muchos modelos reduce el error de unos con los de otros pero arrastra a los malos; usar uno solo esconde la incertidumbre. Las observaciones también son inciertas (ERA5 frente a CORe). Decidir aquí es **elegir con criterios explícitos, sabiendo qué se arriesga**. Eso es lo que se califica como habilidad blanda en el borrador (criterio 4 de la [guía formativa](guia_formativa.md)) y lo que se pedirá con un caso nuevo en la [sumativa](guia_sumativa.md#3-el-caso-de-resolución-de-problemas-habilidad-blanda).
+En la Unidad IV tendrán que proyectar la amenaza de su provincia con algunos de estos 12 modelos. No hay una respuesta única: el modelo que mejor reproduce la lluvia media no es el que mejor reproduce los extremos; el que acierta El Niño puede tener el ciclo al revés; promediar muchos modelos reduce el error de unos con los de otros pero arrastra a los malos; usar uno solo esconde la incertidumbre. Las observaciones también son inciertas (ERA5 frente a CORe). Decidir aquí es **elegir con criterios explícitos, sabiendo qué se arriesga**. Eso es lo que se califica como habilidad blanda en el borrador (criterio 4 de la [guía formativa](guia_formativa.md)) y lo que se pedirá con un caso nuevo en la [sumativa](guia_sumativa.md#4-el-caso-de-resolución-de-problemas-habilidad-blanda).
 
 ### 5.2 Cuatro palabras que van a usar
 

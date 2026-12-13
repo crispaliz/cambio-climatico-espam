@@ -39,7 +39,7 @@ El docente devuelve observaciones numeradas (O1, O2, …). Atenderlas es un crit
 | Portada | Asignatura, título del capítulo, provincia, integrantes y fecha |
 | Contenido | Introducción, secciones 1 a 3 de la plantilla (con la **3.6, decisión preliminar**) con sus figuras y tablas, las **respuestas a las preguntas de los cuadernos integradas en el texto**, y los anexos A y B |
 | Extensión | 6 a 9 páginas sin portada ni anexos (la sección 3.6, hasta 1,5 páginas de texto, sin contar su tabla y su figura); letra de 11 puntos, interlineado 1,15 |
-| No se entrega aún | Secciones 4 (downscaling) y 5 (discusión y conclusiones) y anexo C: van en el definitivo |
+| No se entrega aún | Secciones 4 (downscaling) y 5 (discusión y conclusiones) y anexo C: van en el definitivo. El borrador se califica **solo con los pasos 1 a 3** de la práctica; el paso 4 (`RD3_03`, downscaling y corrección de sesgo de los extremos) se ejecuta después y se califica en la [sumativa](guia_sumativa.md#1-qué-prácticas-sostienen-cada-evaluación) |
 | Uso de IA | Permitido como apoyo si se declara en el anexo B (herramienta y para qué). Los números, las figuras, su lectura y **la decisión de la sección 3.6** deben ser del equipo |
 
 ## 3. Cómo armar el borrador, paso a paso
@@ -195,6 +195,6 @@ Si hay cortes de energía, de internet o inundaciones que impidan trabajar, avis
 
 ## 8. Cómo se devuelve la retroalimentación
 
-El docente devuelve el borrador el lunes 21 de diciembre, con la nota de cada criterio y observaciones numeradas por sección (O1, O2, …). Cada observación se responde en el **anexo C** del capítulo definitivo: qué se cambió y dónde, o por qué no se cambió, argumentado con los datos (ver la [guía sumativa](guia_sumativa.md#4-atención-a-las-observaciones-del-borrador)). La decisión de la sección 3.6 se revisa en la sección 5 del definitivo, ya con los resultados del downscaling.
+El docente devuelve el borrador el lunes 21 de diciembre, con la nota de cada criterio y observaciones numeradas por sección (O1, O2, …). Cada observación se responde en el **anexo C** del capítulo definitivo: qué se cambió y dónde, o por qué no se cambió, argumentado con los datos (ver la [guía sumativa](guia_sumativa.md#5-atención-a-las-observaciones-del-borrador)). La decisión de la sección 3.6 se revisa en la sección 5 del definitivo, ya con los resultados del downscaling.
 
 © 2026 Cristian Omar Paliz Acosta · ESPAM MFL · Todos los derechos reservados
