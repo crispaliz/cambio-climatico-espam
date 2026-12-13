@@ -28,8 +28,8 @@ Capítulo 1 (observaciones)  →  paso 1: balance de energía  →  paso 2: CMIP
 | Paso | Fecha | Cuaderno | Guía del cuaderno | Qué hace | Sección del capítulo |
 |---|---|---|---|---|---|
 | 1 | Mié 9 dic | `IA3_01_balance_energia`  | [guia_IA3_01](guia_IA3_01.md) | Modelo de balance de energía (TAC) | 1 |
-| 2 | Mié 16 dic | `IA3_02_historico_cmip6` (en preparación) | guia_IA3_02 (se publica con el cuaderno) | Simulación histórica de CMIP6 frente al capítulo 1; Atlas del IPCC | 2 |
-| 3 | Mié 23 dic | `IA3_03_evaluacion_modelos` (en preparación) | guia_IA3_03 (se publica con el cuaderno) | Métricas, diagrama de Taylor y ranking de modelos | 3 |
+| 2 | Mié 16 dic | `IA3_02_historico_cmip6`  | [guia_IA3_02](guia_IA3_02.md) | Simulación histórica de CMIP6 frente al capítulo 1; Atlas del IPCC | 2 |
+| 3 | Mié 23 dic | `IA3_03_evaluacion_modelos`  | [guia_IA3_03](guia_IA3_03.md) | Métricas, diagrama de Taylor y ranking de modelos | 3 |
 | 4 | Mié 30 dic | `IA3_04_downscaling_sesgo` (en preparación) | guia_IA3_04 (se publica con el cuaderno) | Downscaling y corrección de sesgo en las medias | 4 |
 
 Cada cuaderno tiene su guía con el paso a paso, lo que debe ver después de cada celda, cómo leer cada salida y qué hacer si algo sale mal. Las guías de los pasos que dicen «en preparación» se publican junto con su cuaderno. Todos los productos quedan en `Mi unidad/CC_Ambiental/practica-3/<provincia>/`.
@@ -79,13 +79,17 @@ Nada de esto se da por sabido: úselo tal como está y cítelo en su texto cuand
 | **Sesgo** | Error medio: cuánto se pasa o se queda corto el modelo | M̄ − Ō; en porcentaje, 100·(M̄ − Ō)/Ō | °C o mm/mes; % | Positivo: el modelo sobrestima. Negativo: subestima. 0 es lo ideal |
 | **RMSE** (raíz del error cuadrático medio) | Error típico de un mes cualquiera, sin que se cancelen los positivos con los negativos | √[Σ(Mᵢ − Oᵢ)² / 12] | La de la variable | Siempre ≥ 0; cuanto menor, mejor. Incluye el sesgo |
 | **Correlación** (r de Pearson) | Si el ciclo anual del modelo sube y baja a la vez que el observado | r entre los 12 valores de M y los 12 de O | Sin unidad (−1 a 1) | 1 = misma forma del ciclo anual. **No dice nada del tamaño del error**: un modelo puede tener r = 0,95 y estar 2 °C corrido |
-| **Variabilidad** (cociente de desviaciones) | Si el modelo tiene un ciclo anual tan marcado como el observado | σ_M / σ_O | Sin unidad | 1 es lo ideal; < 1, ciclo anual más plano; > 1, más exagerado |
-| **Diagrama de Taylor** | Una sola figura que muestra a la vez la correlación, la variabilidad y el error de cada modelo | Lo dibuja el cuaderno | — | La observación es un punto de referencia; el modelo más cercano a ese punto es el mejor en conjunto |
+| **Variabilidad** (cociente de desviaciones) | Si el modelo tiene un ciclo anual tan marcado como el observado | σ_M / σ_O, con σ = desviación estándar poblacional de los 12 meses (÷ 12, como DESVEST.P en Excel) | Sin unidad | 1 es lo ideal; < 1, ciclo anual más plano; > 1, más exagerado |
+| **Diagrama de Taylor** | Una sola figura que muestra a la vez la correlación, la variabilidad y el RMSE centrado de cada modelo | Lo dibuja el cuaderno | — | La observación es la estrella; el modelo más cercano a ella reproduce mejor la **forma y la amplitud** del ciclo anual. El diagrama **no muestra el sesgo**: léalo junto con la tabla de métricas |
+| **RMSE centrado** | El error que queda después de quitar el sesgo: errores de forma y de amplitud del ciclo anual | √[Σ((Mᵢ − M̄) − (Oᵢ − Ō))² / 12]. Se cumple RMSE² = sesgo² + RMSE centrado² | La de la variable | Es la distancia a la estrella en el diagrama de Taylor (dividida por σ_O) |
+| **Media del conjunto** | El promedio de los 12 modelos, mes por mes | Suma de los 12 valores del mes ÷ 12 | La de la variable | Suele equivocarse menos que la mayoría de los modelos porque los errores de unos compensan los de otros; no es un modelo físico |
 | **Ranking** | Orden de los modelos de mejor a peor | Para cada métrica se ordenan los modelos (1 = mejor); se suman los puestos; la menor suma va primero | Puestos | Diga siempre con qué variable y qué métricas se hizo: con otra variable el orden puede cambiar |
 | **Dispersión entre modelos** | Cuánto difieren los modelos entre sí | Del valor menor al mayor de los modelos (rango) | La de la variable | Es la **incertidumbre de modelo**; no es lo mismo que el sesgo de un modelo |
-| **CMIP6** | Sexta fase del Proyecto de Intercomparación de Modelos Acoplados: el conjunto de modelos globales (GCM) que usó el IPCC en el AR6 | Datos en ESGF y en la nube de Pangeo | — | Celdas de ~100 a 250 km |
+| **CMIP6** | Sexta fase del Proyecto de Intercomparación de Modelos Acoplados: el conjunto de modelos globales (GCM) que usó el IPCC en el AR6 | Datos en ESGF y en la nube de Pangeo | — | Celdas de ~100 a 500 km |
+| **ECS** | Sensibilidad climática de equilibrio: cuánto se calienta la Tierra al duplicar el CO₂, ya en equilibrio | La de cada modelo viene en `cmip6_modelos.csv` (Zelinka et al., 2020) | °C | La misma idea de E4 y E5 del paso 1; en los 12 modelos va de 2,5 a 5,6 °C |
 | **ESGF** | Earth System Grid Federation, la red de servidores que distribuye los datos de CMIP6 y CORDEX | — | — | Se cita como fuente de los datos |
 | **ERA5** | Reanálisis del ECMWF (Copernicus): un modelo que asimila observaciones, ~31 km | — | — | Se usa como «observación» de malla; no es una medición directa: dígalo como limitación |
+| **CORe** | Reanálisis de NOAA, ~0,7° (~78 km) | — | — | Segunda referencia: si ERA5 y CORe difieren mucho, la observación misma es incierta |
 | **CORDEX** | Proyecto de modelos regionales (RCM); el dominio de Sudamérica (SAM) tiene celdas de ~20–50 km | Sus corridas históricas terminan en 2005 y están forzadas por modelos de CMIP5 | — | Downscaling **dinámico**. Por eso se compara 1986–2005 con la observación del mismo periodo |
 | **Quantile mapping** (corrección con la estación) | Downscaling **estadístico**: ajusta la distribución del modelo para que coincida con la de la estación en el periodo de referencia | Lo hace el cuaderno del paso de downscaling | — | Corrige el sesgo, pero no arregla un ciclo anual mal simulado ni crea fenómenos que el modelo no tiene |
 | **NEX-GDDP-CMIP6** | Producto de la NASA con modelos CMIP6 ya corregidos y llevados a ~25 km | — | — | Se usa como referencia de un downscaling estadístico ya hecho |
@@ -95,7 +99,7 @@ Nada de esto se da por sabido: úselo tal como está y cítelo en su texto cuand
 
 **Si la estación del capítulo 1 tiene menos de 15 años completos en 1995–2014**, use ERA5 como referencia de la comparación y dígalo en la sección 2. El cuaderno recalcula la observación para 1995–2014: no use la climatología 1981–2024 del capítulo 1 para comparar con los modelos.
 
-**Cómo consultar el Atlas del IPCC (sección 2.3).** 1) Abra interactive-atlas.ipcc.ch. 2) Elija el conjunto **CMIP6**. 3) Elija la variable: temperatura media (T) o precipitación total (PR). 4) Elija el escenario **SSP2-4.5** y el periodo **2041–2060**, con cambio respecto de **1995–2014**. 5) En «Regions», elija **NWS** (North-Western South America). 6) Anote la **mediana** y el **rango** (percentiles 10 y 90) que muestra el resumen regional. 7) Cite: IPCC (2021). *Interactive Atlas* (Gutiérrez et al.). Cambridge University Press. Diga que es la región entera, no su provincia.
+**Cómo consultar el Atlas del IPCC (sección 2.3).** 1) Abra interactive-atlas.ipcc.ch. 2) Elija el conjunto **CMIP6** (los nombres de los menús pueden variar un poco entre versiones). 3) Elija la variable: temperatura media (T) o precipitación total (PR). 4) Elija el escenario **SSP2-4.5** y el periodo **2041–2060**, con cambio respecto de **1995–2014**. 5) En «Regions», elija **NWS** (North-Western South America); para **Galápagos**, que NWS no incluye, elija **EPO** (Equatorial Pacific Ocean). 6) Anote la **mediana** y el **rango** (percentiles 10 y 90) que muestra el resumen regional. 7) Cite: IPCC (2021). *Interactive Atlas* (Gutiérrez et al.). Cambridge University Press. Diga que es la región entera, no su provincia.
 
 ## Formato
 
