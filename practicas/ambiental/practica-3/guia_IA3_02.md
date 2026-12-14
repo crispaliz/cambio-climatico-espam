@@ -53,7 +53,7 @@ Cada sección del cuaderno tiene un recuadro **«Qué debe ver»**. Después de 
 
 | Qué hace | Qué debe ver | Si algo sale mal |
 |---|---|---|
-| Ejecuta. La primera vez trae del release del curso los tres archivos `cmip6_*` de su provincia (segundos) y los guarda en `CC_datos/<provincia>/`; las siguientes veces los lee de su Drive | Una tabla de 12 filas (centro, país, resolución, ECS y celdas en la provincia) y la línea `12 modelos · 1981-01 a 2014-12`. En Manabí, las celdas van de 3 (CanESM5, de 500 km) a 9 (EC-Earth3, de 100 km) | Si dice «El release no respondió», espere: extrae los modelos de Google Cloud en 3 a 10 minutos; no cierre la pestaña. Si se corta, ejecute de nuevo la celda. Si aparece el aviso de **1 o 2 celdas**, su provincia es más pequeña que la celda de algunos modelos: anótelo como limitación |
+| Ejecuta. La primera vez trae del release del curso los tres archivos `cmip6_*` de su provincia (segundos) y los guarda en `CC_datos/<provincia>/`; las siguientes veces los lee de su Drive | Una tabla de 12 filas (centro, país, resolución, ECS y celdas en la provincia) y la línea `12 modelos · 1981-01 a 2014-12`. En Manabí, las celdas van de 3 (CanESM5, de 500 km, e IPSL-CM6A-LR, de 250 km) a 9 (EC-Earth3, de 100 km) | Si dice «El release no respondió», espere: extrae los modelos de Google Cloud en 3 a 10 minutos; no cierre la pestaña. Si se corta, ejecute de nuevo la celda. Si aparece el aviso de **1 o 2 celdas**, su provincia es más pequeña que la celda de algunos modelos: anótelo como limitación |
 
 **Sección 5. La observación de referencia: ERA5, CORe y la estación**
 

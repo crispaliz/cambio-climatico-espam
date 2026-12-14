@@ -103,7 +103,7 @@ def ranking_ponderado(errores: pd.DataFrame, pesos: dict, excluidos=(), desempat
     usados = {c: float(w) for c, w in pesos.items() if c in errores and float(w) > 0}
     if not usados:
         raise ValueError("Ningún criterio disponible tiene peso: dé un peso mayor que 0 a por lo menos un criterio "
-                         "que tenga datos (sin el ONI no hay criterio El Niño).")
+                         "que tenga datos (en RD3_02, sin el ONI no hay criterio El Niño).")
     e = errores.drop(index=[m for m in excluidos if m in errores.index]).astype(float)
     if e.empty:
         raise ValueError("Se excluyeron todos los modelos: afloje las reglas de exclusión.")
