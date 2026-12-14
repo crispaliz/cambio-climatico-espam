@@ -1,6 +1,6 @@
 # Capítulo 3 — Modelos climáticos y su evaluación para la provincia
 
-**Cambio Climático · Ingeniería Ambiental · ESPAM MFL** · Plantilla CC-IAM-C3 · Versión 1.0 · diciembre de 2026
+**Cambio Climático · Ingeniería Ambiental · ESPAM MFL** · Plantilla CC-IAM-C3 · Versión 1.1 · diciembre de 2026
 
 Evidencia el **RA C** de la Unidad III: *comparar los fundamentos, alcances y limitaciones de los principales modelos climáticos utilizados en la simulación de escenarios de cambio climático*. Es el tercer capítulo del proyecto, que se defiende en la Unidad IV, y usa como referencia las observaciones del capítulo 1. En esta práctica se aplica la **TAC** (simulación digital): su evidencia es el registro de simulaciones del anexo A. Trabajo individual, la misma provincia de las prácticas 1 y 2.
 
@@ -13,8 +13,8 @@ Se escribe para un lector externo: **la unidad de gestión ambiental del GAD pro
 | | Borrador (formativa, 2 pts) · [guía y rúbrica](guia_formativa.md) | Capítulo definitivo (sumativa, 8 pts) · [guía y rúbrica](guia_sumativa.md) |
 |---|---|---|
 | Cuándo | Hasta el domingo 27 de diciembre de 2026, 23:59, o la fecha que fije el docente en el aula virtual | Capítulo hasta el domingo 17 de enero de 2027, 23:59; caso y presentación el martes 19 de enero de 2027, 07:30–09:30 (presencial): caso y primeras presentaciones; las demás presentaciones, en las sesiones siguientes según el orden publicado en el aula virtual |
-| Qué se entrega | Introducción, secciones 1 a 3 y anexos A y B | El capítulo completo, corregido con la retroalimentación, con las secciones 4 y 5 y el anexo C; además, la nota técnica del caso y la presentación |
-| Qué se revisa | Que los cuadernos estén bien ejecutados y que cada figura y cada número estén bien leídos | Que el análisis compare los modelos, justifique cuáles usar, atienda las observaciones y que el estudiante resuelva un problema nuevo con sus resultados |
+| Qué se entrega | Introducción, secciones 1 a 3 (con la 3.5, decisión preliminar) y anexos A y B | El capítulo completo, corregido con la retroalimentación, con las secciones 4 y 5 y el anexo C; además, la nota técnica del caso y la presentación |
+| Qué se revisa | Que los cuadernos estén bien ejecutados, que cada figura y cada número estén bien leídos y que el estudiante tome una decisión preliminar de qué modelos usar con criterios explícitos (habilidad blanda: resolución de problemas complejos) | Que el análisis compare los modelos, justifique cuáles usar, atienda las observaciones y que el estudiante resuelva un problema nuevo con sus resultados |
 | Extensión orientativa | 6 a 9 páginas sin portada ni anexos | 10 a 14 páginas sin portada ni anexos |
 | Si se pasa de la extensión | No se penaliza por sí mismo; pero un texto que repite o que no lee sus figuras baja en el criterio de forma | Igual |
 
@@ -29,7 +29,7 @@ Capítulo 1 (observaciones)  →  paso 1: balance de energía  →  paso 2: CMIP
 |---|---|---|---|---|---|
 | 1 | Mié 9 dic | `IA3_01_balance_energia`  | [guia_IA3_01](guia_IA3_01.md) | Modelo de balance de energía (TAC) | 1 |
 | 2 | Mié 16 dic | `IA3_02_historico_cmip6`  | [guia_IA3_02](guia_IA3_02.md) | Simulación histórica de CMIP6 frente al capítulo 1; Atlas del IPCC | 2 |
-| 3 | Mié 23 dic | `IA3_03_evaluacion_modelos`  | [guia_IA3_03](guia_IA3_03.md) | Métricas, diagrama de Taylor y ranking de modelos | 3 |
+| 3 | Mié 23 dic | `IA3_03_evaluacion_modelos`  | [guia_IA3_03](guia_IA3_03.md) | Métricas, diagrama de Taylor, ranking de modelos y decisión con criterios propios | 3 |
 | 4 | Mié 30 dic | `IA3_04_downscaling_sesgo` (en preparación) | guia_IA3_04 (se publica con el cuaderno) | Downscaling y corrección de sesgo en las medias | 4 |
 
 Cada cuaderno tiene su guía con el paso a paso, lo que debe ver después de cada celda, cómo leer cada salida y qué hacer si algo sale mal. Las guías de los pasos que dicen «en preparación» se publican junto con su cuaderno. Todos los productos quedan en `Mi unidad/CC_Ambiental/practica-3/<provincia>/`.
@@ -42,7 +42,7 @@ Ajústelo a las fechas del aula virtual: esas son las que valen.
 |---|---|---|
 | Mié 9 dic | Clase: `IA3_01` (balance de energía) | Registro de simulaciones; sección 1 en borrador |
 | Mié 16 dic | Clase: `IA3_02` (histórico de CMIP6 y Atlas del IPCC) | Sección 2 en borrador |
-| Mié 23 dic | Clase: `IA3_03` (evaluación de modelos) | Sección 3 en borrador |
+| Mié 23 dic | Clase: `IA3_03` (evaluación de modelos); sin docente, su sección 9 (decisión) | Sección 3 en borrador, con la 3.5 |
 | Jue 24 – dom 27 dic | Sin docente: completar las secciones 1 a 3 y los anexos A y B | **Borrador entregado (formativa)** |
 | Mar 29 dic | El docente devuelve las observaciones (O1, O2, …) | Retroalimentación |
 | Mié 30 dic | Clase: `IA3_04` (downscaling y corrección de sesgo) | Sección 4 en borrador |
@@ -58,11 +58,11 @@ Ajústelo a las fechas del aula virtual: esas son las que valen.
 | **Introducción** (media página) | La pregunta del capítulo; qué es un modelo climático y para qué lo necesita un estudio ambiental; qué datos del capítulo 1 sirven de referencia (variables, periodo, fuente); la cadena del análisis | Capítulo 1; sesión 3.1 | — | ✔ | ✔ |
 | **1. El modelo más simple** | 1.1 La ecuación del balance de energía y sus términos · 1.2 Qué produce el CO₂ y qué las retroalimentaciones (E2 frente a E3; E4 y E5) · 1.3 El albedo planetario y el del uso del suelo de su provincia · 1.4 Por qué un modelo de una caja no basta: lo que no tiene | `IA3_01_registro_simulaciones_*.csv`, `IA3_01_uso_suelo_*.csv`, gráficas `IA3_01_g1` a `g4` | `IA3_01`, preguntas 1–8 | ✔ | ✔ |
 | **2. Los modelos CMIP6 frente a su provincia** | 2.1 Los modelos usados (centro, resolución, sensibilidad) · 2.2 Climatología y ciclo anual 1995–2014 de los modelos frente a ERA5 y la estación del capítulo 1 · 2.3 Lo que dice el Atlas del IPCC para la región del noroeste de Sudamérica (NWS), siguiendo los pasos del glosario | Productos de `IA3_02` | `IA3_02` | ✔ | ✔ |
-| **3. Evaluación de los modelos** | 3.1 Métricas sobre la climatología 1995–2014 (los 12 valores mensuales del modelo frente a los 12 de la observación): sesgo, error cuadrático medio (RMSE), correlación y variabilidad, con su fórmula y su lectura · 3.2 Diagrama de Taylor · 3.3 Ranking de modelos y qué variable decide el orden · 3.4 Incertidumbre: por qué los modelos no coinciden (relación con E4 y E5 del paso 1) | Productos de `IA3_03` | `IA3_03` | ✔ | ✔ |
+| **3. Evaluación de los modelos** | 3.1 Métricas sobre la climatología 1995–2014 (los 12 valores mensuales del modelo frente a los 12 de la observación): sesgo, error cuadrático medio (RMSE), correlación y variabilidad, con su fórmula y su lectura · 3.2 Diagrama de Taylor · 3.3 Ranking de modelos y qué variable decide el orden · 3.4 Incertidumbre: por qué los modelos no coinciden (relación con E4 y E5 del paso 1) · 3.5 **Decisión preliminar**: qué modelos usar para proyectar el clima de la provincia, en cinco etapas (problema, alternativas, criterios y decisión, consecuencias y limitaciones, cómo se aplica); aquí se califica la habilidad blanda | Productos de `IA3_03`, incluidos el registro de decisiones y la tabla de alternativas | `IA3_03`, preguntas 1–8 | ✔ | ✔ |
 | **4. Downscaling y corrección de sesgo** | 4.1 Las tres versiones del clima de su provincia: CMIP6 sin ajustar, CORDEX (dinámico) y corrección con la estación (estadístico); NEX-GDDP como referencia · 4.2 Cuánto cambian las medias y el ciclo anual · 4.3 Qué gana y qué arriesga cada método | Productos de `IA3_04` | `IA3_04` | — | ✔ |
-| **5. Discusión y conclusiones** | Qué modelos usará en la Unidad IV y por qué; con qué método (sin ajustar, dinámico o estadístico); limitaciones (resolución, periodo, estación única, CMIP5 en CORDEX); qué implica para los impactos ambientales de su provincia; respuesta a la pregunta del capítulo | Todo lo anterior | — | — | ✔ |
+| **5. Discusión y conclusiones** | Qué modelos usará en la Unidad IV y por qué (revisa la decisión preliminar de la sección 3.5 con los resultados del downscaling); con qué método (sin ajustar, dinámico o estadístico); limitaciones (resolución, periodo, estación única, CMIP5 en CORDEX); qué implica para los impactos ambientales de su provincia; respuesta a la pregunta del capítulo | Todo lo anterior | — | — | ✔ |
 | **Anexo A** | Registro de simulaciones de `IA3_01` (evidencia de la TAC) | `IA3_01_registro_simulaciones_*.csv` | — | ✔ | ✔ |
-| **Anexo B** | Tabla completa de métricas por modelo y variable; enlaces a sus cuadernos; lista de archivos; declaración de uso de IA | `IA3_03`, `IA3_04` | — | ✔ | ✔ |
+| **Anexo B** | Tabla completa de métricas por modelo y variable; registro de decisiones completo (todas las ejecuciones de la sección 9 de `IA3_03`); enlaces a sus cuadernos; lista de archivos; declaración de uso de IA | `IA3_03`, `IA3_04` | — | ✔ | ✔ |
 | **Anexo C** | Matriz de atención a las observaciones del borrador | Observaciones del docente | — | — | ✔ |
 
 **Regla de oro:** cada afirmación sobre un modelo lleva **un número y su fuente** (el cuaderno y el archivo de donde sale). «El modelo X es mejor» no se califica; «el modelo X tiene el menor RMSE en la climatología mensual de la precipitación 1995–2014 (___ mm/mes, `IA3_03`)» sí.
@@ -85,6 +85,12 @@ Nada de esto se da por sabido: úselo tal como está y cítelo en su texto cuand
 | **Media del conjunto** | El promedio de los 12 modelos, mes por mes | Suma de los 12 valores del mes ÷ 12 | La de la variable | Suele equivocarse menos que la mayoría de los modelos porque los errores de unos compensan los de otros; no es un modelo físico |
 | **Ranking** | Orden de los modelos de mejor a peor | Para cada métrica se ordenan los modelos (1 = mejor); se suman los puestos; la menor suma va primero | Puestos | Diga siempre con qué variable y qué métricas se hizo: con otra variable el orden puede cambiar |
 | **Dispersión entre modelos** | Cuánto difieren los modelos entre sí | Del valor menor al mayor de los modelos (rango) | La de la variable | Es la **incertidumbre de modelo**; no es lo mismo que el sesgo de un modelo |
+| **Uso prioritario** | El uso o la amenaza ambiental del sitio del capítulo 2 que más depende del clima (agua para riego, un humedal, un cultivo, un embalse…) | Lo escribe el estudiante en la sección 9 de `IA3_03` | — | Decide qué rasgo del clima pesa más en la decisión |
+| **Alternativa** | Un conjunto de modelos para proyectar el clima: uno solo, tres, los 12… | La tabla de alternativas promedia, mes a mes, los modelos de cada una y la compara con ERA5 | — | Se lee el sesgo **junto con el rango**: un sesgo pequeño con un rango grande es una compensación, no un acierto |
+| **Peso** | Cuánto cuenta un criterio en la decisión | Un número de 0 (no cuenta) a 5 (cuenta mucho), con una razón escrita | — | Se fija según el uso prioritario, antes de ejecutar |
+| **Puntaje** | El puesto promedio ponderado de un modelo con los pesos elegidos | Σ (peso × puesto) / Σ pesos | Puestos | 1 = primero en todos los criterios; menor es mejor |
+| **Decisión robusta** | Una decisión que se mantiene cuando se cambian los pesos de forma razonable | Se comprueba comparando el criterio elegido (C2) con la línea base (C1, pesos iguales) | — | Si cambia, no está mal: hay que decir qué parte no es robusta |
+| **Registro de decisiones** | La lista de todas las ejecuciones de la sección 9 de `IA3_03`, con la hora de Ecuador | Lo guarda el cuaderno; nunca se borra una fila | — | Es la evidencia de cómo se decidió: va completo al anexo B |
 | **CMIP6** | Sexta fase del Proyecto de Intercomparación de Modelos Acoplados: el conjunto de modelos globales (GCM) que usó el IPCC en el AR6 | Datos en ESGF y en la nube de Pangeo | — | Celdas de ~100 a 500 km |
 | **ECS** | Sensibilidad climática de equilibrio: cuánto se calienta la Tierra al duplicar el CO₂, ya en equilibrio | La de cada modelo viene en `cmip6_modelos.csv` (Zelinka et al., 2020) | °C | La misma idea de E4 y E5 del paso 1; en los 12 modelos va de 2,5 a 5,6 °C |
 | **ESGF** | Earth System Grid Federation, la red de servidores que distribuye los datos de CMIP6 y CORDEX | — | — | Se cita como fuente de los datos |
@@ -132,6 +138,7 @@ Nada de esto se da por sabido: úselo tal como está y cítelo en su texto cuand
 | La misma provincia en todos los cuadernos y en el capítulo 1 | ✔ | ✔ |
 | Ningún aviso «⚠ Falta…» sin atender en los cuadernos (o explicado en el texto) | ✔ | ✔ |
 | El anexo A tiene el registro de simulaciones completo (E0–E8 y al menos un experimento propio) | ✔ | ✔ |
+| La sección 3.5 tiene las cinco etapas, y el registro de decisiones del anexo B tiene C1 y C2 | ✔ | ✔ |
 | Cada figura y tabla tiene número, título, unidad y fuente, y se lee en el texto | ✔ | ✔ |
 | Cada comparación entre modelos lleva un número | ✔ | ✔ |
 | Las respuestas de los cuadernos están integradas en las secciones | ✔ | ✔ |
