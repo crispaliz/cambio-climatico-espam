@@ -1,6 +1,6 @@
 # Guía de la evaluación sumativa — Capítulo 3 (definitivo, caso y presentación)
 
-**Cambio Climático · Ingeniería Ambiental · ESPAM MFL** · Guía CC-IAM-C3-S · Versión 1.0 · diciembre de 2026
+**Cambio Climático · Ingeniería Ambiental · ESPAM MFL** · Guía CC-IAM-C3-S · Versión 1.1 · diciembre de 2026
 
 | | |
 |---|---|
@@ -18,7 +18,7 @@ El borrador comprobó que los cuadernos estuvieran bien ejecutados y sus salidas
 
 1. **Corrige** lo que señalaron las observaciones del borrador (O1, O2, …) y lo documenta en el anexo C.
 2. **Completa** la sección 4 (downscaling y corrección de sesgo) y la sección 5 (discusión y conclusiones).
-3. **Decide** qué modelos y qué método usará en la Unidad IV, y lo justifica con sus métricas.
+3. **Decide** qué modelos y qué método usará en la Unidad IV, y lo justifica con sus métricas: revisa la decisión preliminar de la sección 3.5 del borrador con los resultados del downscaling.
 4. **Demuestra** que puede usar su análisis para resolver un problema nuevo (el caso) y **comunicarlo** (la presentación).
 
 ## 2. Qué se entrega
@@ -51,7 +51,7 @@ El día de la sumativa, el docente entrega a cada estudiante una **tarjeta de ca
 
 1. **Defina el problema con sus datos.** Qué decisión hay que tomar, para qué variable, en qué provincia y con qué restricción. Cite su tabla de métricas (`IA3_03`) y sus tres versiones del clima (`IA3_04`).
 2. **Genere al menos tres alternativas.** Por ejemplo: el mejor modelo, el promedio de los tres mejores, el conjunto completo con su rango, o una versión con downscaling.
-3. **Decida con criterios explícitos.** Escriba los criterios (qué métrica, qué variable, qué peso) **antes** de elegir. Para comprobar la decisión, vuelva a ordenar los modelos en `IA3_03` con la variable o la métrica que exige el caso (por ejemplo, solo la lluvia de la estación lluviosa) y compare el orden con el de su capítulo.
+3. **Decida con criterios explícitos.** Escriba los criterios (qué métrica, qué variable, qué peso) **antes** de elegir. Para comprobar la decisión, vuelva a ejecutar la sección 9 de `IA3_03` con los pesos que exige el caso y un nombre nuevo en `NOMBRE_CRITERIO` (por ejemplo `CASO`), y compare el orden con el de su sección 3.5. Es el mismo procedimiento de cinco etapas del borrador (sección 5 de la [guia_IA3_03](guia_IA3_03.md#5-la-decisión-resolución-de-problemas-complejos)).
 4. **Anticipe las consecuencias.** Qué pasa si se equivoca (subestimar o sobrestimar), quién se vería afectado y qué advertencia debe acompañar al resultado.
 5. **Diga cómo se aplica.** Quién usa el resultado, en qué instrumento (estudio de impacto ambiental, plan de manejo, PDOT) y cómo comunica la incertidumbre.
 
