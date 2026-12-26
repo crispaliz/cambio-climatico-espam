@@ -78,7 +78,7 @@ Las fechas son sugeridas; las que valen son las del aula virtual.
 
 Va **dentro del capítulo, en la sección 5.3**, y vale **1 punto** (criterio 6). No hay un caso aparte ni una nota técnica: se entrega con el capítulo, hasta el martes 5 de enero.
 
-**La idea en una frase:** otra persona de su provincia tiene que decidir algo con modelos climáticos, y usted le responde **con las tablas y figuras que sus cuadernos ya guardaron**. No necesita programar, ejecutar un cuaderno nuevo ni esperar a `IA3_04`: necesita abrir sus archivos, copiar los números correctos y decidir con ellos.
+**La idea en una frase:** otra persona de su provincia tiene que decidir algo con modelos climáticos, y usted le responde **con las tablas y figuras que sus cuadernos ya guardaron**. No necesita programar ni esperar a `IA3_04`: necesita abrir sus archivos, copiar los números correctos y decidir con ellos.
 
 ### 3.1 Abra sus salidas ya corridas
 
@@ -94,7 +94,7 @@ Los cuadernos [`IA3_02_historico_cmip6`](IA3_02_historico_cmip6.ipynb) e [`IA3_0
 | `IA3_02_g1_<provincia>.png` y `IA3_02_g2_<provincia>.png` | Ciclo anual de la temperatura (`g1`) y de la lluvia (`g2`) | Figura |
 | `IA3_03_g3_C2_<provincia>.png` | Modelos ordenados con sus pesos; los tres primeros, en verde | Figura |
 
-- **Cómo abrir un CSV sin dañarlo:** en una hoja de cálculo de Google nueva, elija *Archivo → Configuración → Configuración regional: Ecuador*; luego *Archivo → Importar*, busque el archivo en su Drive y en *Tipo de separador* escriba `;`. Las columnas usan coma decimal.
+- **Cómo abrir un CSV sin dañarlo:** en una hoja de cálculo de Google nueva, elija *Archivo → Configuración → Configuración regional: Ecuador*; luego *Archivo → Importar*, busque el archivo en su Drive y en *Tipo de separador* escriba `;`. En *Ubicación de importación* elija insertar una hoja nueva en ese mismo archivo, para conservar la configuración. Compruebe que los números tengan coma decimal. En las tablas de métricas y de ranking, la columna de los modelos es la primera y no tiene título.
 - **Si falta un archivo:** vuelva a ejecutar solo el cuaderno que lo produce (el nombre empieza con su código), con la misma provincia. Si en el de alternativas falta el bloque `C1` o el `C2`, vuelva a ejecutar la sección 9 de `IA3_03` como explica su [guía](guia_IA3_03.md#5-la-decisión-resolución-de-problemas-complejos).
 - **No mezcle provincias ni copie números de esta guía:** los de su capítulo salen de su carpeta.
 
@@ -111,14 +111,14 @@ Escoja **una**. Busque en sus archivos los datos que se indican y rellene la fra
 **Situación B. Quieren usar un solo modelo.** *El GAD quiere usar un solo modelo para su plan de adaptación agrícola: el de mayor correlación en la temperatura. ¿Lo acepta, lo rechaza o propone otra cosa?*
 
 1. En `metricas_temperatura`, busque la `r` más alta (sin la fila «Media del conjunto»). Ese es el modelo del GAD.
-2. En `metricas_precipitacion`, copie la fila **de ese mismo modelo** (`sesgo_pct`, `rmse`, `r`), y en `ranking`, sus dos puestos.
-3. En `climatologia`, compare su lluvia mes a mes con la de `ERA5`: anote en qué mes llueve más según el modelo y según ERA5.
+2. En `metricas_precipitacion`, copie la fila **de ese mismo modelo** (`sesgo_pct`, `rmse`, `r`), y en `ranking`, su «Puesto en temperatura» y su «Puesto en precipitación» (no use la columna que dice «ref. CORe»).
+3. En `climatologia`, filtre la columna `serie` para dejar solo ese modelo y `ERA5` (*Datos → Crear un filtro*), y compare su lluvia mes a mes con la de `ERA5`: anote en qué mes llueve más según el modelo y según ERA5.
 4. Rellene: «El GAD de **[lugar]** propone usar solo **[modelo]** para planificar **[cultivo]**, porque tiene la mayor correlación en la temperatura (r = **[__]**). Pero en la lluvia ocupa el puesto **[__]** de 12, con un sesgo de **[__ %]** y r = **[__]**.»
 
 **Situación C. Un estudio usa un modelo sin ajustar.** *Un estudio de impacto ambiental calcula la evapotranspiración de un ecosistema con la temperatura de un solo modelo, sin corregirla: el que más se equivoca en su provincia. ¿La usa tal cual, cambia de modelo o usa un conjunto?*
 
 1. En `metricas_temperatura`, busque el `sesgo` más grande **sin mirar el signo** (−3,1 es mayor que +2,0). Ese es el modelo del estudio.
-2. En `climatologia`, reste mes a mes `tas_C` del modelo menos `tas_C` de `ERA5`, y anote los dos meses con la diferencia más grande.
+2. En `climatologia`, filtre la columna `serie` para dejar solo ese modelo y `ERA5` (*Datos → Crear un filtro*). Reste mes a mes `tas_C` del modelo menos `tas_C` de `ERA5`, y anote los dos meses con la diferencia más grande.
 3. Rellene: «El estudio de **[proyecto]** en **[ecosistema y lugar]** usa la temperatura de **[modelo]** sin ajustar. Ese modelo es **[__ °C]** más **[cálido / frío]** que ERA5 en 1995–2014, y se equivoca más en **[mes]** (**[__ °C]**) y **[mes]** (**[__ °C]**).»
 4. Recuerde: con todo lo demás igual, una temperatura más alta que la real **sobrestima** la evapotranspiración, y una más baja la **subestima**.
 
@@ -138,10 +138,10 @@ Escriba **hasta 2 páginas**, con **un subtítulo por paso** y una figura.
 
 **Paso 2, cómo armar la tabla de alternativas:**
 
-1. Ponga una alternativa por fila. En las situaciones B y C, la primera fila es **el modelo que propone la otra persona**: sus números están en las dos tablas de `metricas`. Agregue las filas A, B y C del bloque `C2` de `alternativas`.
-2. Ponga tres columnas de error. Para lluvia: `Sesgo lluvia (%)`, `r ciclo lluvia` y `RMSE lluvia`. Para temperatura: `Sesgo temperatura`, `RMSE temperatura` y, si el uso también depende del agua, una de lluvia.
+1. Ponga una alternativa por fila. En las situaciones B y C, la primera fila es **el modelo que propone la otra persona**: sus números están en las dos tablas de `metricas`. Agregue las filas A, B y C del bloque `C2` de `alternativas`. En la situación C agregue también el modelo con el `sesgo` de temperatura más cercano a 0: es la alternativa «cambiar de modelo». En la Sierra puede quedar un sesgo de varios grados incluso con la mejor alternativa: dígalo en el paso 4.
+2. Ponga dos o tres columnas de error, las que importan para el uso. Si depende del agua: `Sesgo lluvia (%)` y `r ciclo lluvia`. Si depende de la temperatura: `Sesgo temperatura (°C)` y `RMSE temperatura (°C)`. Si depende de las dos, combínelas, como en el ejemplo de 3.4.
 3. Compare la columna `Modelos`: dos alternativas con los mismos modelos cuentan como **una**.
-4. En la situación A, si le quedan menos de tres alternativas distintas, forme un trío usted (por ejemplo, los tres primeros en precipitación del `ranking`), escríbalo en `ALTERNATIVA_PROPIA` y vuelva a ejecutar la sección 9 de `IA3_03`: aparecerá como alternativa E. Es el único caso en que hace falta ejecutar algo.
+4. En la situación A, si le quedan menos de tres alternativas distintas, forme un trío usted (por ejemplo, los tres primeros en precipitación del `ranking`) y compruebe que no esté ya en la columna `Modelos`; si está, cambie el tercero por el cuarto. Para obtener sus números, abra `IA3_03`, ejecute las secciones 1 a 8 y, en la sección 9, escriba `C2` en `NOMBRE_CRITERIO` con **el mismo uso, los mismos pesos y los mismos descartes de su C2** (están en `IA3_03_registro_decisiones_<provincia>.csv`), ponga el trío en `ALTERNATIVA_PROPIA` y ejecute: aparecerá como alternativa E. Si cambia los pesos, reemplaza su C2. Con las salidas de prueba, solo en Azuay hizo falta este paso.
 
 **Paso 3, cómo decidir con una cuenta sencilla:**
 
@@ -157,7 +157,7 @@ Escriba **hasta 2 páginas**, con **un subtítulo por paso** y una figura.
 
 *Los números son de una ejecución real de los cuadernos (26 de diciembre de 2026); el lugar y el cultivo son inventados. Copie la forma, no la decisión ni las cifras.*
 
-**1. El problema.** El GAD propone usar solo ACCESS-CM2 para planificar la siembra de maíz de temporal, porque tiene la mayor correlación en la temperatura (r = 0,93). Pero en la lluvia ocupa el puesto 10 de 12, con un sesgo de +238 % y r = −0,61: su mes más lluvioso es septiembre (427 mm), cuando ERA5 da 46 mm; en ERA5 es febrero (253 mm).
+**1. El problema.** El GAD propone usar solo ACCESS-CM2 para planificar la siembra de maíz de temporal, porque tiene la mayor correlación en la temperatura (r = 0,93). Pero en la lluvia ocupa el puesto 10 de 12, con un sesgo de +238 % y r = −0,61: su mes más lluvioso es septiembre (427 mm), cuando ERA5 da 46 mm; en ERA5 es febrero (253 mm). La restricción es que el GAD quiere trabajar con un solo modelo. La Figura 5.1 (`IA3_02_g2_santa_elena.png`) muestra el ciclo anual: compare la línea de ACCESS-CM2, que casi no baja en la época seca, con la línea negra de ERA5.
 
 **2. Las alternativas.** Entre paréntesis, el puesto en cada columna.
 
