@@ -186,7 +186,7 @@ Si hay cortes de energía, de internet o inundaciones que impidan trabajar, avis
 - *En proceso:* «EC-Earth3 tiene una correlación alta (0,82) y poco error.»
 - *Logrado:* «EC-Earth3 reproduce la forma del ciclo anual de la lluvia (r = 0,82), pero en su climatología 1995–2014 llueve el triple que ERA5 (sesgo +266 mm/mes, +207 %). Una correlación alta indica que **los meses suben y bajan a la vez** que en la observación, no que los valores sean correctos: por eso su RMSE (273 mm/mes) es más del triple que el de CESM2 (76 mm/mes), que tiene r = 0,87 y un sesgo de +31 %.»
 
-**Criterio 4, la decisión (habilidad blanda).** *(Santa Elena, provincia que no tiene ningún equipo; el ejemplo completo está en la sección 5.4 de la [guia_RD3_02](guia_RD3_02.md#54-ejemplo-resuelto-santa-elena))*
+**Criterio 4, la decisión (habilidad blanda).** *(Santa Elena, provincia que no tiene ningún equipo; el ejemplo completo está en la sección 5.5 de la [guia_RD3_02](guia_RD3_02.md#55-ejemplo-resuelto-santa-elena))*
 
 - *Inicial:* «Se recomienda usar los modelos que mejor representan el clima de la provincia, considerando la incertidumbre.» (Serviría para cualquier provincia.)
 - *En proceso:* «Usaremos MRI-ESM2-0 porque es el primero en los dos rankings.» (Una sola alternativa, sin criterios propios ni consecuencias.)

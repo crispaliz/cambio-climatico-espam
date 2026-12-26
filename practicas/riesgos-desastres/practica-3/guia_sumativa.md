@@ -11,7 +11,7 @@
 | Producto | Capítulo 3 completo según la [plantilla](capitulo-3_plantilla.md), con el anexo C; nota técnica del caso; presentación oral |
 | Trabajo | En equipo de dos, la misma provincia de las prácticas 1 y 2; la presentación se califica a cada integrante |
 | Valor | **8 puntos**: 8 criterios de 1,00, con 5 niveles de logro |
-| Entrega | Capítulo definitivo hasta el **domingo 17 de enero de 2027, 23:59**; caso y presentación el **lunes 18 de enero de 2027, 10:00–12:00 (virtual)** (o en la modalidad de contingencia, sección 6) |
+| Entrega | Capítulo definitivo hasta el **domingo 17 de enero de 2027, 23:59**; presentación el **lunes 18 de enero de 2027, 10:00–12:00 (virtual)**; caso publicado ese mismo día a las 08:00 y nota técnica hasta el **martes 19 de enero de 2027, 23:59** (o en la modalidad de contingencia, sección 6) |
 
 ## 1. Qué prácticas sostienen cada evaluación
 
@@ -21,7 +21,7 @@ El capítulo 3 se construye con **cuatro pasos de práctica**. La formativa (bor
 |---|---|---|---|---|---|
 | 1 | `RD3_01_balance_energia` · [guia_RD3_01](guia_RD3_01.md) | Modelo de balance de energía y primera estimación del cambio del Rx1day | Vie 11 dic | ✔ Sección 1 | ✔ Sección 1, corregida |
 | 2 y 3 | `RD3_02_evaluacion_modelos` · [guia_RD3_02](guia_RD3_02.md) | CMIP6 histórico frente a la observación; métricas, extremos, El Niño, rankings, incertidumbre y decisión preliminar | Vie 18 dic | ✔ Secciones 2 y 3 (con la 3.6) | ✔ Secciones 2 y 3, corregidas |
-| **4** | **`RD3_03_downscaling_sesgo`** · guia_RD3_03 (se publica con el cuaderno) | **Downscaling y corrección de sesgo aplicados a los extremos** (Rx1day y R95p) de su provincia: CMIP6 sin ajustar, CORDEX del dominio Sudamérica (downscaling dinámico, forzado por CMIP5, comparado en 1986–2005), corrección con la estación por *quantile mapping* (downscaling estadístico) y NEX-GDDP-CMIP6 como referencia | Teoría: lun 21 dic (clase virtual). Práctica: vie 25 dic (feriado, sin docente, con la guía) | — | ✔ **Sección 4 (nueva)**, y base de la sección 5, del caso y de la presentación |
+| **4** | **`RD3_03_downscaling_sesgo`** · guia_RD3_03 (**en preparación**: los dos se publican juntos en esta carpeta) | **Downscaling y corrección de sesgo aplicados a los extremos** (Rx1day y R95p) de su provincia: CMIP6 sin ajustar, CORDEX del dominio Sudamérica (downscaling dinámico, forzado por CMIP5, comparado en 1986–2005), corrección con la estación por *quantile mapping* (downscaling estadístico) y NEX-GDDP-CMIP6 como referencia | Teoría: lun 21 dic (clase virtual). Práctica: vie 25 dic (feriado, sin docente, con la guía) | — | ✔ **Sección 4 (nueva)**, y base de la sección 5, del caso y de la presentación |
 
 **Qué debe hacer con el paso 4:**
 1. Ejecutarlo con **la misma provincia** y en el mismo Drive oficial del borrador: usa los archivos `cmip6_*` que dejó `RD3_02` en `CC_datos/<provincia>/` y la estación del capítulo 1.
