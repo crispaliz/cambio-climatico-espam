@@ -105,7 +105,7 @@ def leer_productos(repo_dir) -> pd.DataFrame:
 
 
 # ------------------------------------------------------------------ comparación
-def fila(clim_t, obs_t, clim_p, obs_p, core_p=None, core_t=None) -> dict:
+def fila(clim_t, obs_t, clim_p, obs_p, core_p=None, core_t=None, red_p=None) -> dict:
     """Una fila de la tabla de versiones: el conjunto (promedio mes a mes de sus modelos) frente a la observación."""
     out = {"N": int(max(clim_t.shape[1], clim_p.shape[1]))}
     mt = ev.metricas(clim_t.mean(axis=1), obs_t)
@@ -117,6 +117,8 @@ def fila(clim_t, obs_t, clim_p, obs_p, core_p=None, core_t=None) -> dict:
         out["Sesgo T, ref. CORe (°C)"] = ev.metricas(clim_t.mean(axis=1), core_t)["sesgo"]
     if core_p is not None:
         out["RMSE lluvia, ref. CORe"] = ev.metricas(clim_p.mean(axis=1), core_p)["rmse"]
+    if red_p is not None:
+        out["Sesgo lluvia, ref. estaciones (%)"] = ev.metricas(clim_p.mean(axis=1), red_p, relativa=True)["sesgo_pct"]
     return out
 
 

@@ -67,11 +67,13 @@ def indice(base: pathlib.Path):
     for s, n in sorted(provincias().items()):
         r = base / "CC_Ambiental" / "practica-3" / s
         v = pd.read_csv(r / f"IA3_04_versiones_{s}.csv", sep=";", decimal=",", encoding="utf-8-sig")
+        x = v[v["Versión"].str.startswith("CORDEX")]
         v = v[(v["Periodo"] == "1995–2014") & v["Versión"].str.contains("elegidos")].set_index("Versión")
         o = pd.read_csv(RAIZ / "datos" / "downscaling" / f"observacion_{s}.csv", sep=";", decimal=",", encoding="utf-8-sig",
                         parse_dates=["fecha"], index_col="fecha").loc["1995":"2014"].mean()
         num = lambda x, f: "—" if pd.isna(x) else re.sub(r"^[+-](0(\.0)?)$", r"\1", format(x, f)).replace(".", ",").replace("-", "−")
         cel = [f"{num(v.loc[i, 'Sesgo T (°C)'], '+.1f')} °C / {num(v.loc[i, 'Sesgo lluvia (%)'], '+.0f')} %" for i in v.index]
+        cel += [f"{num(x['Sesgo T (°C)'].iloc[0], '+.1f')} °C / {num(x['Sesgo lluvia (%)'].iloc[0], '+.0f')} %" if len(x) else "—"]
         filas.append(f"| [{n}]({s}.ipynb) | {num(o.ERA5_pr, '.0f')} / {num(o.CORe_pr, '.0f')} / {num(o.INAMHI_pr, '.0f')} | " + " | ".join(cel) + " |")
     (SALIDAS / "README.md").write_text("""# IA3_04 · Salidas ya corridas, una por provincia
 
@@ -81,12 +83,12 @@ El cuaderno [`IA3_04_downscaling_sesgo`](../IA3_04_downscaling_sesgo.ipynb) ya e
 
 **Qué debe saber:** las filas «elegidos» usan los tres primeros modelos del ranking del curso (temperatura y lluvia). Si en la sección 3.5 eligió otros, ejecute el cuaderno: esas filas cambian. Las filas «los 12» son iguales para todos.
 
-## Resumen por provincia (1995–2014)
+## Resumen por provincia (1995–2014, salvo CORDEX)
 
-La segunda columna es la lluvia observada en mm/mes según ERA5, CORe y el promedio de las estaciones del INAMHI. Las tres últimas son el sesgo de la temperatura y de la lluvia **frente a ERA5**, con los tres primeros modelos del ranking.
+La segunda columna es la lluvia observada en mm/mes según ERA5, CORe y el promedio de las estaciones del INAMHI. Las cuatro últimas son el sesgo de la temperatura y de la lluvia **frente a ERA5**: las de CMIP6 y NEX-GDDP, con los tres primeros modelos del ranking; la de CORDEX, con sus 11 corridas y en **otro periodo** (1986–2005), así que no se compara directamente con las demás.
 
-| Provincia | Lluvia: ERA5 / CORe / estaciones | CMIP6 sin ajustar | CMIP6 corregido con ERA5 | NEX-GDDP |
-|---|---|---|---|---|
+| Provincia | Lluvia: ERA5 / CORe / estaciones | CMIP6 sin ajustar | CMIP6 corregido con ERA5 | NEX-GDDP | CORDEX (1986–2005) |
+|---|---|---|---|---|---|
 """ + "\n".join(filas) + """
 
 **Cómo leer la tabla.** Donde la lluvia de ERA5 es mucho mayor que la de las estaciones, un sesgo cercano a 0 % frente a ERA5 **no** quiere decir que la lluvia sea correcta. Mire la sección 7.1 del cuaderno.

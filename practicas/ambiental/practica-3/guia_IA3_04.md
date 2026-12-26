@@ -33,7 +33,7 @@
 2. **Corregir el sesgo es ajustar una balanza.** *Si la balanza de la tienda siempre marca 2 libras de más, se le restan 2 libras.* En la temperatura se **suma** una diferencia (Δ). En la lluvia se **multiplica** por un factor (f), porque restar podría dar lluvia negativa. Se hace mes por mes.
 3. **Se ajusta con unos años y se comprueba con otros.** La corrección se calcula con **1981–1994** y se prueba en **1995–2014**. *Es estudiar con un cuestionario y rendir con otro.* Si se probara con los mismos años, el error saldría 0 y no demostraría nada.
 4. **La corrección copia a su referencia, con sus errores.** *Si copia la tarea del compañero, copia también lo que él hizo mal.* Por eso hay que decir siempre **con qué** se corrigió. ERA5 no es una medición: es un modelo que incorpora observaciones. En la Sierra da entre 1,4 y 6 veces la lluvia de las estaciones, y en la Costa también se pasa: 3,1 veces en Los Ríos, 2,8 en El Oro, 2,5 en Guayas y 2,4 en Santa Elena. En Manabí y en la Amazonía se parecen más.
-5. **CORDEX vive en otro periodo.** Sus corridas están forzadas por modelos de **CMIP5** (la generación anterior) y su parte histórica termina en **2005**. Se compara con la observación de **1986–2005**, en una tabla aparte.
+5. **CORDEX vive en otro periodo.** Sus corridas están forzadas por modelos de **CMIP5** (la generación anterior) y su parte histórica termina en **2005**. Se compara con la observación de **1986–2005**, en una tabla aparte. El curso usa 11 corridas: 10 con el modelo regional RCA4 (Suecia) y 1 con REMO2009 (Alemania).
 
 **Siglas que verá:** **SAM-44**, el dominio de Sudamérica de CORDEX con celdas de 0,44° (unos 50 km). **GMFD**, la observación con que la NASA ajustó NEX-GDDP: combina reanálisis y estaciones, y la hizo la Universidad de Princeton. **Cuantiles**: ajustar por cuantiles es corregir por separado los días secos, los normales y los muy lluviosos, no solo el promedio. **METAR**, los reportes del tiempo de los aeropuertos.
 
@@ -66,7 +66,7 @@
 | **5. Un mes con la calculadora** · *Escriba aquí* | Elige modelo y mes y repite las dos cuentas | Cuatro líneas de temperatura y cuatro de lluvia | Una o dos unidades en el último decimal son de redondeo |
 | **6. Antes y después** | Lee la tabla y la figura `g1` | 12 filas; las líneas de `g1` se juntan cerca de ERA5 | Los avisos ⚠ de factores altos son resultados, no errores |
 | **6.1 Lo que no arregla** | Lee la figura `g2` | Tabla de 4 filas; dos correcciones del mismo modelo | — |
-| **7. Las cuatro versiones** | Lee las tablas A y B y las figuras `g3` y `g4` | Tabla A (1995–2014) y tabla B (1986–2005) | — |
+| **7. Las cuatro versiones** | Lee las tablas A y B y las figuras `g3` y `g4` | Tabla A (6 filas, 1995–2014), tabla B (5 filas, 1986–2005) y una frase que compara los dos modelos regionales de CORDEX | — |
 | **7.1 Tres jueces para la lluvia** | Compara ERA5, CORe y estaciones, y lee `g5` | Una tabla con sesgo y RMSE según cada juez y otra con el detalle de las estaciones | En Galápagos hay solo dos jueces: no tiene estaciones del INAMHI con serie completa |
 | **8. Mes a mes** | Busca sus meses importantes | Frases por versión y dos tablas de 12 meses (temperatura y lluvia) | — |
 | **9. La estación** | Lee `g6` (lluvia) | Tabla de seis filas | «Ninguna variable de la estación tiene años suficientes»: en Galápagos es lo esperado |
@@ -114,7 +114,16 @@ Para cada salida: qué muestra, cómo se lee, el ejemplo de Manabí y el error f
 | CMIP6 corregido con ERA5 | +0,26 | 0,29 | +1,17 | 0 | 0 | 10 | 1,00 |
 | NEX-GDDP | +1,21 | 1,21 | +2,12 | −13 | −10 | 27 | 0,97 |
 
-**Tabla B (1986–2005; ERA5: 24,0 °C y 130 mm/mes).** En los años de CORDEX, los modelos elegidos sin ajustar difieren de ERA5 en +0,11 °C y +73 mm/mes (+56 %), con una r de 0,84. La fila de CORDEX se compara **solo** con esos números: si su sesgo y su RMSE son menores, el modelo regional mejoró a los globales; si no, no.
+**Ejemplo (Manabí, tabla B, 1986–2005; ERA5: 24,0 °C y 130 mm/mes):**
+
+| Versión | Corridas | Sesgo T (°C) | RMSE T (°C) | Sesgo lluvia (mm/mes) | Sesgo lluvia (%) | RMSE lluvia (mm/mes) | r lluvia |
+|---|---|---|---|---|---|---|---|
+| CORDEX, todas | 11 | −0,20 | 0,70 | +469 | +362 | 482 | 0,12 |
+| CORDEX, solo RCA4 | 10 | −0,34 | 0,76 | +516 | +398 | 530 | 0,00 |
+| CORDEX, solo REMO2009 | 1 | +1,13 | 1,31 | −8 | −6 | 75 | 0,76 |
+| CMIP6 sin ajustar, elegidos | 3 | +0,11 | 0,55 | +73 | +56 | 92 | 0,84 |
+
+**Cómo se lee la tabla B (Manabí):** «CORDEX no mejora la lluvia de los modelos globales en Manabí: sus 11 corridas dan 4,6 veces la de ERA5. El problema es del modelo regional RCA4: con el mismo modelo global (MPI-ESM-LR), RCA4 da 522 mm/mes y REMO2009, 122 (ERA5: 130). Más detalle no garantiza más acierto.» *Es como una cámara de más píxeles mal enfocada.* Si en su provincia pasa lo contrario, dígalo con sus números. Una sola corrida de REMO2009 alcanza para mostrar que el modelo regional importa, no para decir que REMO2009 es mejor en general.
 
 **Cómo se leen, en cinco reglas:**
 1. **Sesgo y RMSE juntos.** Sin ajustar, el sesgo de la temperatura es casi 0 (+0,03 °C) y el RMSE es 0,49 °C: hay meses cálidos de más y meses fríos de más que se cancelan. Corregido, el sesgo sube a +0,26 °C, pero el RMSE baja a 0,29 °C: el error típico de un mes es menor.
@@ -171,7 +180,9 @@ Son **dos tablas porque hay dos jueces**. No compare un número de la primera co
 | CMIP6 sin ajustar (elegidos) | 1995–2014 | | | | | | | — | — |
 | CMIP6 corregido con ERA5 | 1995–2014 | | | | | | | | |
 | NEX-GDDP | 1995–2014 | | | | | | | | |
-| CORDEX | 1986–2005 | | | | | | | | |
+| CORDEX, todas las corridas | 1986–2005 | | | | | | | | |
+| CORDEX, solo RCA4 | 1986–2005 | | | | | | | — | — |
+| CORDEX, solo REMO2009 | 1986–2005 | | | | | | | — | — |
 | CMIP6 sin ajustar, en los años de CORDEX | 1986–2005 | | | | | | | — | — |
 
 **Hoja 2. Juez: las estaciones, solo lluvia, 1995–2014** (sección 7.1, tabla «Detalle con el juez “estaciones”», y última frase de la sección 8)
@@ -202,6 +213,7 @@ Son **dos tablas porque hay dos jueces**. No compare un número de la primera co
 |---|---|
 | «La corrección de sesgo mejoró los modelos.» | «Corregidos con ERA5 de 1981–1994, los tres modelos pasan de +60 % a 0 % de lluvia en 1995–2014 y su RMSE baja de 95 a 10 mm/mes (Tabla 4.1). Parte de esa ventaja se debe a que se miden con la misma base con que se corrigieron: frente a las 73 estaciones, el sesgo es de +12 %.» |
 | «NEX-GDDP es malo en temperatura.» | «NEX-GDDP es más cálido que ERA5 en todos los meses (de +1,0 a +1,4 °C). Se ajustó con GMFD, otra observación, y eso puede explicar buena parte de la diferencia: ERA5 y CORe tampoco coinciden (difieren 0,9 °C).» |
+| «CORDEX es mejor porque tiene más resolución.» | «En 1986–2005, las 11 corridas de CORDEX dan +362 % de lluvia frente a ERA5, y los modelos globales elegidos, +56 %. Con más resolución, el modelo regional RCA4 empeora la lluvia de Manabí.» |
 | «La corrección tiene limitaciones.» | «La corrección no arregla la física: con un solo factor, ACCESS-CM2 acierta el total del año (1510 mm frente a 1546 mm), pero mantiene su máximo en agosto (r = −0,74), cuando en Manabí es febrero.» |
 
 **Plantilla para 5.1:** «Mantengo / cambio los modelos ___, ___ y ___ de la sección 3.5, porque ___ (número antes de corregir). En la Unidad IV trabajaré con el método ___, porque frente a ___ (juez) su sesgo de ___ es ___ y en los meses ___, que son los que importan para ___, su error es ___. Acepto el riesgo de que ___.»
@@ -224,6 +236,7 @@ Son **dos tablas porque hay dos jueces**. No compare un número de la primera co
 | «⚠ La versión más cercana en la lluvia CAMBIA según la observación» | La respuesta depende del juez | Diga con qué juez concluye y por qué |
 | «⚠ Galápagos…» | Las islas son más pequeñas que una celda | Es la primera limitación de su capítulo |
 | «⚠ Los datos de CORDEX todavía no están…» | Falta actualizar el código del curso | **Entorno de ejecución › Desconectar y eliminar**, y ejecute todo de nuevo. Si sigue, avise al docente |
+| «⚠ Con el mismo modelo global, un modelo regional da 1,5 veces o más la lluvia del otro» | El resultado de CORDEX depende del modelo regional | Escriba «CORDEX con RCA4» o «con REMO2009», no solo «CORDEX», y úselo como riesgo en 4.3 |
 | «No reconozco estos modelos» | Un nombre está mal escrito | Copie los nombres de la lista del mensaje |
 
 ## 7. Si no hay internet o no hay energía
@@ -275,7 +288,7 @@ En la **Unidad IV** proyectará el clima de su provincia con los modelos y el m�
 |---|---|---|
 | CMIP6 | Pangeo/ESGF, los 12 modelos de los pasos 2 y 3 | Promediados sobre la provincia |
 | NEX-GDDP-CMIP6, v2.0 | NASA; Thrasher et al. (2022), *Scientific Data* 9, 262, doi:10.1038/s41597-022-01393-4 | Ajustado con GMFD 1960–2014; ~25 km. CESM2 usa otra corrida (r4i1p1f1) que la del paso 2 (r1i1p1f1) |
-| CORDEX SAM-44 | ESGF; modelos regionales forzados por CMIP5 | ~50 km; histórico hasta 2005 |
+| CORDEX SAM-44 | ESGF; 11 corridas históricas: RCA4 v3 (SMHI) con 10 modelos globales de CMIP5 y REMO2009 v1 (MPI-CSC) con MPI-ESM-LR | ~50 km; histórico hasta 2005 |
 | ERA5 y CORe | Los mismos de las prácticas 1 y 2 | Reanálisis: modelos que incorporan observaciones |
 | Estaciones del INAMHI | Repositorio del curso | Promedio de la provincia por polígonos de Thiessen; vacíos rellenados |
 | Método de corrección | Escalamiento lineal mensual; Teutschbein y Seibert (2012), *Journal of Hydrology* 456–457, 12–29, doi:10.1016/j.jhydrol.2012.05.052 | Corrige medias, no extremos |
