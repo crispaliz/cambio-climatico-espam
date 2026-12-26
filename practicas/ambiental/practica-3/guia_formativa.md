@@ -28,7 +28,7 @@ El borrador es la **primera versión del trabajo final de la unidad**. No busca 
 4. Que **lee cada figura correctamente** y no confunde las métricas ni el error con la incertidumbre (criterios 2 y 3).
 5. Que **resuelve un problema complejo con sus resultados**: decide qué modelos usar con criterios explícitos, compara alternativas, anticipa consecuencias y dice cómo se aplicaría (habilidad blanda, criterio 4).
 
-El docente devuelve observaciones numeradas (O1, O2, …). Atenderlas es un criterio de la [evaluación sumativa](guia_sumativa.md) (criterio 7, 1 punto). La habilidad blanda se vuelve a calificar en la sumativa con un caso nuevo (criterio 6, 1 punto): la retroalimentación de la sección 3.5 sirve para llegar preparado.
+El docente devuelve observaciones numeradas (O1, O2, …). Atenderlas es un criterio de la [evaluación sumativa](guia_sumativa.md) (criterio 7, 1 punto). La habilidad blanda se vuelve a calificar en la sumativa con un problema nuevo, dentro del capítulo (sección 5.3; criterio 6, 1 punto): la retroalimentación de la sección 3.5 sirve para llegar preparado.
 
 ## 2. Qué se entrega
 
@@ -161,7 +161,7 @@ Cinco criterios de **0,40 puntos** cada uno, con cinco niveles de logro. La nota
 
 **Cada falta se califica una sola vez.** Que el registro de decisiones tenga C1 y C2 y que los pesos del texto coincidan con él se revisa solo en el criterio 4, elemento (c). El criterio 5 revisa solo que el registro esté completo en el anexo B.
 
-**La decisión no se califica por el modelo elegido**, sino por cómo se llegó a ella. Dos estudiantes de la misma provincia pueden elegir modelos distintos y los dos tener «Logrado» si justifican con sus números. Las alternativas A, B, C y D del cuaderno cuentan como distintas aunque compartan algunos modelos; dos alternativas con exactamente los mismos modelos cuentan como una. Las cinco etapas son las mismas que la sumativa pide en el caso (criterio 6); en el borrador se piden además dos limitaciones, porque aquí la decisión es sobre su propia comparación.
+**La decisión no se califica por el modelo elegido**, sino por cómo se llegó a ella. Dos estudiantes de la misma provincia pueden elegir modelos distintos y los dos tener «Logrado» si justifican con sus números. Las alternativas A, B, C y D del cuaderno cuentan como distintas aunque compartan algunos modelos; dos alternativas con exactamente los mismos modelos cuentan como una. Las cinco etapas son las mismas que la sumativa pide en la sección 5.3 (criterio 6); en el borrador se piden además dos limitaciones, porque aquí la decisión es sobre su propia comparación.
 
 **Penalizaciones** (se descuentan del total del borrador; la nota mínima es 0):
 

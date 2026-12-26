@@ -12,10 +12,10 @@ Se escribe para un lector externo: **la unidad de gestión ambiental del GAD pro
 
 | | Borrador (formativa, 2 pts) · [guía y rúbrica](guia_formativa.md) | Capítulo definitivo (sumativa, 8 pts) · [guía y rúbrica](guia_sumativa.md) |
 |---|---|---|
-| Cuándo | Hasta el martes 29 de diciembre de 2026, 23:59 | Capítulo, con el enlace a la presentación en video, hasta el martes 5 de enero de 2027, 23:59; caso, en la fecha que anuncie el docente en el aula virtual |
-| Qué se entrega | Introducción, secciones 1 a 3 (con la 3.5, decisión preliminar) y anexos A y B | El capítulo completo, corregido con la retroalimentación, con las secciones 4 y 5 y el anexo C; además, el enlace a la presentación en video (10 minutos como máximo) en la portada, y la nota técnica del caso |
+| Cuándo | Hasta el martes 29 de diciembre de 2026, 23:59 | Capítulo, con el enlace a la presentación en video, hasta el martes 5 de enero de 2027, 23:59 |
+| Qué se entrega | Introducción, secciones 1 a 3 (con la 3.5, decisión preliminar) y anexos A y B | El capítulo completo, corregido con la retroalimentación, con las secciones 4 y 5 y el anexo C; además, el enlace a la presentación en video (10 minutos como máximo) en la portada |
 | Qué se revisa | Que los cuadernos estén bien ejecutados, que cada figura y cada número estén bien leídos y que el estudiante tome una decisión preliminar de qué modelos usar con criterios explícitos (habilidad blanda: resolución de problemas complejos) | Que el análisis compare los modelos, justifique cuáles usar, atienda las observaciones y que el estudiante resuelva un problema nuevo con sus resultados |
-| Extensión orientativa | 6 a 9 páginas sin portada ni anexos | 10 a 14 páginas sin portada ni anexos |
+| Extensión orientativa | 6 a 9 páginas sin portada ni anexos | 12 a 16 páginas sin portada ni anexos |
 | Si se pasa de la extensión | No se penaliza por sí mismo; pero un texto que repite o que no lee sus figuras baja en el criterio de forma | Igual |
 
 ## Cadena de trabajo
@@ -49,7 +49,6 @@ Ajústelo a las fechas del aula virtual: esas son las que valen.
 | 31 dic – 3 ene | Sin docente: atender las observaciones (anexo C) y terminar la sección 4 | Avance del definitivo |
 | Hasta el mar 5 ene, 23:59 | Terminar la sección 5 y los anexos; grabar el video y pegar su enlace en la portada; revisar y exportar | **Capítulo definitivo entregado, con el video** |
 | 4 – 15 ene | Vacaciones (la entrega del capítulo cae en estos días) | — |
-| Fecha que anuncie el docente en el aula virtual | Sumativa: caso de resolución de problemas (60 min) | Nota técnica del caso |
 
 ## Estructura y de dónde sale cada parte
 
@@ -60,7 +59,7 @@ Ajústelo a las fechas del aula virtual: esas son las que valen.
 | **2. Los modelos CMIP6 frente a su provincia** | 2.1 Los modelos usados (centro, resolución, sensibilidad) · 2.2 Climatología y ciclo anual 1995–2014 de los modelos frente a ERA5 y la estación del capítulo 1 · 2.3 Lo que dice el Atlas del IPCC para la región del noroeste de Sudamérica (NWS), siguiendo los pasos del glosario | Productos de `IA3_02` | `IA3_02` | ✔ | ✔ |
 | **3. Evaluación de los modelos** | 3.1 Métricas sobre la climatología 1995–2014 (los 12 valores mensuales del modelo frente a los 12 de la observación): sesgo, error cuadrático medio (RMSE), correlación y variabilidad, con su fórmula y su lectura · 3.2 Diagrama de Taylor · 3.3 Ranking de modelos y qué variable decide el orden · 3.4 Incertidumbre: por qué los modelos no coinciden (relación con E4 y E5 del paso 1) · 3.5 **Decisión preliminar**: qué modelos usar para proyectar el clima de la provincia, en cinco etapas (problema, alternativas, criterios y decisión, consecuencias y limitaciones, cómo se aplica); aquí se califica la habilidad blanda | Productos de `IA3_03`, incluidos el registro de decisiones y la tabla de alternativas | `IA3_03`, preguntas 1–8 | ✔ | ✔ |
 | **4. Downscaling y corrección de sesgo** | 4.1 Las tres versiones del clima de su provincia: CMIP6 sin ajustar, CORDEX (dinámico) y corrección con la estación (estadístico); NEX-GDDP como referencia · 4.2 Cuánto cambian las medias y el ciclo anual · 4.3 Qué gana y qué arriesga cada método | Productos de `IA3_04` | `IA3_04` | — | ✔ |
-| **5. Discusión y conclusiones** | Qué modelos usará en la Unidad IV y por qué (revisa la decisión preliminar de la sección 3.5 con los resultados del downscaling); con qué método (sin ajustar, dinámico o estadístico); limitaciones (resolución, periodo, estación única, CMIP5 en CORDEX); qué implica para los impactos ambientales de su provincia; respuesta a la pregunta del capítulo | Todo lo anterior | — | — | ✔ |
+| **5. Discusión y conclusiones** | 5.1 Decisión final: qué modelos usará en la Unidad IV y por qué (revisa la decisión preliminar de la sección 3.5 con los resultados del downscaling); con qué método (sin ajustar, dinámico o estadístico) · 5.2 Limitaciones (resolución, periodo, estación única, CMIP5 en CORDEX) y qué implica para los impactos ambientales de su provincia · 5.3 **Resolución de un problema complejo** en cinco pasos (habilidad blanda; [sección 3 de la guía sumativa](guia_sumativa.md#3-resolución-de-un-problema-complejo-habilidad-blanda)) · 5.4 Conclusiones: respuesta a la pregunta del capítulo | Todo lo anterior | — | — | ✔ |
 | **Anexo A** | Registro de simulaciones de `IA3_01` (evidencia de la TAC) | `IA3_01_registro_simulaciones_*.csv` | — | ✔ | ✔ |
 | **Anexo B** | Tabla completa de métricas por modelo y variable; registro de decisiones completo (todas las ejecuciones de la sección 9 de `IA3_03`); enlaces a sus cuadernos; lista de archivos; declaración de uso de IA | `IA3_03`, `IA3_04` | — | ✔ | ✔ |
 | **Anexo C** | Matriz de atención a las observaciones del borrador | Observaciones del docente | — | — | ✔ |
@@ -144,7 +143,7 @@ Nada de esto se da por sabido: úselo tal como está y cítelo en su texto cuand
 | Las respuestas de los cuadernos están integradas en las secciones | ✔ | ✔ |
 | Los enlaces a los cuadernos se abren (compartidos «cualquier persona con el enlace») | ✔ | ✔ |
 | Declaración de uso de IA en el anexo B | ✔ | ✔ |
-| Secciones 4 y 5 | — | ✔ |
+| Secciones 4 y 5, con la 5.3 resuelta en cinco pasos | — | ✔ |
 | Cada observación del borrador tiene su fila en el anexo C | — | ✔ |
 | El enlace al video está en la portada y se abre sin pedir permiso | — | ✔ |
 
