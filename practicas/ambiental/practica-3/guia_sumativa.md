@@ -32,7 +32,7 @@ El borrador se califica con los pasos 1 a 3. **El definitivo necesita, además, 
 | 3 | `IA3_03_evaluacion_modelos` · [guia_IA3_03](guia_IA3_03.md) | Métricas, diagrama de Taylor, ranking, incertidumbre y decisión preliminar | ✔ Sección 3 (con la 3.5) | ✔ Sección 3, corregida |
 | **4** | **`IA3_04_downscaling_sesgo`** · guia_IA3_04 (**en preparación**: los dos se publican juntos en esta carpeta) | Downscaling y corrección de sesgo en las medias y el ciclo anual: CMIP6 sin ajustar, CORDEX, corrección con la estación y NEX-GDDP | — | ✔ **Sección 4 (nueva)**, y base de la sección 5 y del video |
 
-Mientras el paso 4 no esté publicado, avance con lo que no depende de él: las correcciones, el anexo C y las diapositivas de las secciones 1 a 3. Si se publica después de la clase prevista (mié 30 dic), el aula virtual anunciará el ajuste de fechas.
+Mientras el paso 4 no esté publicado, avance con lo que no depende de él: las correcciones, el anexo C, la resolución del problema complejo (5.3), que solo usa las salidas de los pasos 2 y 3, y las diapositivas de las secciones 1 a 3. Si se publica después de la clase prevista (mié 30 dic), el aula virtual anunciará el ajuste de fechas.
 
 ## 2. Qué se entrega
 
@@ -71,32 +71,126 @@ Las fechas son sugeridas; las que valen son las del aula virtual.
 | **5.1 Decisión final** | Diga si **mantiene o cambia** los modelos de la sección 3.5, con qué método trabajará en la Unidad IV y qué número lo sustenta | 4 (a) |
 | **5.2 Limitaciones** | Al menos tres, cada una con su consecuencia para el resultado | 4 (b) |
 | **5.2 Implicaciones** | Qué significa para el uso o la amenaza ambiental que priorizó en el capítulo 2 | 4 (c) |
-| **5.3 Resolución de un problema complejo** | Una de las tres situaciones de la sección 3 de esta guía, resuelta en cinco pasos con un subtítulo cada uno (hasta 2 páginas) | 6 |
+| **5.3 Resolución de un problema complejo** | Una de las tres situaciones de la [sección 3](#3-resolución-de-un-problema-complejo-habilidad-blanda), construida y resuelta con las tablas que ya guardaron `IA3_02` e `IA3_03`: cinco pasos con un subtítulo cada uno (hasta 2 páginas). No depende de `IA3_04` | 6 |
 | **5.4 Conclusiones** | Responda la pregunta del capítulo: qué modelos representan mejor el clima de su provincia, cuánto se equivocan y cuáles usará | 4 (d) |
 
 ## 3. Resolución de un problema complejo (habilidad blanda)
 
 Va **dentro del capítulo, en la sección 5.3**, y vale **1 punto** (criterio 6). No hay un caso aparte ni una nota técnica: se entrega con el capítulo, hasta el martes 5 de enero.
 
-**Qué problema resuelve.** Elija **una** de estas tres situaciones y adáptela a su provincia, con un lugar y un uso reales (de preferencia, los que priorizó en el capítulo 2):
+**La idea en una frase:** otra persona de su provincia tiene que decidir algo con modelos climáticos, y usted le responde **con las tablas y figuras que sus cuadernos ya guardaron**. No necesita programar, ejecutar un cuaderno nuevo ni esperar a `IA3_04`: necesita abrir sus archivos, copiar los números correctos y decidir con ellos.
 
-| Situación | Restricción | Pregunta de decisión |
+### 3.1 Abra sus salidas ya corridas
+
+Los cuadernos [`IA3_02_historico_cmip6`](IA3_02_historico_cmip6.ipynb) e [`IA3_03_evaluacion_modelos`](IA3_03_evaluacion_modelos.ipynb) dejaron sus resultados en su Google Drive, en `Mi unidad/CC_Ambiental/practica-3/<provincia>/`. En GitHub los cuadernos están sin resultados: los suyos están en su Drive. Estos son los archivos que va a usar:
+
+| Archivo | Qué dato saca de ahí | Situación |
 |---|---|---|
-| **A.** Una consultora debe evaluar cómo cambiará la disponibilidad de agua de un embalse o una cuenca de su provincia | Solo tiene tiempo para procesar **tres** modelos | ¿Qué tres modelos elige, con qué criterio y qué riesgo corre al dejar fuera a los demás? |
-| **B.** El GAD quiere usar **un solo** modelo, el de mayor correlación en la temperatura, para su plan de adaptación agrícola | Ese modelo puede reproducir mal la lluvia de la estación lluviosa: compruébelo con sus métricas | ¿Lo acepta, lo rechaza o propone otra cosa? |
-| **C.** Un estudio de impacto ambiental usa la salida de un GCM sin ajustar para estimar la evapotranspiración de un ecosistema de su provincia (por ejemplo, un manglar) | Ese modelo tiene un sesgo de temperatura en su provincia: diga de cuántos °C | ¿Qué consecuencias tiene para el estudio y qué método de su sección 4 recomendaría? |
+| `IA3_03_alternativas_<provincia>.csv` | Cada alternativa (A, B, C, D) con sus errores y sus rangos. Tiene un bloque por criterio: filas `C1` y filas `C2` | A, B y C |
+| `IA3_03_metricas_precipitacion_<provincia>.csv` | Un modelo por fila: `sesgo_pct` (%), `rmse` (mm/mes), `r` | A, B y C |
+| `IA3_03_metricas_temperatura_<provincia>.csv` | Un modelo por fila: `sesgo` (°C), `rmse` (°C), `r` | B y C |
+| `IA3_03_ranking_<provincia>.csv` | El puesto de cada modelo en temperatura y en precipitación | A y B |
+| `IA3_02_climatologia_1995_2014_<provincia>.csv` | El valor de cada mes: `tas_C` y `pr_mm_mes` de cada modelo y de `ERA5` | B y C |
+| `IA3_02_g1_<provincia>.png` y `IA3_02_g2_<provincia>.png` | Ciclo anual de la temperatura (`g1`) y de la lluvia (`g2`) | Figura |
+| `IA3_03_g3_C2_<provincia>.png` | Modelos ordenados con sus pesos; los tres primeros, en verde | Figura |
 
-**Qué escribe.** Hasta 2 páginas, con una figura y **un subtítulo para cada uno de estos cinco pasos**:
+- **Cómo abrir un CSV sin dañarlo:** en una hoja de cálculo de Google nueva, elija *Archivo → Configuración → Configuración regional: Ecuador*; luego *Archivo → Importar*, busque el archivo en su Drive y en *Tipo de separador* escriba `;`. Las columnas usan coma decimal.
+- **Si falta un archivo:** vuelva a ejecutar solo el cuaderno que lo produce (el nombre empieza con su código), con la misma provincia. Si en el de alternativas falta el bloque `C1` o el `C2`, vuelva a ejecutar la sección 9 de `IA3_03` como explica su [guía](guia_IA3_03.md#5-la-decisión-resolución-de-problemas-complejos).
+- **No mezcle provincias ni copie números de esta guía:** los de su capítulo salen de su carpeta.
 
-1. **El problema con sus datos.** Qué decisión hay que tomar, para qué variable, en qué lugar y con qué restricción. Cite su tabla de métricas (`IA3_03`) y sus versiones del clima (`IA3_04`).
-2. **Al menos tres alternativas**, con sus números. Por ejemplo: el mejor modelo, el promedio de los tres mejores, el conjunto completo con su rango, o una versión con downscaling.
-3. **La decisión, con criterios explícitos.** Escriba los criterios (qué métrica, qué variable, qué peso) **antes** de elegir. Para comprobar la decisión, vuelva a ejecutar la sección 9 de `IA3_03` con los pesos que exige el problema y un nombre nuevo en `NOMBRE_CRITERIO` (por ejemplo `CASO`), y compare el orden con el de su sección 3.5. Es el mismo procedimiento de cinco etapas del borrador (sección 5 de la [guia_IA3_03](guia_IA3_03.md#5-la-decisión-resolución-de-problemas-complejos)).
-4. **Las consecuencias.** Qué pasa si se equivoca (subestimar o sobrestimar), quién se vería afectado y qué advertencia debe acompañar al resultado.
-5. **Cómo se aplica.** Quién usa el resultado, en qué instrumento (estudio de impacto ambiental, plan de manejo, PDOT) y cómo comunica la incertidumbre.
+### 3.2 Elija una situación y constrúyala con sus números
 
-**La figura** es la comparación que sostiene la decisión: el ranking con el criterio del problema, o las versiones del clima de la alternativa elegida. La decisión debe ser suya: si usó IA como apoyo, declárelo en el anexo B.
+Escoja **una**. Busque en sus archivos los datos que se indican y rellene la frase: **esa frase es el comienzo de su sección 5.3**. Ponga un lugar y un uso reales, de preferencia los que priorizó en el capítulo 2.
 
-**En qué se diferencia de la 5.1.** En la 5.1 decide qué modelos y qué método usará **usted** en la Unidad IV (criterio 4). En la 5.3 aplica su análisis al problema de **otra persona**, con una restricción que puede llevarlo a una decisión distinta (criterio 6).
+**Situación A. Solo hay tiempo para tres modelos.** *Una consultora debe evaluar cómo cambiará el agua de un embalse o una cuenca y puede procesar tres modelos como máximo. ¿Cuáles, y qué riesgo corre al dejar fuera a los demás?*
+
+1. En `metricas_precipitacion`, ordene los 12 modelos por `sesgo_pct` (sin la fila «Media del conjunto») y anote el más bajo y el más alto, con su nombre.
+2. En `alternativas`, copie las filas A, B y D de `C1` y A y B de `C2`: son las que tienen tres modelos o menos. La fila C (los 12 modelos) le sirve para medir qué se pierde al dejar fuera a los demás.
+3. Rellene: «En **[lugar]**, **[quién]** debe decidir qué tres modelos usar para **[uso del agua]**. La decisión no es obvia porque el sesgo de la lluvia va de **[__ %]** (**[modelo]**) a **[__ %]** (**[modelo]**) y solo se pueden procesar tres.»
+
+**Situación B. Quieren usar un solo modelo.** *El GAD quiere usar un solo modelo para su plan de adaptación agrícola: el de mayor correlación en la temperatura. ¿Lo acepta, lo rechaza o propone otra cosa?*
+
+1. En `metricas_temperatura`, busque la `r` más alta (sin la fila «Media del conjunto»). Ese es el modelo del GAD.
+2. En `metricas_precipitacion`, copie la fila **de ese mismo modelo** (`sesgo_pct`, `rmse`, `r`), y en `ranking`, sus dos puestos.
+3. En `climatologia`, compare su lluvia mes a mes con la de `ERA5`: anote en qué mes llueve más según el modelo y según ERA5.
+4. Rellene: «El GAD de **[lugar]** propone usar solo **[modelo]** para planificar **[cultivo]**, porque tiene la mayor correlación en la temperatura (r = **[__]**). Pero en la lluvia ocupa el puesto **[__]** de 12, con un sesgo de **[__ %]** y r = **[__]**.»
+
+**Situación C. Un estudio usa un modelo sin ajustar.** *Un estudio de impacto ambiental calcula la evapotranspiración de un ecosistema con la temperatura de un solo modelo, sin corregirla: el que más se equivoca en su provincia. ¿La usa tal cual, cambia de modelo o usa un conjunto?*
+
+1. En `metricas_temperatura`, busque el `sesgo` más grande **sin mirar el signo** (−3,1 es mayor que +2,0). Ese es el modelo del estudio.
+2. En `climatologia`, reste mes a mes `tas_C` del modelo menos `tas_C` de `ERA5`, y anote los dos meses con la diferencia más grande.
+3. Rellene: «El estudio de **[proyecto]** en **[ecosistema y lugar]** usa la temperatura de **[modelo]** sin ajustar. Ese modelo es **[__ °C]** más **[cálido / frío]** que ERA5 en 1995–2014, y se equivoca más en **[mes]** (**[__ °C]**) y **[mes]** (**[__ °C]**).»
+4. Recuerde: con todo lo demás igual, una temperatura más alta que la real **sobrestima** la evapotranspiración, y una más baja la **subestima**.
+
+**¿Su provincia no muestra el conflicto?** Puede pasar: si en la situación B el modelo del GAD está entre los tres o cuatro primeros también en la lluvia, la propuesta casi no tiene problema que resolver. Elija entonces la A o la C, y no fuerce los números.
+
+### 3.3 Resuélvala en cinco pasos
+
+Escriba **hasta 2 páginas**, con **un subtítulo por paso** y una figura.
+
+| Paso (subtítulo) | Qué hace | Qué archivo abre | Cómo empezar a escribirlo |
+|---|---|---|---|
+| **1. El problema** | Escribe la frase rellenada en 3.2 y agrega para quién decide y cuál es la restricción | Los de su situación | «**[Quién]** debe decidir **[qué]** para **[uso]** en **[lugar]**…» |
+| **2. Las alternativas** | Hace una tabla con **al menos tres** alternativas distintas y sus números (explicado abajo) | `alternativas` y, para un modelo solo, su fila en las dos `metricas` | «Comparo cuatro alternativas; la Tabla 5.1 muestra sus errores.» |
+| **3. La decisión** | Elige con criterios y pesos escritos antes, y comprueba si la decisión se mantiene (explicado abajo) | Su tabla del paso 2 | «Doy más peso a **[columna]** porque **[uso]** depende de…» |
+| **4. Las consecuencias** | Dice qué pasa si la decisión se equivoca, a quién afecta y dos limitaciones | Columnas `Rango…` de `alternativas`; `climatologia` | «Si la decisión se equivoca, **[quién]**…, porque estos modelos fallan en…» |
+| **5. Cómo se aplica** | Dice quién usa el resultado, en qué instrumento (estudio de impacto, plan de manejo, PDOT) y cómo comunica la incertidumbre: con un rango y una advertencia | Las mismas columnas `Rango…` | «El resultado entra en **[instrumento]** y se informa como un rango, no como un solo número…» |
+
+**Paso 2, cómo armar la tabla de alternativas:**
+
+1. Ponga una alternativa por fila. En las situaciones B y C, la primera fila es **el modelo que propone la otra persona**: sus números están en las dos tablas de `metricas`. Agregue las filas A, B y C del bloque `C2` de `alternativas`.
+2. Ponga tres columnas de error. Para lluvia: `Sesgo lluvia (%)`, `r ciclo lluvia` y `RMSE lluvia`. Para temperatura: `Sesgo temperatura`, `RMSE temperatura` y, si el uso también depende del agua, una de lluvia.
+3. Compare la columna `Modelos`: dos alternativas con los mismos modelos cuentan como **una**.
+4. En la situación A, si le quedan menos de tres alternativas distintas, forme un trío usted (por ejemplo, los tres primeros en precipitación del `ranking`), escríbalo en `ALTERNATIVA_PROPIA` y vuelva a ejecutar la sección 9 de `IA3_03`: aparecerá como alternativa E. Es el único caso en que hace falta ejecutar algo.
+
+**Paso 3, cómo decidir con una cuenta sencilla:**
+
+1. **Escriba los pesos antes de mirar quién gana:** a cada columna, un peso de 0 (no importa) a 5 (importa mucho), con una razón ligada al uso.
+2. **Ordene las alternativas en cada columna:** 1 = la mejor. En el sesgo gana el más cercano a 0, sin signo; en el RMSE, el menor; en `r`, el mayor.
+3. **Calcule el puntaje:** Σ (peso × puesto) / Σ pesos. Gana el menor.
+4. **Compruebe:** repita la cuenta con todos los pesos iguales a 1. Si gana la misma alternativa, la decisión es **robusta**; si cambia, dígalo y explique por qué mantiene la suya.
+5. **Mire el rango antes de cerrar:** un sesgo cercano a 0 con un rango grande significa que los errores de los modelos se compensan, no que acierten. Y una alternativa de un solo modelo tiene rango 0 porque no hay con quién compararla, no porque sea segura.
+
+**La figura** sale también de su carpeta: `IA3_02_g2` (lluvia) si decide por la lluvia, `IA3_02_g1` (temperatura) en la situación C, o `IA3_03_g3_C2` en la A. En el pie diga qué debe mirar el lector.
+
+### 3.4 Ejemplo resuelto: situación B en Santa Elena
+
+*Los números son de una ejecución real de los cuadernos (26 de diciembre de 2026); el lugar y el cultivo son inventados. Copie la forma, no la decisión ni las cifras.*
+
+**1. El problema.** El GAD propone usar solo ACCESS-CM2 para planificar la siembra de maíz de temporal, porque tiene la mayor correlación en la temperatura (r = 0,93). Pero en la lluvia ocupa el puesto 10 de 12, con un sesgo de +238 % y r = −0,61: su mes más lluvioso es septiembre (427 mm), cuando ERA5 da 46 mm; en ERA5 es febrero (253 mm).
+
+**2. Las alternativas.** Entre paréntesis, el puesto en cada columna.
+
+| Alternativa | r del ciclo de la lluvia | Sesgo de la lluvia (%) | RMSE de la temperatura (°C) |
+|---|---|---|---|
+| Propuesta del GAD: ACCESS-CM2 | −0,61 (4) | +237,9 (4) | 1,00 (2) |
+| A de C2: MRI-ESM2-0 | 0,97 (1) | −21,6 (2) | 1,76 (4) |
+| B de C2: MRI-ESM2-0, NorESM2-MM, CESM2 | 0,94 (2) | −10,9 (1) | 0,82 (1) |
+| C: los 12 modelos | 0,80 (3) | +132,2 (3) | 1,01 (3) |
+
+**3. La decisión.** Pesos: meses de la lluvia (`r`) 3, porque el maíz de temporal se siembra cuando empiezan las lluvias; cantidad de lluvia 2, porque el cultivo depende del agua que cae; temperatura 1, porque influye menos en la fecha de siembra.
+
+| Alternativa | Cuenta con los pesos 3, 2 y 1 | Puntaje | Con pesos iguales |
+|---|---|---|---|
+| ACCESS-CM2 | (3×4 + 2×4 + 1×2) / 6 | 3,67 | 3,33 |
+| A de C2 | (3×1 + 2×2 + 1×4) / 6 | 1,83 | 2,33 |
+| **B de C2** | (3×2 + 2×1 + 1×1) / 6 | **1,50** | **1,33** |
+| C, los 12 | (3×3 + 2×3 + 1×3) / 6 | 3,00 | 3,00 |
+
+Se **rechaza** la propuesta y se recomiendan los tres modelos de B. La decisión es robusta: con pesos iguales, B sigue primera. Su sesgo pequeño esconde un desacuerdo: entre sus modelos, el sesgo de la lluvia difiere en 102 puntos porcentuales.
+
+**4. Las consecuencias.** Con ACCESS-CM2, el plan se apoyaría en un modelo con la temporada lluviosa en los meses equivocados, y los agricultores de temporal serían los afectados si se cambia el calendario de siembra por esa señal. Limitaciones: ERA5 también es una estimación (CORe da menos lluvia), y parecerse al clima de hoy no garantiza acertar el futuro.
+
+**5. Cómo se aplica.** El GAD lo usa en el componente agrícola del PDOT. Se informa el resultado de cada uno de los tres modelos, con el menor y el mayor valor, y la advertencia de que no es un pronóstico de un año concreto.
+
+### 3.5 Errores que bajan la nota
+
+- Escribir la situación sin números propios: una respuesta que serviría para cualquier provincia vale *Inicial*.
+- Elegir primero el modelo y después los pesos que lo hacen ganar.
+- Contar como tres alternativas las que tienen los mismos modelos.
+- Repetir la 5.1. En la 5.1 decide qué modelos y qué método usará **usted** en la Unidad IV (criterio 4); en la 5.3 aplica su análisis al problema de **otra persona**, con una restricción que puede llevar a otra decisión (criterio 6).
+
+La decisión debe ser suya: si usó IA como apoyo, declárelo en el anexo B. Cuando tenga lista su sección 4, puede añadir una frase sobre si algún método de corrección cambiaría su recomendación: es opcional y no afecta la nota.
 
 ## 4. Atención a las observaciones del borrador
 
@@ -137,7 +231,7 @@ Ocho criterios de **1,00 punto** cada uno, con cinco niveles de logro. La nota s
 | **3. Downscaling y corrección de sesgo** (sección 4) | (a) las tres versiones (CMIP6 sin ajustar, CORDEX y corrección con la estación) y NEX-GDDP comparadas con la observación, con números, en las medias y el ciclo anual; (b) explica qué hace cada método; (c) qué gana y qué arriesga cada uno (por ejemplo, que la corrección de sesgo no arregla un ciclo anual mal simulado); (d) advierte que CORDEX está forzado por modelos de CMIP5 y que sus corridas históricas terminan en 2005 (se compara 1986–2005) | Falta uno: por ejemplo, un método sin interpretar o sin la advertencia sobre CORDEX | Faltan dos o tres, o presenta las versiones sin decir cuál se parece más a la observación ni por qué | Solo las figuras | No se presenta |
 | **4. Discusión, selección de modelos y conclusiones** (secciones 5.1, 5.2 y 5.4) | (a) elige los modelos y el método para la Unidad IV con criterios explícitos y sus métricas; (b) discute al menos tres limitaciones de su análisis; (c) explica qué implica para los impactos ambientales de su provincia; (d) las conclusiones responden la pregunta del capítulo | Falta uno (por ejemplo, sin limitaciones o sin el vínculo con los impactos) | Faltan dos o tres, o las conclusiones repiten resultados sin decidir | Afirmaciones generales sin vínculo con su análisis | No se presenta |
 | **5. Forma, reproducibilidad y evidencia de la TAC** (todo el documento; anexos A y B) | (a) figuras y tablas numeradas, con título, unidad y fuente, leídas en el texto; (b) respuestas de los cuadernos integradas; (c) citas APA 7; (d) anexo A con el registro completo; (e) anexo B con métricas, enlaces a los cuadernos, lista de archivos y declaración de IA; (f) los números coinciden con los archivos | Falta uno | Faltan dos o tres, o varias figuras sin fuente o unidad | No se puede rastrear de dónde sale cada número | Sin anexos y sin formato mínimo |
-| **6. Habilidad blanda: resolución de problemas complejos** (sección 5.3) | Resuelve una de las tres situaciones en los cinco pasos: (a) define el problema con sus datos y su restricción; (b) compara al menos tres alternativas con números; (c) decide con criterios y pesos explícitos, y lo comprueba con su cuaderno (el registro de decisiones tiene esa ejecución); (d) anticipa consecuencias (qué pasa si se equivoca y a quién afecta); (e) dice quién lo aplica, en qué instrumento y cómo comunica la incertidumbre | Falta uno de los pasos, o uno es débil (por ejemplo, alternativas que no son reales) | Faltan dos o tres pasos, o decide sin criterios explícitos o sin usar su análisis | Respuesta general que serviría para cualquier provincia | No presenta la sección 5.3 |
+| **6. Habilidad blanda: resolución de problemas complejos** (sección 5.3) | Resuelve una de las tres situaciones con las salidas de sus cuadernos, en los cinco pasos: (a) define el problema con sus números y su restricción; (b) compara al menos tres alternativas distintas, con números que coinciden con sus archivos; (c) decide con criterios y pesos explícitos, muestra la cuenta y comprueba si la decisión se mantiene con pesos iguales; (d) anticipa consecuencias (qué pasa si se equivoca y a quién afecta); (e) dice quién lo aplica, en qué instrumento y cómo comunica la incertidumbre | Falta uno de los pasos, o uno es débil (por ejemplo, alternativas que no son reales) | Faltan dos o tres pasos, o decide sin criterios explícitos o sin usar su análisis | Respuesta general que serviría para cualquier provincia | No presenta la sección 5.3 |
 | **7. Atención a las observaciones del borrador** (anexo C) | Todas las observaciones atendidas | 75 % o más atendidas | Al menos la mitad atendidas | Menos de la mitad, o matriz sin cambios verificables | Sin matriz o sin borrador previo |
 | **8. Presentación en video** (individual) | (a) presenta los **resultados o hallazgos más importantes** del capítulo, cada uno con un número de su provincia, y cierra con la respuesta a la pregunta del capítulo; (b) dura 10 minutos como máximo; (c) las diapositivas tienen una idea y una figura cada una, con su fuente, y las explica con su propia voz; (d) distingue el error de un modelo de la incertidumbre entre modelos | Falta uno: por ejemplo, un hallazgo sin número o hasta 2 min de exceso | Faltan dos o tres, o lee el texto de las diapositivas más de la mitad del tiempo | Recorre el capítulo sin destacar ningún hallazgo | No se presenta, o el enlace no está en el capítulo o no se puede abrir |
 
@@ -163,7 +257,7 @@ Revise la [lista de verificación](capitulo-3_plantilla.md#lista-de-verificació
 - [ ] Cada observación del borrador tiene su fila en el anexo C, con la sección y la página donde está el cambio.
 - [ ] La sección 4 tiene números de todas las versiones frente a la observación, y la advertencia sobre CORDEX.
 - [ ] La sección 5 dice si mantiene o cambia la decisión de la sección 3.5, y por qué.
-- [ ] La sección 5.3 tiene los cinco subtítulos, tres alternativas con números y una figura, y su ejecución está en el registro de decisiones.
+- [ ] La sección 5.3 tiene los cinco subtítulos, tres alternativas distintas con números de mis archivos, la cuenta de los puntajes con mis pesos y con pesos iguales, y una figura.
 - [ ] El anexo B incluye el enlace y los archivos de `IA3_04`.
 - [ ] El enlace al video está en la portada, se abre en una ventana de incógnito y el video dura 10 minutos como máximo.
 - [ ] El capítulo tiene el nombre de archivo indicado en la sección 2.
