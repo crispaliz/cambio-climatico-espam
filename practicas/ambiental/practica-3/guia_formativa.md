@@ -13,8 +13,8 @@
 | Trabajo | Individual, la misma provincia de las prácticas 1 y 2 |
 | Tipo | Formativa: revisión preliminar con retroalimentación para el capítulo definitivo |
 | Valor | **2,00 puntos**: 5 criterios de 0,40, con 5 niveles de logro |
-| Entrega | Hasta el **domingo 27 de diciembre de 2026, 23:59**, en el aula virtual, o la fecha que fije el docente allí. Si un cuaderno de la práctica se publica después de la clase prevista, el plazo del borrador se corre hasta 5 días después de su publicación, y el aula virtual lo anuncia |
-| Retroalimentación | Nota por criterio y observaciones numeradas (O1, O2, …) el martes 29 de diciembre |
+| Entrega | Hasta el **martes 29 de diciembre de 2026, 23:59**, en el aula virtual (el plazo anterior era el domingo 27) |
+| Retroalimentación | Nota por criterio y observaciones numeradas (O1, O2, …) el jueves 31 de diciembre |
 | Docente | Ing. Cristian Omar Paliz Acosta, MSc. |
 
 ## 1. Para qué sirve esta evaluación
@@ -52,10 +52,10 @@ El docente devuelve observaciones numeradas (O1, O2, …). Atenderlas es un crit
 | Mié 16 dic, clase | `IA3_02` con el docente, incluido el Atlas del IPCC | Figuras `g1` a `g3` de `IA3_02` y resumen del Atlas |
 | Hasta el dom 20 dic | Sección 2 en borrador | Sección 2 con sus figuras leídas |
 | Mié 23 dic, clase | `IA3_03`, secciones 1 a 8, con el docente | Métricas, Taylor, ranking e incertidumbre |
-| Mié 23 dic, sin docente | `IA3_03`, sección 9 (C1, sus pesos por escrito, C2) y guardar | Registro de decisiones, alternativas y `g3` |
-| Jue 24 a sáb 26 dic | Redacta las secciones 3.1 a 3.5 y la introducción | Primera versión completa |
-| Dom 27 dic, mañana | Revisión con la lista del apartado 3.5 de esta guía («Revisión antes de exportar») | Versión corregida |
-| Dom 27 dic, hasta las 23:59 | Anexos, PDF y entrega en el aula virtual | **Borrador entregado** |
+| Desde el mié 23 dic, sin docente | `IA3_03`, sección 9 (C1, sus pesos por escrito, C2) y guardar | Registro de decisiones, alternativas y `g3` |
+| Jue 24 a lun 28 dic | Redacta las secciones 3.1 a 3.5 y la introducción | Primera versión completa |
+| Mar 29 dic, mañana | Revisión con la lista del apartado 3.5 de esta guía («Revisión antes de exportar») | Versión corregida |
+| Mar 29 dic, hasta las 23:59 | Anexos, PDF y entrega en el aula virtual | **Borrador entregado** |
 
 ### 3.2 Antes de escribir: verifique sus corridas
 
@@ -196,6 +196,6 @@ Si hay cortes de energía, de internet o inundaciones que impidan trabajar, avis
 
 ## 8. Cómo se devuelve la retroalimentación
 
-El docente devuelve el borrador el martes 29 de diciembre, con la nota de cada criterio y observaciones numeradas por sección (O1, O2, …). Cada observación se responde en el **anexo C** del capítulo definitivo: qué se cambió y dónde, o por qué no se cambió, argumentado con los datos (ver la [guía sumativa](guia_sumativa.md#4-atención-a-las-observaciones-del-borrador)). La decisión de la sección 3.5 se revisa en la sección 5 del definitivo, ya con los resultados del downscaling.
+El docente devuelve el borrador el jueves 31 de diciembre, con la nota de cada criterio y observaciones numeradas por sección (O1, O2, …). Cada observación se responde en el **anexo C** del capítulo definitivo: qué se cambió y dónde, o por qué no se cambió, argumentado con los datos (ver la [guía sumativa](guia_sumativa.md#4-atención-a-las-observaciones-del-borrador)). La decisión de la sección 3.5 se revisa en la sección 5 del definitivo, ya con los resultados del downscaling.
 
 © 2026 Cristian Omar Paliz Acosta · ESPAM MFL · Todos los derechos reservados

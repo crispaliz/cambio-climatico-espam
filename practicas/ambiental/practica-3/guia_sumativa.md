@@ -54,8 +54,8 @@ Las fechas son sugeridas; las que valen son las del aula virtual.
 
 | Orden | Cuándo | Qué hace | Resultado |
 |---|---|---|---|
-| 1 | Mar 29 dic, al recibir las observaciones | Copie cada observación (O1, O2, …) en una fila del anexo C, **antes** de corregir | Anexo C con la columna de observaciones llena |
-| 2 | Mié 30 dic, clase | Ejecute `IA3_04` con **la misma provincia** y en el mismo Drive del borrador, siguiendo su guía | Las versiones del clima de su provincia |
+| 1 | Mié 30 dic, clase | Ejecute `IA3_04` con **la misma provincia** y en el mismo Drive del borrador, siguiendo su guía | Las versiones del clima de su provincia |
+| 2 | Jue 31 dic, al recibir las observaciones | Copie cada observación (O1, O2, …) en una fila del anexo C, **antes** de corregir | Anexo C con la columna de observaciones llena |
 | 3 | 31 dic – 3 ene | Corrija las secciones 1 a 3 y complete cada fila del anexo C con el cambio, la sección y la página. Escriba la sección 4 | Secciones 1 a 4 |
 | 4 | Hasta el sáb 16 ene | Vuelva a su decisión preliminar (sección 3.5) con los resultados del paso 4 y escriba la sección 5 | Capítulo completo |
 | 5 | Hasta el sáb 16 ene | Actualice el anexo B: enlace a `IA3_04`, lista de sus archivos y declaración de IA | Anexos A, B y C |

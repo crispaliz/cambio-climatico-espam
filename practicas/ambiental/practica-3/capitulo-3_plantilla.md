@@ -12,7 +12,7 @@ Se escribe para un lector externo: **la unidad de gestión ambiental del GAD pro
 
 | | Borrador (formativa, 2 pts) · [guía y rúbrica](guia_formativa.md) | Capítulo definitivo (sumativa, 8 pts) · [guía y rúbrica](guia_sumativa.md) |
 |---|---|---|
-| Cuándo | Hasta el domingo 27 de diciembre de 2026, 23:59, o la fecha que fije el docente en el aula virtual | Capítulo hasta el domingo 17 de enero de 2027, 23:59; caso y presentación el martes 19 de enero de 2027, 07:30–09:30 (presencial): caso y primeras presentaciones; las demás presentaciones, en las sesiones siguientes según el orden publicado en el aula virtual |
+| Cuándo | Hasta el martes 29 de diciembre de 2026, 23:59 | Capítulo hasta el domingo 17 de enero de 2027, 23:59; caso y presentación el martes 19 de enero de 2027, 07:30–09:30 (presencial): caso y primeras presentaciones; las demás presentaciones, en las sesiones siguientes según el orden publicado en el aula virtual |
 | Qué se entrega | Introducción, secciones 1 a 3 (con la 3.5, decisión preliminar) y anexos A y B | El capítulo completo, corregido con la retroalimentación, con las secciones 4 y 5 y el anexo C; además, la nota técnica del caso y la presentación |
 | Qué se revisa | Que los cuadernos estén bien ejecutados, que cada figura y cada número estén bien leídos y que el estudiante tome una decisión preliminar de qué modelos usar con criterios explícitos (habilidad blanda: resolución de problemas complejos) | Que el análisis compare los modelos, justifique cuáles usar, atienda las observaciones y que el estudiante resuelva un problema nuevo con sus resultados |
 | Extensión orientativa | 6 a 9 páginas sin portada ni anexos | 10 a 14 páginas sin portada ni anexos |
@@ -43,9 +43,9 @@ Ajústelo a las fechas del aula virtual: esas son las que valen.
 | Mié 9 dic | Clase: `IA3_01` (balance de energía) | Registro de simulaciones; sección 1 en borrador |
 | Mié 16 dic | Clase: `IA3_02` (histórico de CMIP6 y Atlas del IPCC) | Sección 2 en borrador |
 | Mié 23 dic | Clase: `IA3_03` (evaluación de modelos); sin docente, su sección 9 (decisión) | Sección 3 en borrador, con la 3.5 |
-| Jue 24 – dom 27 dic | Sin docente: completar las secciones 1 a 3 y los anexos A y B | **Borrador entregado (formativa)** |
-| Mar 29 dic | El docente devuelve las observaciones (O1, O2, …) | Retroalimentación |
+| Jue 24 – mar 29 dic, 23:59 | Completar las secciones 1 a 3 y los anexos A y B | **Borrador entregado (formativa)** |
 | Mié 30 dic | Clase: `IA3_04` (downscaling y corrección de sesgo) | Sección 4 en borrador |
+| Jue 31 dic | El docente devuelve las observaciones (O1, O2, …) | Retroalimentación |
 | 31 dic – 3 ene | Sin docente: atender las observaciones (anexo C) y terminar la sección 4 | Avance del definitivo |
 | 4 – 15 ene | Vacaciones | — |
 | Hasta el dom 17 ene | Corregir, escribir las secciones 4 y 5 y el anexo C; preparar la presentación | **Capítulo definitivo entregado** |
