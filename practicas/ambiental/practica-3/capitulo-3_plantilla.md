@@ -12,8 +12,8 @@ Se escribe para un lector externo: **la unidad de gestión ambiental del GAD pro
 
 | | Borrador (formativa, 2 pts) · [guía y rúbrica](guia_formativa.md) | Capítulo definitivo (sumativa, 8 pts) · [guía y rúbrica](guia_sumativa.md) |
 |---|---|---|
-| Cuándo | Hasta el martes 29 de diciembre de 2026, 23:59 | Capítulo hasta el martes 5 de enero de 2027, 23:59; caso y presentación el martes 19 de enero de 2027, 07:30–09:30 (presencial): caso y primeras presentaciones; las demás presentaciones, en las sesiones siguientes según el orden publicado en el aula virtual |
-| Qué se entrega | Introducción, secciones 1 a 3 (con la 3.5, decisión preliminar) y anexos A y B | El capítulo completo, corregido con la retroalimentación, con las secciones 4 y 5 y el anexo C; además, la nota técnica del caso y la presentación |
+| Cuándo | Hasta el martes 29 de diciembre de 2026, 23:59 | Capítulo, con el enlace a la presentación en video, hasta el martes 5 de enero de 2027, 23:59; caso, en la fecha que anuncie el docente en el aula virtual |
+| Qué se entrega | Introducción, secciones 1 a 3 (con la 3.5, decisión preliminar) y anexos A y B | El capítulo completo, corregido con la retroalimentación, con las secciones 4 y 5 y el anexo C; además, el enlace a la presentación en video (10 minutos como máximo) en la portada, y la nota técnica del caso |
 | Qué se revisa | Que los cuadernos estén bien ejecutados, que cada figura y cada número estén bien leídos y que el estudiante tome una decisión preliminar de qué modelos usar con criterios explícitos (habilidad blanda: resolución de problemas complejos) | Que el análisis compare los modelos, justifique cuáles usar, atienda las observaciones y que el estudiante resuelva un problema nuevo con sus resultados |
 | Extensión orientativa | 6 a 9 páginas sin portada ni anexos | 10 a 14 páginas sin portada ni anexos |
 | Si se pasa de la extensión | No se penaliza por sí mismo; pero un texto que repite o que no lee sus figuras baja en el criterio de forma | Igual |
@@ -47,9 +47,9 @@ Ajústelo a las fechas del aula virtual: esas son las que valen.
 | Mié 30 dic | Clase: `IA3_04` (downscaling y corrección de sesgo) | Sección 4 en borrador |
 | Jue 31 dic | El docente devuelve las observaciones (O1, O2, …) | Retroalimentación |
 | 31 dic – 3 ene | Sin docente: atender las observaciones (anexo C) y terminar la sección 4 | Avance del definitivo |
-| Hasta el mar 5 ene, 23:59 | Terminar la sección 5 y los anexos; revisar y exportar | **Capítulo definitivo entregado** |
-| 4 – 15 ene | Vacaciones (la entrega del capítulo cae en estos días); preparar la presentación | Diapositivas |
-| Mar 19 ene | Sumativa: caso de resolución de problemas (60 min) y comienzo de las presentaciones, en el orden publicado en el aula virtual | Nota técnica del caso y presentación |
+| Hasta el mar 5 ene, 23:59 | Terminar la sección 5 y los anexos; grabar el video y pegar su enlace en la portada; revisar y exportar | **Capítulo definitivo entregado, con el video** |
+| 4 – 15 ene | Vacaciones (la entrega del capítulo cae en estos días) | — |
+| Fecha que anuncie el docente en el aula virtual | Sumativa: caso de resolución de problemas (60 min) | Nota técnica del caso |
 
 ## Estructura y de dónde sale cada parte
 
@@ -146,5 +146,6 @@ Nada de esto se da por sabido: úselo tal como está y cítelo en su texto cuand
 | Declaración de uso de IA en el anexo B | ✔ | ✔ |
 | Secciones 4 y 5 | — | ✔ |
 | Cada observación del borrador tiene su fila en el anexo C | — | ✔ |
+| El enlace al video está en la portada y se abre sin pedir permiso | — | ✔ |
 
 © 2026 Cristian Omar Paliz Acosta · ESPAM MFL · Todos los derechos reservados

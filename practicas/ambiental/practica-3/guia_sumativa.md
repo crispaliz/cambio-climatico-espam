@@ -1,16 +1,16 @@
-# Guía de la evaluación sumativa — Capítulo 3 (definitivo, caso y presentación)
+# Guía de la evaluación sumativa — Capítulo 3 (definitivo, presentación en video y caso)
 
 **Cambio Climático · Ingeniería Ambiental · ESPAM MFL** · Guía CC-IAM-C3-S · Versión 1.1 · diciembre de 2026
 
 | | |
 |---|---|
 | Unidad y resultado de aprendizaje | Unidad III · **RA C**: comparar los fundamentos, alcances y limitaciones de los principales modelos climáticos utilizados en la simulación de escenarios de cambio climático |
-| Qué se califica | Las **correcciones** del borrador y el capítulo completo, la resolución de un caso y la presentación |
+| Qué se califica | Las **correcciones** del borrador y el capítulo completo, la presentación en video y la resolución de un caso |
 | Habilidad blanda evaluada | **Resolución de problemas complejos** (criterio 6, 1 punto) |
-| Producto | Capítulo 3 completo según la [plantilla](capitulo-3_plantilla.md), con el anexo C; nota técnica del caso; presentación oral |
+| Producto | Capítulo 3 completo según la [plantilla](capitulo-3_plantilla.md), con el anexo C; presentación oral en video (enlace dentro del capítulo); nota técnica del caso |
 | Trabajo | Individual, la misma provincia de las prácticas 1 y 2 |
 | Valor | **8 puntos**: 8 criterios de 1,00, con 5 niveles de logro |
-| Entrega | Capítulo definitivo hasta el **martes 5 de enero de 2027, 23:59**; caso y presentación el **martes 19 de enero de 2027, 07:30–09:30 (presencial): caso y primeras presentaciones; las demás presentaciones, en las sesiones siguientes según el orden publicado en el aula virtual** (o en la modalidad de contingencia, sección 5) |
+| Entrega | Capítulo definitivo, **con el enlace a su video**, hasta el **martes 5 de enero de 2027, 23:59**. Caso: en la fecha que anuncie el docente en el aula virtual (o en la modalidad de contingencia, sección 5) |
 
 ## 1. Qué cambia respecto del borrador
 
@@ -19,7 +19,7 @@ El borrador comprobó que los cuadernos estuvieran bien ejecutados y sus salidas
 1. **Corrige** lo que señalaron las observaciones del borrador (O1, O2, …) y lo documenta en el anexo C.
 2. **Completa** la sección 4 (downscaling y corrección de sesgo) y la sección 5 (discusión y conclusiones).
 3. **Decide** qué modelos y qué método usará en la Unidad IV, y lo justifica con sus métricas: revisa la decisión preliminar de la sección 3.5 del borrador con los resultados del downscaling.
-4. **Demuestra** que puede usar su análisis para resolver un problema nuevo (el caso) y **comunicarlo** (la presentación).
+4. **Demuestra** que puede usar su análisis para resolver un problema nuevo (el caso) y **comunicarlo** (el video).
 
 ### 1.1 Qué pasos de la práctica necesita
 
@@ -30,7 +30,7 @@ El borrador se califica con los pasos 1 a 3. **El definitivo necesita, además, 
 | 1 | `IA3_01_balance_energia` · [guia_IA3_01](guia_IA3_01.md) | Modelo de balance de energía y albedo del uso del suelo | ✔ Sección 1 | ✔ Sección 1, corregida |
 | 2 | `IA3_02_historico_cmip6` · [guia_IA3_02](guia_IA3_02.md) | CMIP6 histórico frente a la observación; Atlas del IPCC | ✔ Sección 2 | ✔ Sección 2, corregida |
 | 3 | `IA3_03_evaluacion_modelos` · [guia_IA3_03](guia_IA3_03.md) | Métricas, diagrama de Taylor, ranking, incertidumbre y decisión preliminar | ✔ Sección 3 (con la 3.5) | ✔ Sección 3, corregida |
-| **4** | **`IA3_04_downscaling_sesgo`** · guia_IA3_04 (**en preparación**: los dos se publican juntos en esta carpeta) | Downscaling y corrección de sesgo en las medias y el ciclo anual: CMIP6 sin ajustar, CORDEX, corrección con la estación y NEX-GDDP | — | ✔ **Sección 4 (nueva)**, y base de la sección 5, del caso y de la presentación |
+| **4** | **`IA3_04_downscaling_sesgo`** · guia_IA3_04 (**en preparación**: los dos se publican juntos en esta carpeta) | Downscaling y corrección de sesgo en las medias y el ciclo anual: CMIP6 sin ajustar, CORDEX, corrección con la estación y NEX-GDDP | — | ✔ **Sección 4 (nueva)**, y base de la sección 5, del caso y del video |
 
 Mientras el paso 4 no esté publicado, avance con lo que no depende de él: las correcciones, el anexo C y las diapositivas de las secciones 1 a 3. Si se publica después de la clase prevista (mié 30 dic), el aula virtual anunciará el ajuste de fechas.
 
@@ -38,9 +38,9 @@ Mientras el paso 4 no esté publicado, avance con lo que no depende de él: las 
 
 | Entregable | Formato | Nombre del archivo |
 |---|---|---|
-| Capítulo 3 definitivo: introducción, secciones 1 a 5 y anexos A, B y C | PDF, 10 a 14 páginas sin portada ni anexos | `CC-IAM-C3_final_<provincia>_<apellido>.pdf` |
+| Capítulo 3 definitivo: introducción, secciones 1 a 5 y anexos A, B y C | PDF, 10 a 14 páginas sin portada ni anexos, **con el enlace al video en la portada** | `CC-IAM-C3_final_<provincia>_<apellido>.pdf` |
 | Nota técnica del caso (sección 3 de esta guía) | PDF, 2 páginas como máximo, con una figura | `CC-IAM-C3_caso_<provincia>_<apellido>.pdf` |
-| Diapositivas de la presentación | PDF, 6 a 8 diapositivas | `CC-IAM-C3_presentacion_<provincia>_<apellido>.pdf` |
+| Presentación oral | Video de **10 minutos como máximo** (sección 5) | Sin archivo: el enlace va en la portada del capítulo |
 
 **Contenido adicional al borrador:**
 
@@ -59,8 +59,9 @@ Las fechas son sugeridas; las que valen son las del aula virtual.
 | 3 | 31 dic – 3 ene | Corrija las secciones 1 a 3 y complete cada fila del anexo C con el cambio, la sección y la página. Escriba la sección 4 | Secciones 1 a 4 |
 | 4 | Hasta el lun 4 ene | Vuelva a su decisión preliminar (sección 3.5) con los resultados del paso 4 y escriba la sección 5 | Capítulo completo |
 | 5 | Hasta el lun 4 ene | Actualice el anexo B: enlace a `IA3_04`, lista de sus archivos y declaración de IA | Anexos A, B y C |
-| 6 | Mar 5 ene, hasta las 23:59 | Revise con la lista de la sección 8, exporte el PDF y súbalo al aula virtual | **Capítulo definitivo entregado** |
-| 7 | Antes del mar 19 ene | Prepare las diapositivas y ensaye con reloj; deje listos el computador, los cuadernos y los CSV para el caso | Diapositivas en PDF |
+| 6 | Hasta el lun 4 ene | Prepare las diapositivas, grabe el video (10 minutos como máximo), publíquelo y pegue el enlace en la portada | Enlace probado en una ventana de incógnito |
+| 7 | Mar 5 ene, hasta las 23:59 | Revise con la lista de la sección 8, exporte el PDF y súbalo al aula virtual | **Capítulo definitivo entregado, con el enlace al video** |
+| 8 | Antes del día del caso | Deje listos el computador, los cuadernos y los CSV | Todo a mano para los 60 minutos |
 
 ### 2.2 Cómo escribir las secciones nuevas
 
@@ -76,7 +77,7 @@ Las fechas son sugeridas; las que valen son las del aula virtual.
 
 ## 3. El caso de resolución de problemas (habilidad blanda)
 
-El día de la sumativa, el docente entrega a cada estudiante una **tarjeta de caso** para su provincia. Todas tienen la misma estructura: una situación, una restricción y una pregunta de decisión. Ejemplos del tipo de caso:
+El día del caso, que se anuncia en el aula virtual, el docente entrega a cada estudiante una **tarjeta de caso** para su provincia. Todas tienen la misma estructura: una situación, una restricción y una pregunta de decisión. Ejemplos del tipo de caso:
 
 | Situación | Restricción | Pregunta de decisión |
 |---|---|---|
@@ -107,14 +108,22 @@ Cada observación del docente (O1, O2, …) se responde en una fila del anexo C:
 
 *Ejemplos ilustrativos.* **Cuenta como atendida** una observación cuyo cambio está en la sección y página que indica la fila, o cuya discrepancia está argumentada con un dato de sus archivos. Si no está de acuerdo con una observación, dígalo en la fila y argumente así. Si el borrador recibió menos de 3 observaciones, el criterio 7 vale Logrado si están todas atendidas e Inicial si no. Si no entregó el borrador, no tiene observaciones que atender y el criterio 7 vale 0.
 
-## 5. Presentación y modalidad de contingencia
+## 5. Presentación en video y modalidad de contingencia
 
-| Aspecto | Presencial | Contingencia (sin clase presencial por inundación, cortes de energía o fuerza mayor) |
-|---|---|---|
-| Caso | Se entrega al iniciar la sesión; 60 minutos para resolverlo | Se publica en el aula virtual a las 08:00; la nota técnica se sube en 24 horas, cuando haya energía y conexión |
-| Presentación | 7 minutos por estudiante y 3 de preguntas, en el orden que publica el docente en el aula virtual (el 19 de enero y las sesiones siguientes) | Un video de 7 minutos (con el teléfono basta) y una llamada breve de preguntas que el docente agenda; si no hay conexión, respuestas escritas a 3 preguntas enviadas por el docente |
-| Estructura sugerida | El modelo más simple y la incertidumbre (1,5 min) · los modelos frente a su provincia (2 min) · downscaling (1,5 min) · qué modelos usará en la Unidad IV y por qué (1,5 min) · conclusión (0,5 min) | La misma |
-| Apoyo visual | 6 a 8 diapositivas, una idea y una figura por diapositiva | Las mismas diapositivas, mostradas en el video |
+La presentación oral es **un video de 10 minutos como máximo** en el que usted presenta los resultados o hallazgos más importantes de su capítulo. No se expone en vivo.
+
+| Aspecto | Qué debe cumplir |
+|---|---|
+| Qué se entrega | El **enlace al video, escrito dentro del capítulo definitivo**, en la portada, debajo de su nombre. No se sube el archivo del video |
+| Cuándo | Con el capítulo: hasta el martes 5 de enero de 2027, 23:59 |
+| Contenido | Los hallazgos más importantes, no un recorrido por todo el capítulo |
+| Estructura sugerida | La pregunta y su provincia (1 min) · los modelos frente a su provincia, con sus métricas (3 min) · downscaling y corrección de sesgo (2,5 min) · qué modelos y qué método usará en la Unidad IV y por qué (2,5 min) · conclusión (1 min) |
+| Apoyo visual | 6 a 8 diapositivas, una idea y una figura por diapositiva, con su fuente |
+| Cómo se graba | Con la pantalla y su voz (una videollamada grabada de usted solo, la grabadora de pantalla o el teléfono) |
+| Dónde se publica | Google Drive («cualquier persona con el enlace», lector) o YouTube («no listado») |
+| Antes de entregar | Abra el enlace en una ventana de incógnito: si pide permiso, el docente tampoco podrá verlo |
+
+**El caso** (sección 3) se resuelve en 60 minutos, en la fecha que anuncie el docente en el aula virtual. **Contingencia** (sin clase presencial por inundación, cortes de energía o fuerza mayor): el caso se publica en el aula virtual a las 08:00 y la nota técnica se sube en 24 horas, cuando haya energía y conexión. Si no puede subir el video por falta de conexión, avise al docente antes del cierre; el plazo se cuenta desde que se restablece el servicio, con la justificación correspondiente.
 
 ## 6. Rúbrica (8,00 puntos)
 
@@ -129,7 +138,7 @@ Ocho criterios de **1,00 punto** cada uno, con cinco niveles de logro. La nota s
 | **5. Forma, reproducibilidad y evidencia de la TAC** (todo el documento; anexos A y B) | (a) figuras y tablas numeradas, con título, unidad y fuente, leídas en el texto; (b) respuestas de los cuadernos integradas; (c) citas APA 7; (d) anexo A con el registro completo; (e) anexo B con métricas, enlaces a los cuadernos, lista de archivos y declaración de IA; (f) los números coinciden con los archivos | Falta uno | Faltan dos o tres, o varias figuras sin fuente o unidad | No se puede rastrear de dónde sale cada número | Sin anexos y sin formato mínimo |
 | **6. Habilidad blanda: resolución de problemas complejos** (nota técnica del caso) | Sigue los cinco pasos: (a) define el problema con sus datos; (b) genera al menos tres alternativas; (c) decide con criterios escritos antes de elegir y lo comprueba con su cuaderno; (d) anticipa consecuencias (qué pasa si se equivoca y a quién afecta); (e) dice quién lo aplica, en qué instrumento y cómo comunica la incertidumbre | Falta uno de los pasos, o uno es débil (por ejemplo, alternativas que no son reales) | Faltan dos o tres pasos, o decide sin criterios explícitos o sin usar su análisis | Respuesta general que serviría para cualquier provincia | No presenta la nota técnica |
 | **7. Atención a las observaciones del borrador** (anexo C) | Todas las observaciones atendidas | 75 % o más atendidas | Al menos la mitad atendidas | Menos de la mitad, o matriz sin cambios verificables | Sin matriz o sin borrador previo |
-| **8. Presentación** (oral; individual) | (a) termina en 7 ± 1 min; (b) las diapositivas tienen una idea y una figura cada una, con su fuente; (c) responde las 2 preguntas del docente con un número de su provincia; (d) distingue el error de un modelo de la incertidumbre entre modelos | Falta uno: por ejemplo, hasta 2 min de exceso, o una respuesta sin número | Faltan dos o tres, o lee el texto de las diapositivas más de la mitad del tiempo | No responde ninguna pregunta | No se presenta |
+| **8. Presentación en video** (individual) | (a) presenta los **resultados o hallazgos más importantes** del capítulo, cada uno con un número de su provincia, y cierra con la respuesta a la pregunta del capítulo; (b) dura 10 minutos como máximo; (c) las diapositivas tienen una idea y una figura cada una, con su fuente, y las explica con su propia voz; (d) distingue el error de un modelo de la incertidumbre entre modelos | Falta uno: por ejemplo, un hallazgo sin número o hasta 2 min de exceso | Faltan dos o tres, o lee el texto de las diapositivas más de la mitad del tiempo | Recorre el capítulo sin destacar ningún hallazgo | No se presenta, o el enlace no está en el capítulo o no se puede abrir |
 
 **Penalizaciones** (se descuentan del total; la nota mínima es 0): documento fuera de plazo sin justificación, 0,50 por día; números que no corresponden a los productos de los cuadernos de la provincia declarada, el criterio afectado se califica como «Inicial»; texto copiado sin cita, según el reglamento de la ESPAM MFL. En la modalidad de contingencia, los plazos se cuentan desde que se restablece el servicio, con la justificación correspondiente.
 
@@ -154,6 +163,7 @@ Revise la [lista de verificación](capitulo-3_plantilla.md#lista-de-verificació
 - [ ] La sección 4 tiene números de todas las versiones frente a la observación, y la advertencia sobre CORDEX.
 - [ ] La sección 5 dice si mantiene o cambia la decisión de la sección 3.5, y por qué.
 - [ ] El anexo B incluye el enlace y los archivos de `IA3_04`.
-- [ ] Los tres archivos (capítulo, nota técnica y diapositivas) tienen el nombre indicado en la sección 2.
+- [ ] El enlace al video está en la portada, se abre en una ventana de incógnito y el video dura 10 minutos como máximo.
+- [ ] El capítulo tiene el nombre de archivo indicado en la sección 2.
 
 © 2026 Cristian Omar Paliz Acosta · ESPAM MFL · Todos los derechos reservados
