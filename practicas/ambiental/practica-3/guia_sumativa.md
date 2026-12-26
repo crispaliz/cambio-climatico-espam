@@ -10,7 +10,7 @@
 | Producto | Capítulo 3 completo según la [plantilla](capitulo-3_plantilla.md), con el anexo C; nota técnica del caso; presentación oral |
 | Trabajo | Individual, la misma provincia de las prácticas 1 y 2 |
 | Valor | **8 puntos**: 8 criterios de 1,00, con 5 niveles de logro |
-| Entrega | Capítulo definitivo hasta el **domingo 17 de enero de 2027, 23:59**; caso y presentación el **martes 19 de enero de 2027, 07:30–09:30 (presencial): caso y primeras presentaciones; las demás presentaciones, en las sesiones siguientes según el orden publicado en el aula virtual** (o en la modalidad de contingencia, sección 5) |
+| Entrega | Capítulo definitivo hasta el **martes 5 de enero de 2027, 23:59**; caso y presentación el **martes 19 de enero de 2027, 07:30–09:30 (presencial): caso y primeras presentaciones; las demás presentaciones, en las sesiones siguientes según el orden publicado en el aula virtual** (o en la modalidad de contingencia, sección 5) |
 
 ## 1. Qué cambia respecto del borrador
 
@@ -57,9 +57,9 @@ Las fechas son sugeridas; las que valen son las del aula virtual.
 | 1 | Mié 30 dic, clase | Ejecute `IA3_04` con **la misma provincia** y en el mismo Drive del borrador, siguiendo su guía | Las versiones del clima de su provincia |
 | 2 | Jue 31 dic, al recibir las observaciones | Copie cada observación (O1, O2, …) en una fila del anexo C, **antes** de corregir | Anexo C con la columna de observaciones llena |
 | 3 | 31 dic – 3 ene | Corrija las secciones 1 a 3 y complete cada fila del anexo C con el cambio, la sección y la página. Escriba la sección 4 | Secciones 1 a 4 |
-| 4 | Hasta el sáb 16 ene | Vuelva a su decisión preliminar (sección 3.5) con los resultados del paso 4 y escriba la sección 5 | Capítulo completo |
-| 5 | Hasta el sáb 16 ene | Actualice el anexo B: enlace a `IA3_04`, lista de sus archivos y declaración de IA | Anexos A, B y C |
-| 6 | Dom 17 ene, hasta las 23:59 | Revise con la lista de la sección 8, exporte el PDF y súbalo al aula virtual | **Capítulo definitivo entregado** |
+| 4 | Hasta el lun 4 ene | Vuelva a su decisión preliminar (sección 3.5) con los resultados del paso 4 y escriba la sección 5 | Capítulo completo |
+| 5 | Hasta el lun 4 ene | Actualice el anexo B: enlace a `IA3_04`, lista de sus archivos y declaración de IA | Anexos A, B y C |
+| 6 | Mar 5 ene, hasta las 23:59 | Revise con la lista de la sección 8, exporte el PDF y súbalo al aula virtual | **Capítulo definitivo entregado** |
 | 7 | Antes del mar 19 ene | Prepare las diapositivas y ensaye con reloj; deje listos el computador, los cuadernos y los CSV para el caso | Diapositivas en PDF |
 
 ### 2.2 Cómo escribir las secciones nuevas
