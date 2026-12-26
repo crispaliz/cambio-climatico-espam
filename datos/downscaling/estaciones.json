@@ -1,0 +1,146 @@
+{
+ "azuay": {
+  "nombre": "Mariscal Lamar",
+  "archivo": "synop/azuay_mariscal_lamar_84239.csv",
+  "aviso": "Estación Mariscal Lamar: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 39
+ },
+ "bolivar": {
+  "nombre": "Chillanes",
+  "archivo": "synop/bolivar_chillanes_84189.csv",
+  "aviso": "Estación Chillanes: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 19
+ },
+ "canar": {
+  "nombre": "Canar",
+  "archivo": "synop/canar_canar_84226.csv",
+  "aviso": "Estación Canar: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 27
+ },
+ "carchi": {
+  "nombre": "San Gabriel",
+  "archivo": "synop/carchi_san_gabriel_84036.csv",
+  "aviso": "Estación San Gabriel: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 22
+ },
+ "cotopaxi": {
+  "nombre": "Rumipamba",
+  "archivo": "synop/cotopaxi_rumipamba_84143.csv",
+  "aviso": "Estación Rumipamba: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 37
+ },
+ "chimborazo": {
+  "nombre": "Chimborazo",
+  "archivo": "synop/chimborazo_chimborazo_84176.csv",
+  "aviso": "Estación Chimborazo: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 38
+ },
+ "el_oro": {
+  "nombre": "Rio Chico-El Oro",
+  "archivo": "inamhi/el_oro/m0747.csv",
+  "aviso": "Estación Rio Chico-El Oro: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 45
+ },
+ "esmeraldas": {
+  "nombre": "La Concordia",
+  "archivo": "synop/esmeraldas_la_concordia_84050.csv",
+  "aviso": "Estación La Concordia: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 24
+ },
+ "guayas": {
+  "nombre": "Simon Bolivar Intl / Jose Joaquin De Olmedo Intl",
+  "archivo": "synop/guayas_simon_bolivar_intl_jose_joaqui_84203.csv",
+  "aviso": "Estación Simon Bolivar Intl / Jose Joaquin De Olmedo Intl: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 69
+ },
+ "imbabura": {
+  "nombre": "Inguincho",
+  "archivo": "synop/imbabura_inguincho_84045.csv",
+  "aviso": "Estación Inguincho: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 51
+ },
+ "loja": {
+  "nombre": "Loja/La Argelia",
+  "archivo": "synop/loja_loja_la_argelia_84270.csv",
+  "aviso": "Estación Loja/La Argelia: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 62
+ },
+ "los_rios": {
+  "nombre": "Pichilingue",
+  "archivo": "synop/los_rios_pichilingue_84140.csv",
+  "aviso": "Estación Pichilingue: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 31
+ },
+ "manabi": {
+  "nombre": "Manta Aeropuerto Eloy Alfaro (METAR)",
+  "archivo": "manabi_manta_aeropuerto_semt_metar.csv",
+  "aviso": "Estación Manta Aeropuerto Eloy Alfaro (METAR): 7 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 73
+ },
+ "morona_santiago": {
+  "nombre": "Coronel Edmundo Carvajal",
+  "archivo": "synop/morona_santiago_coronel_edmundo_carvajal_84217.csv",
+  "aviso": "Estación Coronel Edmundo Carvajal: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 22
+ },
+ "napo": {
+  "nombre": "Baeza",
+  "archivo": "inamhi/napo/m0215.csv",
+  "aviso": "Estación Baeza: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 25
+ },
+ "pastaza": {
+  "nombre": "Puyo",
+  "archivo": "synop/pastaza_puyo_84179.csv",
+  "aviso": "Estación Puyo: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 7
+ },
+ "pichincha": {
+  "nombre": "Izobamba",
+  "archivo": "synop/pichincha_izobamba_84088.csv",
+  "aviso": "Estación Izobamba: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 89
+ },
+ "tungurahua": {
+  "nombre": "Querochaca",
+  "archivo": "synop/tungurahua_querochaca_84160.csv",
+  "aviso": "Estación Querochaca: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 24
+ },
+ "zamora_chinchipe": {
+  "nombre": "Zamora",
+  "archivo": "inamhi/zamora_chinchipe/m0207.csv",
+  "aviso": "Estación Zamora: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 16
+ },
+ "galapagos": {
+  "nombre": "Baltra",
+  "archivo": "redes/galapagos_baltra_84001.csv",
+  "aviso": "Estación Baltra: 0 años completos de temperatura y 0 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años). La lluvia no se usa (menos de 15 años).",
+  "estaciones_inamhi": 0
+ },
+ "sucumbios": {
+  "nombre": "Limoncocha",
+  "archivo": "synop/sucumbios_limoncocha_84075.csv",
+  "aviso": "Estación Limoncocha: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 11
+ },
+ "orellana": {
+  "nombre": "Nuevo Rocafuerte",
+  "archivo": "synop/orellana_nuevo_rocafuerte_84132.csv",
+  "aviso": "Estación Nuevo Rocafuerte: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 8
+ },
+ "santo_domingo_de_los_tsachilas": {
+  "nombre": "Puerto Ila",
+  "archivo": "synop/santo_domingo_de_los_tsachilas_puerto_ila_84105.csv",
+  "aviso": "Estación Puerto Ila: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 13
+ },
+ "santa_elena": {
+  "nombre": "General Ulpiano Paez",
+  "archivo": "synop/santa_elena_general_ulpiano_paez_84200.csv",
+  "aviso": "Estación General Ulpiano Paez: 0 años completos de temperatura y 20 de lluvia en 1995–2014. La temperatura no se usa (menos de 15 años).",
+  "estaciones_inamhi": 21
+ }
+}
