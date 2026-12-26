@@ -88,7 +88,8 @@ def ordenar(puestos: pd.DataFrame, desempate=None) -> pd.DataFrame:
 
 
 def ranking_ponderado(errores: pd.DataFrame, pesos: dict, excluidos=(), desempate: str = "Rx1day") -> pd.DataFrame:
-    """Ranking con los criterios y pesos que elige el equipo (sección 12 de RD3_02, resolución de problemas).
+    """Ranking con los criterios y pesos que elige el equipo o el estudiante (sección 12 de RD3_02 y sección 9 de
+    IA3_03, resolución de problemas).
 
     `errores`: una fila por modelo y una columna por criterio, con el error SIN signo (menor = mejor); por ejemplo,
     el error en % del Rx1day frente a ERA5 o la diferencia con el factor de El Niño observado.
@@ -102,7 +103,7 @@ def ranking_ponderado(errores: pd.DataFrame, pesos: dict, excluidos=(), desempat
     usados = {c: float(w) for c, w in pesos.items() if c in errores and float(w) > 0}
     if not usados:
         raise ValueError("Ningún criterio disponible tiene peso: dé un peso mayor que 0 a por lo menos un criterio "
-                         "que tenga datos (sin el ONI no hay criterio El Niño).")
+                         "que tenga datos (en RD3_02, sin el ONI no hay criterio El Niño).")
     e = errores.drop(index=[m for m in excluidos if m in errores.index]).astype(float)
     if e.empty:
         raise ValueError("Se excluyeron todos los modelos: afloje las reglas de exclusión.")
@@ -142,6 +143,41 @@ def comparar_alternativas(alternativas: dict, clim_pr: pd.DataFrame, obs_pr12: p
         f = factor.reindex(mods).astype(float)
         fila["Diferencia factor El Niño"] = float(f.mean()) - o_f
         fila["Rango factor El Niño"] = float(f.max() - f.min())
+        filas[nombre] = fila
+    return pd.DataFrame(filas).T
+
+
+def comparar_alternativas_medias(alternativas: dict, clim_t: pd.DataFrame, obs_t12: pd.Series, clim_p: pd.DataFrame,
+                                 obs_p12: pd.Series, ecs: pd.Series | None = None) -> pd.DataFrame:
+    """Cuánto se equivoca y cuánto discrepa cada alternativa en las MEDIAS (sección 9 de IA3_03, resolución de problemas).
+
+    Para cada alternativa (un conjunto de modelos) se promedian, mes a mes, las climatologías 1995–2014 de sus modelos
+    y ese promedio se compara con la observación:
+      - temperatura: sesgo (°C) y RMSE (°C) del promedio; rango de los sesgos de sus modelos (mayor − menor);
+      - precipitación: sesgo en % y RMSE (mm/mes) del promedio, correlación r del ciclo anual del promedio;
+        rango de los sesgos en % de sus modelos;
+      - ECS: rango (mayor − menor) de la sensibilidad climática de sus modelos, que anticipa cuánto discreparán en el
+        calentamiento futuro (E4 y E5 del paso 1).
+    Con un solo modelo los rangos son 0: no quiere decir que no haya incertidumbre, sino que no se puede ver.
+    """
+    o_p = float(obs_p12.mean())
+    filas = {}
+    for nombre, mods in alternativas.items():
+        mods = list(dict.fromkeys(m for m in mods if m in clim_p.columns and m in clim_t.columns))   # sin repetidos
+        if not mods:
+            continue
+        mt = metricas(clim_t[mods].mean(axis=1), obs_t12)
+        mp = metricas(clim_p[mods].mean(axis=1), obs_p12)
+        st = clim_t[mods].mean() - float(obs_t12.mean())                      # sesgo de cada modelo (°C)
+        sp = 100 * (clim_p[mods].mean() - o_p) / o_p                          # sesgo de cada modelo (%)
+        fila = {"Modelos": ", ".join(mods), "N": len(mods),
+                "Sesgo temperatura (°C)": mt["sesgo"], "RMSE temperatura (°C)": mt["rmse"],
+                "Rango sesgos temperatura (°C)": float(st.max() - st.min()),
+                "Sesgo lluvia (%)": 100 * mp["sesgo"] / o_p, "RMSE lluvia (mm/mes)": mp["rmse"],
+                "r ciclo lluvia": mp["r"], "Rango sesgos lluvia (%)": float(sp.max() - sp.min())}
+        if ecs is not None:
+            e = ecs.reindex(mods).astype(float)
+            fila["Rango ECS (°C)"] = float(e.max() - e.min())
         filas[nombre] = fila
     return pd.DataFrame(filas).T
 
