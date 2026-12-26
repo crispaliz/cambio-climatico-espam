@@ -21,6 +21,19 @@ El borrador comprobó que los cuadernos estuvieran bien ejecutados y sus salidas
 3. **Decide** qué modelos y qué método usará en la Unidad IV, y lo justifica con sus métricas: revisa la decisión preliminar de la sección 3.5 del borrador con los resultados del downscaling.
 4. **Demuestra** que puede usar su análisis para resolver un problema nuevo (el caso) y **comunicarlo** (la presentación).
 
+### 1.1 Qué pasos de la práctica necesita
+
+El borrador se califica con los pasos 1 a 3. **El definitivo necesita, además, el paso 4**, que se ejecuta después de entregar el borrador: sin él no se puede escribir la sección 4 ni cerrar la sección 5.
+
+| Paso | Cuaderno y guía | Qué hace | Borrador (formativa) | Definitivo (sumativa) |
+|---|---|---|---|---|
+| 1 | `IA3_01_balance_energia` · [guia_IA3_01](guia_IA3_01.md) | Modelo de balance de energía y albedo del uso del suelo | ✔ Sección 1 | ✔ Sección 1, corregida |
+| 2 | `IA3_02_historico_cmip6` · [guia_IA3_02](guia_IA3_02.md) | CMIP6 histórico frente a la observación; Atlas del IPCC | ✔ Sección 2 | ✔ Sección 2, corregida |
+| 3 | `IA3_03_evaluacion_modelos` · [guia_IA3_03](guia_IA3_03.md) | Métricas, diagrama de Taylor, ranking, incertidumbre y decisión preliminar | ✔ Sección 3 (con la 3.5) | ✔ Sección 3, corregida |
+| **4** | **`IA3_04_downscaling_sesgo`** · guia_IA3_04 (**en preparación**: los dos se publican juntos en esta carpeta) | Downscaling y corrección de sesgo en las medias y el ciclo anual: CMIP6 sin ajustar, CORDEX, corrección con la estación y NEX-GDDP | — | ✔ **Sección 4 (nueva)**, y base de la sección 5, del caso y de la presentación |
+
+Mientras el paso 4 no esté publicado, avance con lo que no depende de él: las correcciones, el anexo C y las diapositivas de las secciones 1 a 3. Si se publica después de la clase prevista (mié 30 dic), el aula virtual anunciará el ajuste de fechas.
+
 ## 2. Qué se entrega
 
 | Entregable | Formato | Nombre del archivo |
@@ -34,6 +47,32 @@ El borrador comprobó que los cuadernos estuvieran bien ejecutados y sus salidas
 - **Sección 4, downscaling y corrección de sesgo:** las tres versiones del clima de la provincia (medias y ciclo anual), cuánto cambia cada una frente a la observación y qué gana y arriesga cada método.
 - **Sección 5, discusión y conclusiones:** qué modelos y qué método usará en la Unidad IV y por qué (con sus métricas); limitaciones de su comparación (periodo, una estación, el reanálisis como «observación», CORDEX forzado por modelos de CMIP5, con corridas históricas que terminan en 2005, por lo que se compara 1986–2005); qué implica para los impactos ambientales de su provincia; respuesta a la pregunta del capítulo.
 - **Anexo C, atención a las observaciones** del borrador (sección 4 de esta guía).
+
+### 2.1 Cómo armar el definitivo, paso a paso
+
+Las fechas son sugeridas; las que valen son las del aula virtual.
+
+| Orden | Cuándo | Qué hace | Resultado |
+|---|---|---|---|
+| 1 | Mar 29 dic, al recibir las observaciones | Copie cada observación (O1, O2, …) en una fila del anexo C, **antes** de corregir | Anexo C con la columna de observaciones llena |
+| 2 | Mié 30 dic, clase | Ejecute `IA3_04` con **la misma provincia** y en el mismo Drive del borrador, siguiendo su guía | Las versiones del clima de su provincia |
+| 3 | 31 dic – 3 ene | Corrija las secciones 1 a 3 y complete cada fila del anexo C con el cambio, la sección y la página. Escriba la sección 4 | Secciones 1 a 4 |
+| 4 | Hasta el sáb 16 ene | Vuelva a su decisión preliminar (sección 3.5) con los resultados del paso 4 y escriba la sección 5 | Capítulo completo |
+| 5 | Hasta el sáb 16 ene | Actualice el anexo B: enlace a `IA3_04`, lista de sus archivos y declaración de IA | Anexos A, B y C |
+| 6 | Dom 17 ene, hasta las 23:59 | Revise con la lista de la sección 8, exporte el PDF y súbalo al aula virtual | **Capítulo definitivo entregado** |
+| 7 | Antes del mar 19 ene | Prepare las diapositivas y ensaye con reloj; deje listos el computador, los cuadernos y los CSV para el caso | Diapositivas en PDF |
+
+### 2.2 Cómo escribir las secciones nuevas
+
+| Parte | Cómo se escribe | Criterio |
+|---|---|---|
+| **4.1 Las versiones del clima de su provincia** | Una frase por versión: de dónde sale y qué hace el método (CMIP6 sin ajustar; CORDEX, dinámico; corrección con la estación, estadístico; NEX-GDDP como referencia). Advierta que CORDEX usa modelos de CMIP5 y se compara en 1986–2005 | 3 (b) y (d) |
+| **4.2 Cuánto cambian las medias y el ciclo anual** | Para cada versión, el número frente a la observación (sesgo de la temperatura en °C y de la lluvia en mm/mes y en %) y en qué meses mejora o empeora. Cierre con cuál se parece más a la observación y por qué | 3 (a) |
+| **4.3 Qué gana y qué arriesga cada método** | Una ventaja y un riesgo de cada uno, apoyados en lo que vio en 4.2 | 3 (c) |
+| **5. Decisión final** | Diga si **mantiene o cambia** los modelos de la sección 3.5, con qué método trabajará en la Unidad IV y qué número lo sustenta | 4 (a) |
+| **5. Limitaciones** | Al menos tres, cada una con su consecuencia para el resultado | 4 (b) |
+| **5. Implicaciones** | Qué significa para el uso o la amenaza ambiental que priorizó en el capítulo 2 | 4 (c) |
+| **5. Conclusiones** | Responda la pregunta del capítulo: qué modelos representan mejor el clima de su provincia, cuánto se equivocan y cuáles usará | 4 (d) |
 
 ## 3. El caso de resolución de problemas (habilidad blanda)
 
@@ -109,6 +148,12 @@ Es un punto de partida: contrástelo **con sus resultados**.
 
 ## 8. Antes de entregar
 
-Revise la [lista de verificación](capitulo-3_plantilla.md#lista-de-verificación-antes-de-entregar) de la plantilla, columna «Definitivo», y que cada observación del borrador tenga su fila en el anexo C.
+Revise la [lista de verificación](capitulo-3_plantilla.md#lista-de-verificación-antes-de-entregar) de la plantilla, columna «Definitivo», y además:
+
+- [ ] Cada observación del borrador tiene su fila en el anexo C, con la sección y la página donde está el cambio.
+- [ ] La sección 4 tiene números de todas las versiones frente a la observación, y la advertencia sobre CORDEX.
+- [ ] La sección 5 dice si mantiene o cambia la decisión de la sección 3.5, y por qué.
+- [ ] El anexo B incluye el enlace y los archivos de `IA3_04`.
+- [ ] Los tres archivos (capítulo, nota técnica y diapositivas) tienen el nombre indicado en la sección 2.
 
 © 2026 Cristian Omar Paliz Acosta · ESPAM MFL · Todos los derechos reservados

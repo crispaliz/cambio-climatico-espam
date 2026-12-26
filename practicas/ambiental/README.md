@@ -10,3 +10,4 @@ Los datos se obtienen con los [cuadernos comunes](../comun/) (los mismos que usa
 |---|---|---|
 | 1. Diagnóstico del clima observado | 1 | [practica-1](practica-1/) |
 | 2. Emisiones, riesgo y estrategias | 2 | [practica-2](practica-2/) |
+| 3. Modelos climáticos y su evaluación | 3 | [practica-3](practica-3/) · [guía formativa](practica-3/guia_formativa.md) · [guía sumativa](practica-3/guia_sumativa.md) |
