@@ -1,6 +1,6 @@
 # Guía de la evaluación sumativa — Capítulo 3 (definitivo y presentación en video)
 
-**Cambio Climático · Ingeniería Ambiental · ESPAM MFL** · Guía CC-IAM-C3-S · Versión 1.2 · diciembre de 2026
+**Cambio Climático · Ingeniería Ambiental · ESPAM MFL** · Guía CC-IAM-C3-S · Versión 1.3 · diciembre de 2026
 
 | | |
 |---|---|
@@ -39,7 +39,7 @@ El paso 4 solo se ejecuta y se interpreta: su cuaderno no pide programar, y las 
 | Entregable | Formato | Nombre del archivo |
 |---|---|---|
 | Capítulo 3 definitivo: introducción, secciones 1 a 5 y anexos A, B y C | PDF, 12 a 16 páginas sin portada ni anexos, **con el enlace al video en la portada** | `CC-IAM-C3_final_<provincia>_<apellido>.pdf` |
-| Presentación oral | Video de **10 minutos como máximo** (sección 5) | Sin archivo: el enlace va en la portada del capítulo |
+| Presentación oral | Video de **entre 8 y 10 minutos** (sección 5) | Sin archivo: el enlace va en la portada del capítulo |
 
 **Contenido adicional al borrador:**
 
@@ -58,7 +58,7 @@ Las fechas son sugeridas; las que valen son las del aula virtual.
 | 3 | 31 dic – 3 ene | Corrija las secciones 1 a 3 y complete cada fila del anexo C con el cambio, la sección y la página. Escriba la sección 4 | Secciones 1 a 4 |
 | 4 | Hasta el lun 4 ene | Vuelva a su decisión preliminar (sección 3.5) con los resultados del paso 4 y escriba la sección 5, con la resolución del problema (5.3) | Capítulo completo |
 | 5 | Hasta el lun 4 ene | Actualice el anexo B: enlace a `IA3_04`, lista de sus archivos y declaración de IA | Anexos A, B y C |
-| 6 | Hasta el lun 4 ene | Prepare las diapositivas, grabe el video (10 minutos como máximo), publíquelo y pegue el enlace en la portada | Enlace probado en una ventana de incógnito |
+| 6 | Hasta el lun 4 ene | Prepare las diapositivas, grabe el video (entre 8 y 10 minutos), publíquelo y pegue el enlace en la portada | Enlace probado en una ventana de incógnito |
 | 7 | Mar 5 ene, hasta las 23:59 | Revise con la lista de la sección 8, exporte el PDF y súbalo al aula virtual | **Capítulo definitivo entregado, con el enlace al video** |
 
 ### 2.2 Cómo escribir las secciones nuevas
@@ -205,14 +205,14 @@ Cada observación del docente (O1, O2, …) se responde en una fila del anexo C:
 
 ## 5. Presentación en video y modalidad de contingencia
 
-La presentación oral es **un video de 10 minutos como máximo** en el que usted presenta los resultados o hallazgos más importantes de su capítulo. No se expone en vivo.
+La presentación oral es **un video de entre 8 y 10 minutos** en el que usted presenta los resultados o hallazgos más importantes de su capítulo. No se expone en vivo.
 
 | Aspecto | Qué debe cumplir |
 |---|---|
 | Qué se entrega | El **enlace al video, escrito dentro del capítulo definitivo**, en la portada, debajo de su nombre. No se sube el archivo del video |
 | Cuándo | Con el capítulo: hasta el martes 5 de enero de 2027, 23:59 |
 | Contenido | Los hallazgos más importantes, no un recorrido por todo el capítulo |
-| Estructura sugerida | La pregunta y su provincia (1 min) · los modelos frente a su provincia, con sus métricas (3 min) · downscaling y corrección de sesgo (2,5 min) · qué modelos y qué método usará en la Unidad IV y por qué (2,5 min) · conclusión (1 min) |
+| Estructura sugerida | La pregunta y su provincia (1 min) · los modelos frente a su provincia, con sus métricas (2,5 a 3 min) · downscaling y corrección de sesgo (2 a 2,5 min) · qué modelos y qué método usará en la Unidad IV y por qué (2 a 2,5 min) · conclusión (0,5 a 1 min) |
 | Apoyo visual | 6 a 8 diapositivas, una idea y una figura por diapositiva, con su fuente |
 | Cómo se graba | Con la pantalla y su voz (una videollamada grabada de usted solo, la grabadora de pantalla o el teléfono) |
 | Dónde se publica | Google Drive («cualquier persona con el enlace», lector) o YouTube («no listado») |
@@ -233,7 +233,7 @@ Ocho criterios de **1,00 punto** cada uno, con cinco niveles de logro. La nota s
 | **5. Forma, reproducibilidad y evidencia de la TAC** (todo el documento; anexos A y B) | (a) figuras y tablas numeradas, con título, unidad y fuente, leídas en el texto; (b) respuestas de los cuadernos integradas; (c) citas APA 7; (d) anexo A con el registro completo; (e) anexo B con métricas, enlaces a los cuadernos, lista de archivos y declaración de IA; (f) los números coinciden con los archivos | Falta uno | Faltan dos o tres, o varias figuras sin fuente o unidad | No se puede rastrear de dónde sale cada número | Sin anexos y sin formato mínimo |
 | **6. Habilidad blanda: resolución de problemas complejos** (sección 5.3) | Resuelve una de las tres situaciones con las salidas de sus cuadernos, en los cinco pasos: (a) define el problema con sus números y su restricción; (b) compara al menos tres alternativas distintas, con números que coinciden con sus archivos; (c) decide con criterios y pesos explícitos, muestra la cuenta y comprueba si la decisión se mantiene con pesos iguales; (d) anticipa consecuencias (qué pasa si se equivoca y a quién afecta); (e) dice quién lo aplica, en qué instrumento y cómo comunica la incertidumbre | Falta uno de los pasos, o uno es débil (por ejemplo, alternativas que no son reales) | Faltan dos o tres pasos, o decide sin criterios explícitos o sin usar su análisis | Respuesta general que serviría para cualquier provincia | No presenta la sección 5.3 |
 | **7. Atención a las observaciones del borrador** (anexo C) | Todas las observaciones atendidas | 75 % o más atendidas | Al menos la mitad atendidas | Menos de la mitad, o matriz sin cambios verificables | Sin matriz o sin borrador previo |
-| **8. Presentación en video** (individual) | (a) presenta los **resultados o hallazgos más importantes** del capítulo, cada uno con un número de su provincia, y cierra con la respuesta a la pregunta del capítulo; (b) dura 10 minutos como máximo; (c) las diapositivas tienen una idea y una figura cada una, con su fuente, y las explica con su propia voz; (d) distingue el error de un modelo de la incertidumbre entre modelos | Falta uno: por ejemplo, un hallazgo sin número o hasta 2 min de exceso | Faltan dos o tres, o lee el texto de las diapositivas más de la mitad del tiempo | Recorre el capítulo sin destacar ningún hallazgo | No se presenta, o el enlace no está en el capítulo o no se puede abrir |
+| **8. Presentación en video** (individual) | (a) presenta los **resultados o hallazgos más importantes** del capítulo, cada uno con un número de su provincia, y cierra con la respuesta a la pregunta del capítulo; (b) dura entre 8 y 10 minutos; (c) las diapositivas tienen una idea y una figura cada una, con su fuente, y las explica con su propia voz; (d) distingue el error de un modelo de la incertidumbre entre modelos | Falta uno: por ejemplo, un hallazgo sin número o hasta 2 min de exceso | Faltan dos o tres, o lee el texto de las diapositivas más de la mitad del tiempo | Recorre el capítulo sin destacar ningún hallazgo | No se presenta, o el enlace no está en el capítulo o no se puede abrir |
 
 **Penalizaciones** (se descuentan del total; la nota mínima es 0): documento fuera de plazo sin justificación, 0,50 por día; números que no corresponden a los productos de los cuadernos de la provincia declarada, el criterio afectado se califica como «Inicial»; texto copiado sin cita, según el reglamento de la ESPAM MFL. En la modalidad de contingencia, los plazos se cuentan desde que se restablece el servicio, con la justificación correspondiente.
 
@@ -259,7 +259,7 @@ Revise la [lista de verificación](capitulo-3_plantilla.md#lista-de-verificació
 - [ ] La sección 5 dice si mantiene o cambia la decisión de la sección 3.5, y por qué.
 - [ ] La sección 5.3 tiene los cinco subtítulos, tres alternativas distintas con números de mis archivos, la cuenta de los puntajes con mis pesos y con pesos iguales, y una figura.
 - [ ] El anexo B incluye el enlace y los archivos de `IA3_04`.
-- [ ] El enlace al video está en la portada, se abre en una ventana de incógnito y el video dura 10 minutos como máximo.
+- [ ] El enlace al video está en la portada, se abre en una ventana de incógnito y el video dura entre 8 y 10 minutos.
 - [ ] El capítulo tiene el nombre de archivo indicado en la sección 2.
 
 © 2026 Cristian Omar Paliz Acosta · ESPAM MFL · Todos los derechos reservados

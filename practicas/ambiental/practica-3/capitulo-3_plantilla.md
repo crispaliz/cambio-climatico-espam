@@ -13,7 +13,7 @@ Se escribe para un lector externo: **la unidad de gestión ambiental del GAD pro
 | | Borrador (formativa, 2 pts) · [guía y rúbrica](guia_formativa.md) | Capítulo definitivo (sumativa, 8 pts) · [guía y rúbrica](guia_sumativa.md) |
 |---|---|---|
 | Cuándo | Hasta el martes 29 de diciembre de 2026, 23:59 | Capítulo, con el enlace a la presentación en video, hasta el martes 5 de enero de 2027, 23:59 |
-| Qué se entrega | Introducción, secciones 1 a 3 (con la 3.5, decisión preliminar) y anexos A y B | El capítulo completo, corregido con la retroalimentación, con las secciones 4 y 5 y el anexo C; además, el enlace a la presentación en video (10 minutos como máximo) en la portada |
+| Qué se entrega | Introducción, secciones 1 a 3 (con la 3.5, decisión preliminar) y anexos A y B | El capítulo completo, corregido con la retroalimentación, con las secciones 4 y 5 y el anexo C; además, el enlace a la presentación en video (entre 8 y 10 minutos) en la portada |
 | Qué se revisa | Que los cuadernos estén bien ejecutados, que cada figura y cada número estén bien leídos y que el estudiante tome una decisión preliminar de qué modelos usar con criterios explícitos (habilidad blanda: resolución de problemas complejos) | Que el análisis compare los modelos, justifique cuáles usar, atienda las observaciones y que el estudiante resuelva un problema nuevo con sus resultados |
 | Extensión orientativa | 6 a 9 páginas sin portada ni anexos | 12 a 16 páginas sin portada ni anexos |
 | Si se pasa de la extensión | No se penaliza por sí mismo; pero un texto que repite o que no lee sus figuras baja en el criterio de forma | Igual |
