@@ -235,7 +235,8 @@ Son **dos tablas porque hay dos jueces**. No compare un número de la primera co
 | «⚠ Según CORe, los modelos SIN ajustar son los más cercanos» | Con ese juez, ajustar no mejoró | Diga frente a qué observación mejora cada ajuste |
 | «⚠ La versión más cercana en la lluvia CAMBIA según la observación» | La respuesta depende del juez | Diga con qué juez concluye y por qué |
 | «⚠ Galápagos…» | Las islas son más pequeñas que una celda | Es la primera limitación de su capítulo |
-| «⚠ Los datos de CORDEX todavía no están…» | Falta actualizar el código del curso | **Entorno de ejecución › Desconectar y eliminar**, y ejecute todo de nuevo. Si sigue, avise al docente |
+| «⚠ Su provincia no tiene CORDEX…» (Galápagos) | El dominio de Sudamérica termina cerca de 91° O y solo cubre el 37 % del área de las islas | Escriba esa razón en 4.1, deje vacías las filas de CORDEX de la hoja de trabajo y, en la pregunta 5, explique por qué no se puede comparar |
+| «⚠ Los datos de CORDEX no están…» | Falta actualizar el código del curso | **Entorno de ejecución › Desconectar y eliminar**, y ejecute todo de nuevo. Si sigue, avise al docente |
 | «⚠ Con el mismo modelo global, un modelo regional da 1,5 veces o más la lluvia del otro» | El resultado de CORDEX depende del modelo regional | Escriba «CORDEX con RCA4» o «con REMO2009», no solo «CORDEX», y úselo como riesgo en 4.3 |
 | «No reconozco estos modelos» | Un nombre está mal escrito | Copie los nombres de la lista del mensaje |
 
@@ -258,7 +259,7 @@ En la **Unidad IV** proyectará el clima de su provincia con los modelos y el m�
    *Empiece así:* «El sesgo de la lluvia pasa de ___ a ___».
 4. **(4.2)** ¿En qué meses mejora y en qué meses empeora cada versión? ¿Coinciden con los meses que importan para el uso o la amenaza de su capítulo 2?
    *Empiece así:* «Para ___ importan los meses ___. En ellos, ___».
-5. **(4.2)** ¿CORDEX mejora a los modelos globales sin ajustar en su provincia? Use solo la tabla B.
+5. **(4.2)** ¿CORDEX mejora a los modelos globales sin ajustar en su provincia? Use solo la tabla B. En Galápagos, explique por qué no se puede comparar.
    *Empiece así:* «En 1986–2005, CORDEX difiere de ERA5 en ___, y los modelos globales en ___».
 6. **(4.2)** ¿Cuál versión se parece más a la observación y por qué? ¿Se mantiene si la referencia es CORe o las estaciones?
    *Empiece así:* «Según ERA5 es ___; según las estaciones, ___».

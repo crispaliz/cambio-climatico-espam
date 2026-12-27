@@ -41,6 +41,7 @@ from herramientas.modelos import cmip6, downscaling as dw, evaluacion as ev
 
 RAIZ = pathlib.Path(__file__).resolve().parents[2]
 SALIDA = RAIZ / dw.CARPETA
+COBERTURA_MINIMA = 0.95      # fracción del área de la provincia que deben cubrir las celdas de CORDEX
 CORDEX_RECORTE = "cordex_sam44_ecuador_1986_2005.npz"   # climatologías en la malla original, recorte del Ecuador
 NEX_URL = "https://nex-gddp-cmip6.s3.us-west-2.amazonaws.com/"
 NEX_MIEMBRO = {"CESM2": "r4i1p1f1"}      # NEX-GDDP no usa r1i1p1f1 en CESM2; los demás miembros son los de cmip6.MODELOS
@@ -373,6 +374,10 @@ def tablas(trabajo: pathlib.Path):
         nombre = f"{gcm} · {rcm}"
         for s, g in zonas.items():
             wt, wp = pesos_curvilineos(g, la, lo), pesos_curvilineos(g, la2, lo2)
+            cubierto = wt.sum() / (g.area * 111.32 ** 2 * np.cos(np.deg2rad(g.centroid.y)))
+            if cubierto < COBERTURA_MINIMA:      # Galápagos: el dominio termina cerca de 91° O y deja fuera Isabela y Fernandina
+                print(f"  {s}: CORDEX solo cubre el {100 * cubierto:.0f} % de la provincia; no se usa")
+                continue
             n, area = agregar("CORDEX", nombre, dw.PERIODO_CORDEX, ct, cp, wt, wp, s)
             prod.append(dict(producto="CORDEX", modelo=nombre, provincia=s, version=ver, miembro=miembro, celdas=n,
                              area_cubierta_pct=round(100 * area / max(wt.sum(), 1e-9))))

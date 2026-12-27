@@ -20,7 +20,7 @@ La segunda columna es la lluvia observada en mm/mes según ERA5, CORe y el prome
 | [Cotopaxi](cotopaxi.ipynb) | 383 / 282 / 117 | +3,2 °C / −17 % | +0,3 °C / −2 % | +2,3 °C / −66 % | −0,5 °C / −13 % |
 | [El Oro](el_oro.ipynb) | 260 / 114 / 94 | −1,0 °C / −13 % | +0,4 °C / +8 % | +2,5 °C / −74 % | +0,6 °C / −47 % |
 | [Esmeraldas](esmeraldas.ipynb) | 325 / 205 / 232 | −0,7 °C / +4 % | +0,2 °C / −6 % | +1,8 °C / −38 % | −0,9 °C / +41 % |
-| [Galápagos](galapagos.ipynb) | 44 / 29 / — | +0,5 °C / −43 % | +0,5 °C / +36 % | −0,7 °C / +71 % | +1,5 °C / +52 % |
+| [Galápagos](galapagos.ipynb) | 44 / 29 / — | +0,5 °C / −43 % | +0,5 °C / +36 % | −0,7 °C / +71 % | — |
 | [Guayas](guayas.ipynb) | 256 / 128 / 102 | −0,9 °C / −13 % | +0,3 °C / −11 % | +2,4 °C / −61 % | +0,4 °C / +14 % |
 | [Imbabura](imbabura.ipynb) | 310 / 289 / 115 | +1,5 °C / −24 % | +0,2 °C / +3 % | +1,3 °C / −54 % | −1,2 °C / −17 % |
 | [Loja](loja.ipynb) | 157 / 118 / 106 | +0,8 °C / +10 % | +0,3 °C / +12 % | +0,6 °C / −61 % | −0,9 °C / +38 % |
