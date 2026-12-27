@@ -1,0 +1,542 @@
+﻿producto;modelo;provincia;version;miembro;celdas;area_cubierta_pct
+NEX-GDDP;ACCESS-CM2;azuay;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;ACCESS-CM2;bolivar;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;ACCESS-CM2;canar;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;ACCESS-CM2;carchi;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;ACCESS-CM2;cotopaxi;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;ACCESS-CM2;chimborazo;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;ACCESS-CM2;el_oro;"tas v2.0; pr v2.0";r1i1p1f1;17;100
+NEX-GDDP;ACCESS-CM2;esmeraldas;"tas v2.0; pr v2.0";r1i1p1f1;36;100
+NEX-GDDP;ACCESS-CM2;guayas;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;ACCESS-CM2;imbabura;"tas v2.0; pr v2.0";r1i1p1f1;18;100
+NEX-GDDP;ACCESS-CM2;loja;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;ACCESS-CM2;los_rios;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;ACCESS-CM2;manabi;"tas v2.0; pr v2.0";r1i1p1f1;44;100
+NEX-GDDP;ACCESS-CM2;morona_santiago;"tas v2.0; pr v2.0";r1i1p1f1;53;100
+NEX-GDDP;ACCESS-CM2;napo;"tas v2.0; pr v2.0";r1i1p1f1;28;100
+NEX-GDDP;ACCESS-CM2;pastaza;"tas v2.0; pr v2.0";r1i1p1f1;55;100
+NEX-GDDP;ACCESS-CM2;pichincha;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;ACCESS-CM2;tungurahua;"tas v2.0; pr v2.0";r1i1p1f1;11;100
+NEX-GDDP;ACCESS-CM2;zamora_chinchipe;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;ACCESS-CM2;galapagos;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;ACCESS-CM2;sucumbios;"tas v2.0; pr v2.0";r1i1p1f1;46;100
+NEX-GDDP;ACCESS-CM2;orellana;"tas v2.0; pr v2.0";r1i1p1f1;48;100
+NEX-GDDP;ACCESS-CM2;santo_domingo_de_los_tsachilas;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;ACCESS-CM2;santa_elena;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;CanESM5;azuay;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;CanESM5;bolivar;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;CanESM5;canar;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;CanESM5;carchi;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;CanESM5;cotopaxi;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;CanESM5;chimborazo;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;CanESM5;el_oro;"tas v2.0; pr v2.0";r1i1p1f1;17;100
+NEX-GDDP;CanESM5;esmeraldas;"tas v2.0; pr v2.0";r1i1p1f1;36;100
+NEX-GDDP;CanESM5;guayas;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;CanESM5;imbabura;"tas v2.0; pr v2.0";r1i1p1f1;18;100
+NEX-GDDP;CanESM5;loja;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;CanESM5;los_rios;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;CanESM5;manabi;"tas v2.0; pr v2.0";r1i1p1f1;44;100
+NEX-GDDP;CanESM5;morona_santiago;"tas v2.0; pr v2.0";r1i1p1f1;53;100
+NEX-GDDP;CanESM5;napo;"tas v2.0; pr v2.0";r1i1p1f1;28;100
+NEX-GDDP;CanESM5;pastaza;"tas v2.0; pr v2.0";r1i1p1f1;55;100
+NEX-GDDP;CanESM5;pichincha;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;CanESM5;tungurahua;"tas v2.0; pr v2.0";r1i1p1f1;11;100
+NEX-GDDP;CanESM5;zamora_chinchipe;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;CanESM5;galapagos;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;CanESM5;sucumbios;"tas v2.0; pr v2.0";r1i1p1f1;46;100
+NEX-GDDP;CanESM5;orellana;"tas v2.0; pr v2.0";r1i1p1f1;48;100
+NEX-GDDP;CanESM5;santo_domingo_de_los_tsachilas;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;CanESM5;santa_elena;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;CESM2;azuay;"tas v2.0; pr v2.0";r4i1p1f1;23;100
+NEX-GDDP;CESM2;bolivar;"tas v2.0; pr v2.0";r4i1p1f1;13;100
+NEX-GDDP;CESM2;canar;"tas v2.0; pr v2.0";r4i1p1f1;12;100
+NEX-GDDP;CESM2;carchi;"tas v2.0; pr v2.0";r4i1p1f1;13;100
+NEX-GDDP;CESM2;cotopaxi;"tas v2.0; pr v2.0";r4i1p1f1;16;100
+NEX-GDDP;CESM2;chimborazo;"tas v2.0; pr v2.0";r4i1p1f1;21;100
+NEX-GDDP;CESM2;el_oro;"tas v2.0; pr v2.0";r4i1p1f1;17;100
+NEX-GDDP;CESM2;esmeraldas;"tas v2.0; pr v2.0";r4i1p1f1;36;100
+NEX-GDDP;CESM2;guayas;"tas v2.0; pr v2.0";r4i1p1f1;43;100
+NEX-GDDP;CESM2;imbabura;"tas v2.0; pr v2.0";r4i1p1f1;18;100
+NEX-GDDP;CESM2;loja;"tas v2.0; pr v2.0";r4i1p1f1;25;100
+NEX-GDDP;CESM2;los_rios;"tas v2.0; pr v2.0";r4i1p1f1;21;100
+NEX-GDDP;CESM2;manabi;"tas v2.0; pr v2.0";r4i1p1f1;44;100
+NEX-GDDP;CESM2;morona_santiago;"tas v2.0; pr v2.0";r4i1p1f1;53;100
+NEX-GDDP;CESM2;napo;"tas v2.0; pr v2.0";r4i1p1f1;28;100
+NEX-GDDP;CESM2;pastaza;"tas v2.0; pr v2.0";r4i1p1f1;55;100
+NEX-GDDP;CESM2;pichincha;"tas v2.0; pr v2.0";r4i1p1f1;23;100
+NEX-GDDP;CESM2;tungurahua;"tas v2.0; pr v2.0";r4i1p1f1;11;100
+NEX-GDDP;CESM2;zamora_chinchipe;"tas v2.0; pr v2.0";r4i1p1f1;25;100
+NEX-GDDP;CESM2;galapagos;"tas v2.0; pr v2.0";r4i1p1f1;43;100
+NEX-GDDP;CESM2;sucumbios;"tas v2.0; pr v2.0";r4i1p1f1;46;100
+NEX-GDDP;CESM2;orellana;"tas v2.0; pr v2.0";r4i1p1f1;48;100
+NEX-GDDP;CESM2;santo_domingo_de_los_tsachilas;"tas v2.0; pr v2.0";r4i1p1f1;12;100
+NEX-GDDP;CESM2;santa_elena;"tas v2.0; pr v2.0";r4i1p1f1;16;100
+NEX-GDDP;CNRM-CM6-1;azuay;"tas v2.0; pr v2.0";r1i1p1f2;23;100
+NEX-GDDP;CNRM-CM6-1;bolivar;"tas v2.0; pr v2.0";r1i1p1f2;13;100
+NEX-GDDP;CNRM-CM6-1;canar;"tas v2.0; pr v2.0";r1i1p1f2;12;100
+NEX-GDDP;CNRM-CM6-1;carchi;"tas v2.0; pr v2.0";r1i1p1f2;13;100
+NEX-GDDP;CNRM-CM6-1;cotopaxi;"tas v2.0; pr v2.0";r1i1p1f2;16;100
+NEX-GDDP;CNRM-CM6-1;chimborazo;"tas v2.0; pr v2.0";r1i1p1f2;21;100
+NEX-GDDP;CNRM-CM6-1;el_oro;"tas v2.0; pr v2.0";r1i1p1f2;17;100
+NEX-GDDP;CNRM-CM6-1;esmeraldas;"tas v2.0; pr v2.0";r1i1p1f2;36;100
+NEX-GDDP;CNRM-CM6-1;guayas;"tas v2.0; pr v2.0";r1i1p1f2;43;100
+NEX-GDDP;CNRM-CM6-1;imbabura;"tas v2.0; pr v2.0";r1i1p1f2;18;100
+NEX-GDDP;CNRM-CM6-1;loja;"tas v2.0; pr v2.0";r1i1p1f2;25;100
+NEX-GDDP;CNRM-CM6-1;los_rios;"tas v2.0; pr v2.0";r1i1p1f2;21;100
+NEX-GDDP;CNRM-CM6-1;manabi;"tas v2.0; pr v2.0";r1i1p1f2;44;100
+NEX-GDDP;CNRM-CM6-1;morona_santiago;"tas v2.0; pr v2.0";r1i1p1f2;53;100
+NEX-GDDP;CNRM-CM6-1;napo;"tas v2.0; pr v2.0";r1i1p1f2;28;100
+NEX-GDDP;CNRM-CM6-1;pastaza;"tas v2.0; pr v2.0";r1i1p1f2;55;100
+NEX-GDDP;CNRM-CM6-1;pichincha;"tas v2.0; pr v2.0";r1i1p1f2;23;100
+NEX-GDDP;CNRM-CM6-1;tungurahua;"tas v2.0; pr v2.0";r1i1p1f2;11;100
+NEX-GDDP;CNRM-CM6-1;zamora_chinchipe;"tas v2.0; pr v2.0";r1i1p1f2;25;100
+NEX-GDDP;CNRM-CM6-1;galapagos;"tas v2.0; pr v2.0";r1i1p1f2;43;100
+NEX-GDDP;CNRM-CM6-1;sucumbios;"tas v2.0; pr v2.0";r1i1p1f2;46;100
+NEX-GDDP;CNRM-CM6-1;orellana;"tas v2.0; pr v2.0";r1i1p1f2;48;100
+NEX-GDDP;CNRM-CM6-1;santo_domingo_de_los_tsachilas;"tas v2.0; pr v2.0";r1i1p1f2;12;100
+NEX-GDDP;CNRM-CM6-1;santa_elena;"tas v2.0; pr v2.0";r1i1p1f2;16;100
+NEX-GDDP;EC-Earth3;azuay;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;EC-Earth3;bolivar;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;EC-Earth3;canar;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;EC-Earth3;carchi;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;EC-Earth3;cotopaxi;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;EC-Earth3;chimborazo;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;EC-Earth3;el_oro;"tas v2.0; pr v2.0";r1i1p1f1;17;100
+NEX-GDDP;EC-Earth3;esmeraldas;"tas v2.0; pr v2.0";r1i1p1f1;36;100
+NEX-GDDP;EC-Earth3;guayas;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;EC-Earth3;imbabura;"tas v2.0; pr v2.0";r1i1p1f1;18;100
+NEX-GDDP;EC-Earth3;loja;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;EC-Earth3;los_rios;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;EC-Earth3;manabi;"tas v2.0; pr v2.0";r1i1p1f1;44;100
+NEX-GDDP;EC-Earth3;morona_santiago;"tas v2.0; pr v2.0";r1i1p1f1;53;100
+NEX-GDDP;EC-Earth3;napo;"tas v2.0; pr v2.0";r1i1p1f1;28;100
+NEX-GDDP;EC-Earth3;pastaza;"tas v2.0; pr v2.0";r1i1p1f1;55;100
+NEX-GDDP;EC-Earth3;pichincha;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;EC-Earth3;tungurahua;"tas v2.0; pr v2.0";r1i1p1f1;11;100
+NEX-GDDP;EC-Earth3;zamora_chinchipe;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;EC-Earth3;galapagos;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;EC-Earth3;sucumbios;"tas v2.0; pr v2.0";r1i1p1f1;46;100
+NEX-GDDP;EC-Earth3;orellana;"tas v2.0; pr v2.0";r1i1p1f1;48;100
+NEX-GDDP;EC-Earth3;santo_domingo_de_los_tsachilas;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;EC-Earth3;santa_elena;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;GFDL-ESM4;azuay;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;GFDL-ESM4;bolivar;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;GFDL-ESM4;canar;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;GFDL-ESM4;carchi;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;GFDL-ESM4;cotopaxi;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;GFDL-ESM4;chimborazo;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;GFDL-ESM4;el_oro;"tas v2.0; pr v2.0";r1i1p1f1;17;100
+NEX-GDDP;GFDL-ESM4;esmeraldas;"tas v2.0; pr v2.0";r1i1p1f1;36;100
+NEX-GDDP;GFDL-ESM4;guayas;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;GFDL-ESM4;imbabura;"tas v2.0; pr v2.0";r1i1p1f1;18;100
+NEX-GDDP;GFDL-ESM4;loja;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;GFDL-ESM4;los_rios;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;GFDL-ESM4;manabi;"tas v2.0; pr v2.0";r1i1p1f1;44;100
+NEX-GDDP;GFDL-ESM4;morona_santiago;"tas v2.0; pr v2.0";r1i1p1f1;53;100
+NEX-GDDP;GFDL-ESM4;napo;"tas v2.0; pr v2.0";r1i1p1f1;28;100
+NEX-GDDP;GFDL-ESM4;pastaza;"tas v2.0; pr v2.0";r1i1p1f1;55;100
+NEX-GDDP;GFDL-ESM4;pichincha;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;GFDL-ESM4;tungurahua;"tas v2.0; pr v2.0";r1i1p1f1;11;100
+NEX-GDDP;GFDL-ESM4;zamora_chinchipe;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;GFDL-ESM4;galapagos;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;GFDL-ESM4;sucumbios;"tas v2.0; pr v2.0";r1i1p1f1;46;100
+NEX-GDDP;GFDL-ESM4;orellana;"tas v2.0; pr v2.0";r1i1p1f1;48;100
+NEX-GDDP;GFDL-ESM4;santo_domingo_de_los_tsachilas;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;GFDL-ESM4;santa_elena;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;IPSL-CM6A-LR;azuay;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;IPSL-CM6A-LR;bolivar;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;IPSL-CM6A-LR;canar;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;IPSL-CM6A-LR;carchi;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;IPSL-CM6A-LR;cotopaxi;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;IPSL-CM6A-LR;chimborazo;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;IPSL-CM6A-LR;el_oro;"tas v2.0; pr v2.0";r1i1p1f1;17;100
+NEX-GDDP;IPSL-CM6A-LR;esmeraldas;"tas v2.0; pr v2.0";r1i1p1f1;36;100
+NEX-GDDP;IPSL-CM6A-LR;guayas;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;IPSL-CM6A-LR;imbabura;"tas v2.0; pr v2.0";r1i1p1f1;18;100
+NEX-GDDP;IPSL-CM6A-LR;loja;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;IPSL-CM6A-LR;los_rios;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;IPSL-CM6A-LR;manabi;"tas v2.0; pr v2.0";r1i1p1f1;44;100
+NEX-GDDP;IPSL-CM6A-LR;morona_santiago;"tas v2.0; pr v2.0";r1i1p1f1;53;100
+NEX-GDDP;IPSL-CM6A-LR;napo;"tas v2.0; pr v2.0";r1i1p1f1;28;100
+NEX-GDDP;IPSL-CM6A-LR;pastaza;"tas v2.0; pr v2.0";r1i1p1f1;55;100
+NEX-GDDP;IPSL-CM6A-LR;pichincha;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;IPSL-CM6A-LR;tungurahua;"tas v2.0; pr v2.0";r1i1p1f1;11;100
+NEX-GDDP;IPSL-CM6A-LR;zamora_chinchipe;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;IPSL-CM6A-LR;galapagos;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;IPSL-CM6A-LR;sucumbios;"tas v2.0; pr v2.0";r1i1p1f1;46;100
+NEX-GDDP;IPSL-CM6A-LR;orellana;"tas v2.0; pr v2.0";r1i1p1f1;48;100
+NEX-GDDP;IPSL-CM6A-LR;santo_domingo_de_los_tsachilas;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;IPSL-CM6A-LR;santa_elena;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;MIROC6;azuay;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;MIROC6;bolivar;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;MIROC6;canar;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;MIROC6;carchi;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;MIROC6;cotopaxi;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;MIROC6;chimborazo;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;MIROC6;el_oro;"tas v2.0; pr v2.0";r1i1p1f1;17;100
+NEX-GDDP;MIROC6;esmeraldas;"tas v2.0; pr v2.0";r1i1p1f1;36;100
+NEX-GDDP;MIROC6;guayas;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;MIROC6;imbabura;"tas v2.0; pr v2.0";r1i1p1f1;18;100
+NEX-GDDP;MIROC6;loja;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;MIROC6;los_rios;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;MIROC6;manabi;"tas v2.0; pr v2.0";r1i1p1f1;44;100
+NEX-GDDP;MIROC6;morona_santiago;"tas v2.0; pr v2.0";r1i1p1f1;53;100
+NEX-GDDP;MIROC6;napo;"tas v2.0; pr v2.0";r1i1p1f1;28;100
+NEX-GDDP;MIROC6;pastaza;"tas v2.0; pr v2.0";r1i1p1f1;55;100
+NEX-GDDP;MIROC6;pichincha;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;MIROC6;tungurahua;"tas v2.0; pr v2.0";r1i1p1f1;11;100
+NEX-GDDP;MIROC6;zamora_chinchipe;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;MIROC6;galapagos;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;MIROC6;sucumbios;"tas v2.0; pr v2.0";r1i1p1f1;46;100
+NEX-GDDP;MIROC6;orellana;"tas v2.0; pr v2.0";r1i1p1f1;48;100
+NEX-GDDP;MIROC6;santo_domingo_de_los_tsachilas;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;MIROC6;santa_elena;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;MPI-ESM1-2-HR;azuay;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;MPI-ESM1-2-HR;bolivar;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;MPI-ESM1-2-HR;canar;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;MPI-ESM1-2-HR;carchi;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;MPI-ESM1-2-HR;cotopaxi;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;MPI-ESM1-2-HR;chimborazo;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;MPI-ESM1-2-HR;el_oro;"tas v2.0; pr v2.0";r1i1p1f1;17;100
+NEX-GDDP;MPI-ESM1-2-HR;esmeraldas;"tas v2.0; pr v2.0";r1i1p1f1;36;100
+NEX-GDDP;MPI-ESM1-2-HR;guayas;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;MPI-ESM1-2-HR;imbabura;"tas v2.0; pr v2.0";r1i1p1f1;18;100
+NEX-GDDP;MPI-ESM1-2-HR;loja;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;MPI-ESM1-2-HR;los_rios;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;MPI-ESM1-2-HR;manabi;"tas v2.0; pr v2.0";r1i1p1f1;44;100
+NEX-GDDP;MPI-ESM1-2-HR;morona_santiago;"tas v2.0; pr v2.0";r1i1p1f1;53;100
+NEX-GDDP;MPI-ESM1-2-HR;napo;"tas v2.0; pr v2.0";r1i1p1f1;28;100
+NEX-GDDP;MPI-ESM1-2-HR;pastaza;"tas v2.0; pr v2.0";r1i1p1f1;55;100
+NEX-GDDP;MPI-ESM1-2-HR;pichincha;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;MPI-ESM1-2-HR;tungurahua;"tas v2.0; pr v2.0";r1i1p1f1;11;100
+NEX-GDDP;MPI-ESM1-2-HR;zamora_chinchipe;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;MPI-ESM1-2-HR;galapagos;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;MPI-ESM1-2-HR;sucumbios;"tas v2.0; pr v2.0";r1i1p1f1;46;100
+NEX-GDDP;MPI-ESM1-2-HR;orellana;"tas v2.0; pr v2.0";r1i1p1f1;48;100
+NEX-GDDP;MPI-ESM1-2-HR;santo_domingo_de_los_tsachilas;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;MPI-ESM1-2-HR;santa_elena;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;MRI-ESM2-0;azuay;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;MRI-ESM2-0;bolivar;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;MRI-ESM2-0;canar;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;MRI-ESM2-0;carchi;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;MRI-ESM2-0;cotopaxi;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;MRI-ESM2-0;chimborazo;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;MRI-ESM2-0;el_oro;"tas v2.0; pr v2.0";r1i1p1f1;17;100
+NEX-GDDP;MRI-ESM2-0;esmeraldas;"tas v2.0; pr v2.0";r1i1p1f1;36;100
+NEX-GDDP;MRI-ESM2-0;guayas;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;MRI-ESM2-0;imbabura;"tas v2.0; pr v2.0";r1i1p1f1;18;100
+NEX-GDDP;MRI-ESM2-0;loja;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;MRI-ESM2-0;los_rios;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;MRI-ESM2-0;manabi;"tas v2.0; pr v2.0";r1i1p1f1;44;100
+NEX-GDDP;MRI-ESM2-0;morona_santiago;"tas v2.0; pr v2.0";r1i1p1f1;53;100
+NEX-GDDP;MRI-ESM2-0;napo;"tas v2.0; pr v2.0";r1i1p1f1;28;100
+NEX-GDDP;MRI-ESM2-0;pastaza;"tas v2.0; pr v2.0";r1i1p1f1;55;100
+NEX-GDDP;MRI-ESM2-0;pichincha;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;MRI-ESM2-0;tungurahua;"tas v2.0; pr v2.0";r1i1p1f1;11;100
+NEX-GDDP;MRI-ESM2-0;zamora_chinchipe;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;MRI-ESM2-0;galapagos;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;MRI-ESM2-0;sucumbios;"tas v2.0; pr v2.0";r1i1p1f1;46;100
+NEX-GDDP;MRI-ESM2-0;orellana;"tas v2.0; pr v2.0";r1i1p1f1;48;100
+NEX-GDDP;MRI-ESM2-0;santo_domingo_de_los_tsachilas;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;MRI-ESM2-0;santa_elena;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;NorESM2-MM;azuay;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;NorESM2-MM;bolivar;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;NorESM2-MM;canar;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;NorESM2-MM;carchi;"tas v2.0; pr v2.0";r1i1p1f1;13;100
+NEX-GDDP;NorESM2-MM;cotopaxi;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;NorESM2-MM;chimborazo;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;NorESM2-MM;el_oro;"tas v2.0; pr v2.0";r1i1p1f1;17;100
+NEX-GDDP;NorESM2-MM;esmeraldas;"tas v2.0; pr v2.0";r1i1p1f1;36;100
+NEX-GDDP;NorESM2-MM;guayas;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;NorESM2-MM;imbabura;"tas v2.0; pr v2.0";r1i1p1f1;18;100
+NEX-GDDP;NorESM2-MM;loja;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;NorESM2-MM;los_rios;"tas v2.0; pr v2.0";r1i1p1f1;21;100
+NEX-GDDP;NorESM2-MM;manabi;"tas v2.0; pr v2.0";r1i1p1f1;44;100
+NEX-GDDP;NorESM2-MM;morona_santiago;"tas v2.0; pr v2.0";r1i1p1f1;53;100
+NEX-GDDP;NorESM2-MM;napo;"tas v2.0; pr v2.0";r1i1p1f1;28;100
+NEX-GDDP;NorESM2-MM;pastaza;"tas v2.0; pr v2.0";r1i1p1f1;55;100
+NEX-GDDP;NorESM2-MM;pichincha;"tas v2.0; pr v2.0";r1i1p1f1;23;100
+NEX-GDDP;NorESM2-MM;tungurahua;"tas v2.0; pr v2.0";r1i1p1f1;11;100
+NEX-GDDP;NorESM2-MM;zamora_chinchipe;"tas v2.0; pr v2.0";r1i1p1f1;25;100
+NEX-GDDP;NorESM2-MM;galapagos;"tas v2.0; pr v2.0";r1i1p1f1;43;100
+NEX-GDDP;NorESM2-MM;sucumbios;"tas v2.0; pr v2.0";r1i1p1f1;46;100
+NEX-GDDP;NorESM2-MM;orellana;"tas v2.0; pr v2.0";r1i1p1f1;48;100
+NEX-GDDP;NorESM2-MM;santo_domingo_de_los_tsachilas;"tas v2.0; pr v2.0";r1i1p1f1;12;100
+NEX-GDDP;NorESM2-MM;santa_elena;"tas v2.0; pr v2.0";r1i1p1f1;16;100
+NEX-GDDP;UKESM1-0-LL;azuay;"tas v2.0; pr v2.0";r1i1p1f2;23;100
+NEX-GDDP;UKESM1-0-LL;bolivar;"tas v2.0; pr v2.0";r1i1p1f2;13;100
+NEX-GDDP;UKESM1-0-LL;canar;"tas v2.0; pr v2.0";r1i1p1f2;12;100
+NEX-GDDP;UKESM1-0-LL;carchi;"tas v2.0; pr v2.0";r1i1p1f2;13;100
+NEX-GDDP;UKESM1-0-LL;cotopaxi;"tas v2.0; pr v2.0";r1i1p1f2;16;100
+NEX-GDDP;UKESM1-0-LL;chimborazo;"tas v2.0; pr v2.0";r1i1p1f2;21;100
+NEX-GDDP;UKESM1-0-LL;el_oro;"tas v2.0; pr v2.0";r1i1p1f2;17;100
+NEX-GDDP;UKESM1-0-LL;esmeraldas;"tas v2.0; pr v2.0";r1i1p1f2;36;100
+NEX-GDDP;UKESM1-0-LL;guayas;"tas v2.0; pr v2.0";r1i1p1f2;43;100
+NEX-GDDP;UKESM1-0-LL;imbabura;"tas v2.0; pr v2.0";r1i1p1f2;18;100
+NEX-GDDP;UKESM1-0-LL;loja;"tas v2.0; pr v2.0";r1i1p1f2;25;100
+NEX-GDDP;UKESM1-0-LL;los_rios;"tas v2.0; pr v2.0";r1i1p1f2;21;100
+NEX-GDDP;UKESM1-0-LL;manabi;"tas v2.0; pr v2.0";r1i1p1f2;44;100
+NEX-GDDP;UKESM1-0-LL;morona_santiago;"tas v2.0; pr v2.0";r1i1p1f2;53;100
+NEX-GDDP;UKESM1-0-LL;napo;"tas v2.0; pr v2.0";r1i1p1f2;28;100
+NEX-GDDP;UKESM1-0-LL;pastaza;"tas v2.0; pr v2.0";r1i1p1f2;55;100
+NEX-GDDP;UKESM1-0-LL;pichincha;"tas v2.0; pr v2.0";r1i1p1f2;23;100
+NEX-GDDP;UKESM1-0-LL;tungurahua;"tas v2.0; pr v2.0";r1i1p1f2;11;100
+NEX-GDDP;UKESM1-0-LL;zamora_chinchipe;"tas v2.0; pr v2.0";r1i1p1f2;25;100
+NEX-GDDP;UKESM1-0-LL;galapagos;"tas v2.0; pr v2.0";r1i1p1f2;43;100
+NEX-GDDP;UKESM1-0-LL;sucumbios;"tas v2.0; pr v2.0";r1i1p1f2;46;100
+NEX-GDDP;UKESM1-0-LL;orellana;"tas v2.0; pr v2.0";r1i1p1f2;48;100
+NEX-GDDP;UKESM1-0-LL;santo_domingo_de_los_tsachilas;"tas v2.0; pr v2.0";r1i1p1f2;12;100
+NEX-GDDP;UKESM1-0-LL;santa_elena;"tas v2.0; pr v2.0";r1i1p1f2;16;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;azuay;v3;r1i1p1;12;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;bolivar;v3;r1i1p1;8;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;canar;v3;r1i1p1;5;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;carchi;v3;r1i1p1;6;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;cotopaxi;v3;r1i1p1;8;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;chimborazo;v3;r1i1p1;7;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;el_oro;v3;r1i1p1;7;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;esmeraldas;v3;r1i1p1;16;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;guayas;v3;r1i1p1;19;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;imbabura;v3;r1i1p1;8;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;loja;v3;r1i1p1;13;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;los_rios;v3;r1i1p1;8;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;manabi;v3;r1i1p1;19;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;morona_santiago;v3;r1i1p1;20;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;napo;v3;r1i1p1;13;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;pastaza;v3;r1i1p1;26;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;pichincha;v3;r1i1p1;11;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;tungurahua;v3;r1i1p1;5;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;zamora_chinchipe;v3;r1i1p1;12;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;sucumbios;v3;r1i1p1;19;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;orellana;v3;r1i1p1;20;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;santo_domingo_de_los_tsachilas;v3;r1i1p1;5;100
+CORDEX;CCCma-CanESM2 · SMHI-RCA4;santa_elena;v3;r1i1p1;7;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;azuay;v3;r1i1p1;12;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;bolivar;v3;r1i1p1;8;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;canar;v3;r1i1p1;5;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;carchi;v3;r1i1p1;6;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;cotopaxi;v3;r1i1p1;8;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;chimborazo;v3;r1i1p1;7;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;el_oro;v3;r1i1p1;7;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;esmeraldas;v3;r1i1p1;16;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;guayas;v3;r1i1p1;19;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;imbabura;v3;r1i1p1;8;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;loja;v3;r1i1p1;13;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;los_rios;v3;r1i1p1;8;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;manabi;v3;r1i1p1;19;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;morona_santiago;v3;r1i1p1;20;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;napo;v3;r1i1p1;13;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;pastaza;v3;r1i1p1;26;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;pichincha;v3;r1i1p1;11;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;tungurahua;v3;r1i1p1;5;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;zamora_chinchipe;v3;r1i1p1;12;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;sucumbios;v3;r1i1p1;19;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;orellana;v3;r1i1p1;20;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;santo_domingo_de_los_tsachilas;v3;r1i1p1;5;100
+CORDEX;CNRM-CERFACS-CNRM-CM5 · SMHI-RCA4;santa_elena;v3;r1i1p1;7;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;azuay;v3;r1i1p1;12;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;bolivar;v3;r1i1p1;8;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;canar;v3;r1i1p1;5;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;carchi;v3;r1i1p1;6;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;cotopaxi;v3;r1i1p1;8;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;chimborazo;v3;r1i1p1;7;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;el_oro;v3;r1i1p1;7;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;esmeraldas;v3;r1i1p1;16;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;guayas;v3;r1i1p1;19;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;imbabura;v3;r1i1p1;8;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;loja;v3;r1i1p1;13;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;los_rios;v3;r1i1p1;8;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;manabi;v3;r1i1p1;19;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;morona_santiago;v3;r1i1p1;20;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;napo;v3;r1i1p1;13;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;pastaza;v3;r1i1p1;26;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;pichincha;v3;r1i1p1;11;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;tungurahua;v3;r1i1p1;5;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;zamora_chinchipe;v3;r1i1p1;12;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;sucumbios;v3;r1i1p1;19;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;orellana;v3;r1i1p1;20;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;santo_domingo_de_los_tsachilas;v3;r1i1p1;5;100
+CORDEX;CSIRO-QCCCE-CSIRO-Mk3-6-0 · SMHI-RCA4;santa_elena;v3;r1i1p1;7;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;azuay;v3;r12i1p1;12;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;bolivar;v3;r12i1p1;8;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;canar;v3;r12i1p1;5;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;carchi;v3;r12i1p1;6;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;cotopaxi;v3;r12i1p1;8;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;chimborazo;v3;r12i1p1;7;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;el_oro;v3;r12i1p1;7;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;esmeraldas;v3;r12i1p1;16;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;guayas;v3;r12i1p1;19;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;imbabura;v3;r12i1p1;8;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;loja;v3;r12i1p1;13;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;los_rios;v3;r12i1p1;8;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;manabi;v3;r12i1p1;19;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;morona_santiago;v3;r12i1p1;20;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;napo;v3;r12i1p1;13;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;pastaza;v3;r12i1p1;26;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;pichincha;v3;r12i1p1;11;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;tungurahua;v3;r12i1p1;5;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;zamora_chinchipe;v3;r12i1p1;12;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;sucumbios;v3;r12i1p1;19;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;orellana;v3;r12i1p1;20;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;santo_domingo_de_los_tsachilas;v3;r12i1p1;5;100
+CORDEX;ICHEC-EC-EARTH · SMHI-RCA4;santa_elena;v3;r12i1p1;7;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;azuay;v3;r1i1p1;12;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;bolivar;v3;r1i1p1;8;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;canar;v3;r1i1p1;5;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;carchi;v3;r1i1p1;6;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;cotopaxi;v3;r1i1p1;8;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;chimborazo;v3;r1i1p1;7;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;el_oro;v3;r1i1p1;7;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;esmeraldas;v3;r1i1p1;16;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;guayas;v3;r1i1p1;19;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;imbabura;v3;r1i1p1;8;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;loja;v3;r1i1p1;13;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;los_rios;v3;r1i1p1;8;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;manabi;v3;r1i1p1;19;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;morona_santiago;v3;r1i1p1;20;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;napo;v3;r1i1p1;13;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;pastaza;v3;r1i1p1;26;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;pichincha;v3;r1i1p1;11;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;tungurahua;v3;r1i1p1;5;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;zamora_chinchipe;v3;r1i1p1;12;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;sucumbios;v3;r1i1p1;19;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;orellana;v3;r1i1p1;20;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;santo_domingo_de_los_tsachilas;v3;r1i1p1;5;100
+CORDEX;IPSL-IPSL-CM5A-MR · SMHI-RCA4;santa_elena;v3;r1i1p1;7;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;azuay;v3;r1i1p1;12;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;bolivar;v3;r1i1p1;8;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;canar;v3;r1i1p1;5;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;carchi;v3;r1i1p1;6;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;cotopaxi;v3;r1i1p1;8;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;chimborazo;v3;r1i1p1;7;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;el_oro;v3;r1i1p1;7;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;esmeraldas;v3;r1i1p1;16;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;guayas;v3;r1i1p1;19;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;imbabura;v3;r1i1p1;8;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;loja;v3;r1i1p1;13;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;los_rios;v3;r1i1p1;8;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;manabi;v3;r1i1p1;19;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;morona_santiago;v3;r1i1p1;20;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;napo;v3;r1i1p1;13;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;pastaza;v3;r1i1p1;26;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;pichincha;v3;r1i1p1;11;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;tungurahua;v3;r1i1p1;5;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;zamora_chinchipe;v3;r1i1p1;12;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;sucumbios;v3;r1i1p1;19;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;orellana;v3;r1i1p1;20;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;santo_domingo_de_los_tsachilas;v3;r1i1p1;5;100
+CORDEX;MIROC-MIROC5 · SMHI-RCA4;santa_elena;v3;r1i1p1;7;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;azuay;v3;r1i1p1;12;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;bolivar;v3;r1i1p1;8;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;canar;v3;r1i1p1;5;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;carchi;v3;r1i1p1;6;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;cotopaxi;v3;r1i1p1;8;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;chimborazo;v3;r1i1p1;7;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;el_oro;v3;r1i1p1;7;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;esmeraldas;v3;r1i1p1;16;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;guayas;v3;r1i1p1;19;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;imbabura;v3;r1i1p1;8;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;loja;v3;r1i1p1;13;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;los_rios;v3;r1i1p1;8;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;manabi;v3;r1i1p1;19;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;morona_santiago;v3;r1i1p1;20;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;napo;v3;r1i1p1;13;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;pastaza;v3;r1i1p1;26;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;pichincha;v3;r1i1p1;11;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;tungurahua;v3;r1i1p1;5;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;zamora_chinchipe;v3;r1i1p1;12;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;sucumbios;v3;r1i1p1;19;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;orellana;v3;r1i1p1;20;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;santo_domingo_de_los_tsachilas;v3;r1i1p1;5;100
+CORDEX;MOHC-HadGEM2-ES · SMHI-RCA4;santa_elena;v3;r1i1p1;7;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;azuay;v1;r1i1p1;12;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;bolivar;v1;r1i1p1;8;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;canar;v1;r1i1p1;5;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;carchi;v1;r1i1p1;6;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;cotopaxi;v1;r1i1p1;8;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;chimborazo;v1;r1i1p1;7;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;el_oro;v1;r1i1p1;7;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;esmeraldas;v1;r1i1p1;16;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;guayas;v1;r1i1p1;19;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;imbabura;v1;r1i1p1;8;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;loja;v1;r1i1p1;13;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;los_rios;v1;r1i1p1;8;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;manabi;v1;r1i1p1;19;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;morona_santiago;v1;r1i1p1;20;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;napo;v1;r1i1p1;13;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;pastaza;v1;r1i1p1;26;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;pichincha;v1;r1i1p1;11;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;tungurahua;v1;r1i1p1;5;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;zamora_chinchipe;v1;r1i1p1;12;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;sucumbios;v1;r1i1p1;19;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;orellana;v1;r1i1p1;20;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;santo_domingo_de_los_tsachilas;v1;r1i1p1;5;100
+CORDEX;MPI-M-MPI-ESM-LR · MPI-CSC-REMO2009;santa_elena;v1;r1i1p1;7;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;azuay;v3;r1i1p1;12;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;bolivar;v3;r1i1p1;8;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;canar;v3;r1i1p1;5;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;carchi;v3;r1i1p1;6;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;cotopaxi;v3;r1i1p1;8;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;chimborazo;v3;r1i1p1;7;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;el_oro;v3;r1i1p1;7;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;esmeraldas;v3;r1i1p1;16;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;guayas;v3;r1i1p1;19;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;imbabura;v3;r1i1p1;8;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;loja;v3;r1i1p1;13;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;los_rios;v3;r1i1p1;8;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;manabi;v3;r1i1p1;19;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;morona_santiago;v3;r1i1p1;20;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;napo;v3;r1i1p1;13;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;pastaza;v3;r1i1p1;26;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;pichincha;v3;r1i1p1;11;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;tungurahua;v3;r1i1p1;5;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;zamora_chinchipe;v3;r1i1p1;12;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;sucumbios;v3;r1i1p1;19;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;orellana;v3;r1i1p1;20;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;santo_domingo_de_los_tsachilas;v3;r1i1p1;5;100
+CORDEX;MPI-M-MPI-ESM-LR · SMHI-RCA4;santa_elena;v3;r1i1p1;7;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;azuay;v3;r1i1p1;12;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;bolivar;v3;r1i1p1;8;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;canar;v3;r1i1p1;5;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;carchi;v3;r1i1p1;6;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;cotopaxi;v3;r1i1p1;8;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;chimborazo;v3;r1i1p1;7;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;el_oro;v3;r1i1p1;7;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;esmeraldas;v3;r1i1p1;16;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;guayas;v3;r1i1p1;19;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;imbabura;v3;r1i1p1;8;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;loja;v3;r1i1p1;13;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;los_rios;v3;r1i1p1;8;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;manabi;v3;r1i1p1;19;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;morona_santiago;v3;r1i1p1;20;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;napo;v3;r1i1p1;13;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;pastaza;v3;r1i1p1;26;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;pichincha;v3;r1i1p1;11;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;tungurahua;v3;r1i1p1;5;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;zamora_chinchipe;v3;r1i1p1;12;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;sucumbios;v3;r1i1p1;19;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;orellana;v3;r1i1p1;20;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;santo_domingo_de_los_tsachilas;v3;r1i1p1;5;100
+CORDEX;NCC-NorESM1-M · SMHI-RCA4;santa_elena;v3;r1i1p1;7;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;azuay;v3;r1i1p1;12;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;bolivar;v3;r1i1p1;8;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;canar;v3;r1i1p1;5;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;carchi;v3;r1i1p1;6;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;cotopaxi;v3;r1i1p1;8;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;chimborazo;v3;r1i1p1;7;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;el_oro;v3;r1i1p1;7;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;esmeraldas;v3;r1i1p1;16;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;guayas;v3;r1i1p1;19;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;imbabura;v3;r1i1p1;8;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;loja;v3;r1i1p1;13;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;los_rios;v3;r1i1p1;8;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;manabi;v3;r1i1p1;19;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;morona_santiago;v3;r1i1p1;20;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;napo;v3;r1i1p1;13;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;pastaza;v3;r1i1p1;26;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;pichincha;v3;r1i1p1;11;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;tungurahua;v3;r1i1p1;5;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;zamora_chinchipe;v3;r1i1p1;12;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;sucumbios;v3;r1i1p1;19;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;orellana;v3;r1i1p1;20;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;santo_domingo_de_los_tsachilas;v3;r1i1p1;5;100
+CORDEX;NOAA-GFDL-GFDL-ESM2M · SMHI-RCA4;santa_elena;v3;r1i1p1;7;100
