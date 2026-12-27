@@ -39,7 +39,7 @@ El cierre de la formativa no borró nada: los cuadernos siguen abiertos en Colab
 
 Si corren algo de nuevo, digan en el anexo C qué corrieron y por qué, y revisen que los números del texto coincidan con los archivos nuevos.
 
-**Si no trabajan el paso 4:** el criterio 3 se califica «No presenta», y el criterio 4 no supera «En proceso», porque la decisión final pide comparar los métodos de downscaling. El criterio 6 no depende del paso 4.
+**Si no trabajan el paso 4:** el criterio 3 se califica «No presenta», y el criterio 4 no supera «En proceso», porque la decisión final pide comparar los métodos de downscaling. El criterio 6 no depende del paso 4. Si las salidas de su provincia no estuvieran publicadas a tiempo, esta regla no se aplica: valdrá lo que indique el docente en el aula virtual.
 
 ## 2. Qué cambia respecto del borrador
 
@@ -48,7 +48,7 @@ El borrador comprobó que los cuadernos estuvieran bien ejecutados y sus salidas
 1. **Corrige** lo que señalaron las observaciones del borrador (O1, O2, …) y lo documenta en el anexo C.
 2. **Completa** la sección 4 (downscaling y corrección de sesgo) y la sección 5 (discusión y conclusiones).
 3. **Decide** qué modelos y qué método usará en la Unidad IV: revisa la decisión preliminar de la sección 3.6 con los resultados del downscaling y dice si la mantiene o la cambia, y por qué.
-4. **Demuestra** que puede usar su análisis para resolver un problema nuevo (sección 5.3) y **comunicarlo** (el video).
+4. **Demuestra** que puede usar su análisis para resolver un problema nuevo (sección 5.3) y **comunica** los hallazgos del capítulo en el video.
 
 ## 3. Qué se entrega
 
@@ -96,11 +96,11 @@ Están en el Drive oficial del equipo, en `Mi unidad/CC_Riesgos/practica-3/<prov
 
 | Archivo | Qué dato sacan de ahí | Situación |
 |---|---|---|
-| `RD3_02_extremos_<provincia>.csv` | Un modelo por fila: `Rx1day_mm` y `error_Rx1day_pct`. Al final, `ERA5` y `CORe` | A, B y C |
-| `RD3_02_metricas_precipitacion_<provincia>.csv` | Un modelo por fila: `sesgo_pct` (%) y `r` del ciclo anual | A y C |
-| `RD3_02_el_nino_<provincia>.csv` | `Factor de El Niño` de cada modelo, de `ERA5` y de `CORe` | A y C |
-| `RD3_02_ranking_<provincia>.csv` | `Puesto en las medias` y `Puesto para la amenaza` | A y C |
-| `RD3_02_alternativas_<provincia>.csv` | Cada alternativa (A, B, C, D) con sus errores y sus rangos, en un bloque por criterio: filas `C1` y filas `C2` | A, B y C |
+| `RD3_02_extremos_<provincia>.csv` | Un modelo por fila: `Rx1day_mm` y `error_Rx1day_pct`. Al final, `ERA5`, `CORe` y, si su provincia la tiene, la estación: no son modelos | 1, 2 y 3 |
+| `RD3_02_metricas_precipitacion_<provincia>.csv` | Un modelo por fila: `sesgo_pct` (%) y `r` del ciclo anual | 1 y 3 |
+| `RD3_02_el_nino_<provincia>.csv` | `Factor de El Niño` de cada modelo, de `ERA5` y de `CORe` | 1 y 3 |
+| `RD3_02_ranking_<provincia>.csv` | `Puesto en las medias` y `Puesto para la amenaza` | 1 y 3 |
+| `RD3_02_alternativas_<provincia>.csv` | Cada alternativa (A, B, C, D) con sus errores y sus rangos, en un bloque por criterio: filas `C1` y filas `C2` | 1, 2 y 3 |
 | `RD3_02_g5_<provincia>.png`, `RD3_02_g6_<provincia>.png` y `RD3_02_g7_C2_<provincia>.png` | Extremos (`g5`), El Niño (`g6`) y modelos ordenados con sus pesos (`g7`) | Figura |
 
 - **Cómo abrir un CSV sin dañarlo:** en una hoja de cálculo de Google nueva, elijan *Archivo → Configuración → Configuración regional: Ecuador*; luego *Archivo → Importar*, busquen el archivo y en *Tipo de separador* escriban `;`. En *Ubicación de importación* elijan insertar una hoja nueva en ese mismo archivo. Comprueben que los números tengan coma decimal. En varias tablas, la columna de los modelos es la primera y no tiene título.
@@ -111,26 +111,26 @@ Están en el Drive oficial del equipo, en `Mi unidad/CC_Riesgos/practica-3/<prov
 
 Escojan **una**. Busquen los datos y rellenen la frase: **esa frase es el comienzo de su sección 5.3**. Pongan un lugar y una obra o medida reales, de preferencia los que priorizaron en el capítulo 2.
 
-**Situación A. Quieren un solo modelo para la lluvia de un día.** *El GAD revisará el drenaje de una zona inundable y propone usar un solo modelo: el que mejor acierta el Rx1day. ¿Lo aceptan, lo rechazan o proponen otra cosa?*
+**Situación 1. Quieren un solo modelo para la lluvia de un día.** *El GAD revisará el drenaje de una zona inundable y propone usar un solo modelo: el que mejor acierta el Rx1day. ¿Lo aceptan, lo rechazan o proponen otra cosa?*
 
 1. En `extremos`, busquen el `error_Rx1day_pct` más cercano a 0, sin mirar el signo y sin contar `ERA5`, `CORe` ni la estación. Ese es el modelo del GAD.
 2. De **ese mismo modelo**, copien `sesgo_pct` y `r` de `metricas_precipitacion`, su `Factor de El Niño` y el de `ERA5` de `el_nino`, y sus dos puestos de `ranking`.
-3. Rellenen: «El GAD de **[lugar]** propone usar solo **[modelo]** para **[obra o medida]**, porque su error en el Rx1day es de apenas **[__ %]**. Pero su lluvia media tiene un sesgo de **[__ %]** y r = **[__]**, y su factor de El Niño es **[__]**, frente a **[__]** en ERA5.»
+3. Rellenen: «El GAD de **[lugar]** propone usar solo **[modelo]** para **[obra o medida]**, porque su error en el Rx1day es de apenas **[__ %]**. Pero su lluvia media tiene un sesgo de **[__ %]** y r = **[__]**, y su factor de El Niño es **[__]**, frente a **[__]** en ERA5. Es el **[__]**.º en las medias y el **[__]**.º para la amenaza.»
 
-**Situación B. Piden un solo número.** *La unidad de gestión de riesgos pide un único valor del Rx1day para su plan, y alguien propone el promedio de los 12 modelos. ¿Entregan un número, un rango o una recomendación?*
+**Situación 2. Piden un solo número.** *La unidad de gestión de riesgos pide un único valor del Rx1day para su plan, y alguien propone el promedio de los 12 modelos. ¿Entregan un número, un rango o una recomendación?*
 
 1. En `alternativas`, copien la fila C del bloque `C2` (los 12 modelos): `Error Rx1day (%)` y `Rango Rx1day (mm)`.
-2. En `extremos`, anoten el `Rx1day_mm` más bajo y el más alto, con el nombre del modelo, y los de `ERA5` y `CORe`.
+2. En `extremos`, busquen **solo entre los 12 modelos** (sin `ERA5`, `CORe` ni la estación) el `Rx1day_mm` más bajo y el más alto, con el nombre del modelo. Aparte, anoten los de `ERA5` y `CORe`.
 3. Rellenen: «La unidad de gestión de riesgos de **[lugar]** pide un solo Rx1day para **[instrumento]** y se propone el promedio de los 12 modelos, con un error de **[__ %]** frente a ERA5. Pero los modelos van de **[__ mm]** (**[modelo]**) a **[__ mm]** (**[modelo]**), y las dos observaciones tampoco coinciden: ERA5 da **[__ mm]** y CORe **[__ mm]**.»
 
-**Situación C. Quieren anticipar El Niño con el modelo «mejor».** *Ante una alerta de El Niño, el GAD quiere preparar la temporada lluviosa con un solo modelo: el primero del ranking en las medias. ¿Sirve para eso?*
+**Situación 3. Quieren anticipar El Niño con el modelo «mejor».** *Ante una alerta de El Niño, el GAD quiere preparar la temporada lluviosa con un solo modelo: el primero del ranking en las medias. ¿Sirve para eso?*
 
 1. En `ranking`, busquen el modelo con `Puesto en las medias` igual a 1. Ese es el modelo del GAD. Anoten también su `Puesto para la amenaza`.
 2. En `el_nino`, copien su `Factor de El Niño` y los de `ERA5` y `CORe`. Cuenten cuántos de los 12 modelos quedan a menos de 0,15 del factor de ERA5.
-3. En `extremos`, copien su `error_Rx1day_pct`.
-4. Rellenen: «El GAD de **[lugar]** quiere preparar la temporada de El Niño con **[modelo]**, el primero en las medias. En sus años de El Niño, ese modelo multiplica la lluvia de diciembre a mayo por **[__]**, y ERA5 da **[__]**. Para la amenaza ocupa el puesto **[__]** de 12, y solo **[__]** de los 12 modelos reproducen el factor observado.»
+3. En `extremos`, copien su `error_Rx1day_pct`, y en `metricas_precipitacion`, su `sesgo_pct`: los usarán en la tabla de la etapa 2.
+4. Rellenen: «El GAD de **[lugar]** quiere preparar la temporada de El Niño con **[modelo]**, el primero en las medias. En sus años de El Niño, ese modelo multiplica la lluvia de diciembre a mayo por **[__]**, y ERA5 da **[__]** (CORe, **[__]**). Para la amenaza ocupa el puesto **[__]** de 12, y **[número o ninguno]** de los 12 modelos queda a menos de 0,15 del factor de ERA5.»
 
-**¿Cuál les conviene?** La C pide que El Niño cambie la lluvia de su provincia: si el factor de `ERA5` está entre 0,85 y 1,15, elijan la A o la B. Si en la situación que escogieron el modelo propuesto sale bien en todo, casi no hay problema que resolver: elijan otra y no fuercen los números. La B sirve en todas las provincias.
+**¿Cuál les conviene?** La 3 pide que El Niño cambie la lluvia de su provincia: si el factor de `ERA5` está entre 0,85 y 1,15, elijan la 1 o la 2. Si en la situación que escogieron el modelo propuesto sale bien en todo, casi no hay problema que resolver: elijan otra y no fuercen los números. La 2 sirve en todas las provincias. Si eligen la 1 y ese factor está entre 0,85 y 1,15, digan que El Niño casi no cambia la lluvia de su provincia y denle un peso de 0 o 1.
 
 ### 4.3 Resuélvanla en cinco etapas
 
@@ -138,33 +138,33 @@ Escriban **hasta 2 páginas**, con **un subtítulo por etapa** y una figura. Son
 
 | Etapa (subtítulo) | Qué hacen | Cómo empezar a escribirla |
 |---|---|---|
-| **1. El problema** | Escriben la frase rellenada en 4.2 y agregan para quién se decide y cuál es la restricción | «**[Quién]** debe decidir **[qué]** para **[obra o medida]** en **[lugar]**…» |
+| **1. El problema** | Escriben la frase rellenada en 4.2 y agregan para quién se decide y cuál es la restricción | La frase rellenada en 4.2 y, a continuación: «La decisión es para **[quién]** y la restricción es **[cuál]**.» |
 | **2. Las alternativas** | Hacen una tabla con **al menos tres** alternativas distintas y sus números | «Comparamos cinco alternativas; la Tabla 5.1 muestra sus errores.» |
 | **3. La decisión** | Eligen con criterios y pesos escritos antes, y comprueban si la decisión se mantiene | «Damos más peso a **[columna]** porque **[la obra o medida]** depende de…» |
-| **4. Las consecuencias** | Dicen qué pasa si la decisión se equivoca (subestimar o sobrestimar), a quién afecta y dos limitaciones | «Si la decisión se equivoca, **[quién]**…, porque estos modelos fallan en…» |
+| **4. Las consecuencias** | Dicen qué pasa si la decisión se equivoca (subestimar o sobrestimar) y a quién afecta | «Si la decisión se equivoca, **[quién]**…, porque estos modelos fallan en…» |
 | **5. Cómo se aplica** | Dicen quién usa el resultado, en qué instrumento (plan de reducción de riesgos, PDOT, plan de contingencia) y cómo comunican la incertidumbre: con un rango y una advertencia | «El resultado entra en **[instrumento]** y se informa como un rango, no como un solo número…» |
 
 **Etapa 2, cómo armar la tabla de alternativas:**
 
-1. Pongan una alternativa por fila. La primera es **lo que propone la otra persona**: el modelo solo (situaciones A y C) o los 12 modelos (situación B, que es la fila C de `alternativas`). Agreguen las filas A, B, C y D del bloque `C2`, sin repetir.
+1. Pongan una alternativa por fila. La primera es **lo que propone la otra persona**: el modelo solo (situaciones 1 y 3) o los 12 modelos (situación 2, que es la alternativa C del archivo). Agreguen las filas A, B, C y D del bloque `C2`, sin repetir.
 2. Pongan tres columnas de error: `Error Rx1day (%)`, `Diferencia factor El Niño` y `Sesgo lluvia media (%)`. Para un modelo solo, son `error_Rx1day_pct`, su factor de El Niño menos el de ERA5, y `sesgo_pct`.
 3. Comparen la columna `Modelos`: dos alternativas con los mismos modelos cuentan como **una**. Si les quedan menos de tres distintas, agreguen otro modelo solo, con su fila de `extremos`, `metricas_precipitacion` y `el_nino`.
 
 **Etapa 3, cómo decidir con una cuenta sencilla:**
 
 1. **Escriban los pesos antes de mirar quién gana:** a cada columna, un peso de 0 (no importa) a 5 (importa mucho), con una razón ligada a la obra o medida.
-2. **Ordenen las alternativas en cada columna:** 1 = la mejor, la más cercana a 0 sin mirar el signo.
-3. **Calculen el puntaje:** Σ (peso × puesto) / Σ pesos. Gana el menor.
-4. **Comprueben:** repitan la cuenta con todos los pesos iguales a 1. Si gana la misma alternativa, la decisión es **robusta**; si cambia, díganlo y expliquen por qué mantienen la suya.
+2. **Ordenen las alternativas en cada columna:** 1 = la mejor, la más cercana a 0 sin mirar el signo. Si dos tienen el mismo error, reciben el mismo puesto.
+3. **Calculen el puntaje:** Σ (peso × puesto) / Σ pesos. Gana el menor. Si hay empate, gana la de mejor puesto en la columna de mayor peso; digan que hubo empate.
+4. **Comprueben:** repitan la cuenta con todos los pesos iguales a 1 (también en las columnas a las que dieron 0). Si gana la misma alternativa, la decisión es **robusta**; si cambia, díganlo y expliquen por qué mantienen la suya.
 5. **Miren el rango antes de cerrar** (`Rango Rx1day (mm)`): un error cercano a 0 con un rango grande significa que los errores de los modelos se compensan, no que acierten. Y un modelo solo tiene rango 0 porque no hay con quién compararlo, no porque sea seguro.
 
-**La figura** sale de su carpeta: `g5` si deciden por el Rx1day, `g6` en la situación C, o `g7_C2` si usan su ranking. En el pie digan qué debe mirar el lector.
+**La figura** sale de su carpeta: `g5` si deciden por el Rx1day, `g6` en la situación 3, o `g7_C2` si usan su ranking. En el pie digan qué debe mirar el lector.
 
-### 4.4 Ejemplo resuelto: situación A en Santa Elena
+### 4.4 Ejemplo resuelto: situación 1 en Santa Elena
 
 *Santa Elena no es la provincia de ningún equipo. Los números son de una ejecución real de `RD3_02`; la obra es inventada. Copien la forma, no la decisión ni las cifras.*
 
-**1. El problema.** El GAD revisará el drenaje de un barrio bajo y propone usar solo ACCESS-CM2, porque su error en el Rx1day es de apenas −7 % (43,2 mm frente a 46,4 mm en ERA5). Pero ese modelo llueve 238 % de más en el promedio, tiene el ciclo anual al revés (r = −0,61) y casi no responde a El Niño: multiplica la lluvia por 1,07, cuando ERA5 da 1,96. La restricción es que el GAD quiere un solo modelo. La Figura 5.1 (`RD3_02_g5_santa_elena.png`) muestra el Rx1day de los 12 modelos: comparen ACCESS-CM2 con ERA5 y con los modelos vecinos.
+**1. El problema.** El GAD revisará el drenaje de un barrio bajo y propone usar solo ACCESS-CM2, porque su error en el Rx1day es de apenas −7 % (43,2 mm frente a 46,4 mm en ERA5). Pero ese modelo llueve 238 % de más en el promedio, tiene el ciclo anual al revés (r = −0,61) y casi no responde a El Niño: multiplica la lluvia por 1,07, cuando ERA5 da 1,96. Es el 10.º en las medias y el 6.º para la amenaza. La restricción es que el GAD quiere un solo modelo. La Figura 5.1 (`RD3_02_g5_santa_elena.png`) muestra el Rx1day de los 12 modelos: comparen ACCESS-CM2 con ERA5 y con los modelos vecinos.
 
 **2. Las alternativas.** Entre paréntesis, el puesto en cada columna.
 
@@ -188,7 +188,7 @@ Escriban **hasta 2 páginas**, con **un subtítulo por etapa** y una figura. Son
 
 Se **rechaza** la propuesta de un solo modelo y se recomiendan los tres de D. La decisión es robusta: con pesos iguales, D sigue primera. Pero su error de +6 % es en parte una compensación: NorESM2-MM subestima el Rx1day en 47 %, y MRI-ESM2-0 y CESM2 lo sobrestiman en 38 % y 28 %. Por eso se entrega el valor de cada modelo, no solo el promedio.
 
-**4. Las consecuencias.** Con ACCESS-CM2, el GAD usaría un modelo que acierta un número por casualidad y no reproduce las lluvias de El Niño, que son las que inundan el barrio. Con D el riesgo no desaparece: los tres modelos también se quedan cortos en El Niño, y si el drenaje se diseñara con el valor más bajo (24,4 mm), los afectados serían los vecinos del barrio. Limitaciones: ERA5 y CORe dan un Rx1day muy distinto (46,4 y 20,0 mm), y el valor de una celda es un promedio de área, no la lluvia de un punto.
+**4. Las consecuencias.** Con ACCESS-CM2, el GAD usaría un modelo que acierta un número por casualidad y no reproduce las lluvias de El Niño, que son las que inundan el barrio. Con D el riesgo no desaparece: los tres modelos también se quedan cortos en El Niño, y si el drenaje se diseñara con el valor más bajo (24,4 mm), los afectados serían los vecinos del barrio. Además, ERA5 y CORe dan un Rx1day muy distinto (46,4 y 20,0 mm), y el valor de una celda es un promedio de área, no la lluvia de un punto.
 
 **5. Cómo se aplica.** La unidad de gestión de riesgos lo usa en el plan de reducción de riesgos. Se informa el Rx1day de los tres modelos, de 24,4 a 63,9 mm, con la advertencia de que es un promedio de máximos anuales de un área grande: orienta la decisión, pero no reemplaza la lluvia de diseño calculada con estaciones.
 
@@ -224,7 +224,7 @@ La presentación oral es **un video de 8 minutos, 4 por integrante**, con los ha
 | Cuándo | Con el capítulo: hasta el lunes 4 de enero de 2027, 23:59 |
 | Quién habla | Los dos, 4 minutos cada uno, y cada uno dice su nombre al empezar. Si no pueden reunirse, graben dos videos de 4 minutos y pongan los dos enlaces |
 | Estructura sugerida | El modelo más simple y la amenaza (1,5 min) · los modelos frente a la provincia: medias, extremos y El Niño (2,5 min) · downscaling de los extremos (2 min) · qué modelos y qué método usarán en la Unidad IV y por qué (2 min) |
-| Dominio de todo el capítulo | Cada integrante explica, con un número, al menos un resultado de una sección que redactó el otro |
+| Dominio de todo el capítulo | Cada integrante explica, con un número, al menos un resultado de una sección que redactó el otro, y distingue, con un ejemplo, el error de un modelo de la incertidumbre entre modelos |
 | Apoyo visual | 6 a 8 diapositivas, una idea y una figura por diapositiva, con su fuente |
 | Cómo se graba | Con la pantalla y su voz (una videollamada grabada entre los dos, la grabadora de pantalla o el teléfono) |
 | Dónde se publica | Google Drive («cualquier persona con el enlace», lector) o YouTube («no listado») |
