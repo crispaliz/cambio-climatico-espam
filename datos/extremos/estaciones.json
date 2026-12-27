@@ -1,0 +1,170 @@
+{
+ "azuay": {
+  "nombre": "Mariscal Lamar",
+  "archivo": "synop/azuay_mariscal_lamar_84239.csv",
+  "estaciones_inamhi": 39,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "bolivar": {
+  "nombre": "Chillanes",
+  "archivo": "synop/bolivar_chillanes_84189.csv",
+  "estaciones_inamhi": 19,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "canar": {
+  "nombre": "Canar",
+  "archivo": "synop/canar_canar_84226.csv",
+  "estaciones_inamhi": 27,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "carchi": {
+  "nombre": "San Gabriel",
+  "archivo": "synop/carchi_san_gabriel_84036.csv",
+  "estaciones_inamhi": 22,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "chimborazo": {
+  "nombre": "Chimborazo",
+  "archivo": "synop/chimborazo_chimborazo_84176.csv",
+  "estaciones_inamhi": 38,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "cotopaxi": {
+  "nombre": "Rumipamba",
+  "archivo": "synop/cotopaxi_rumipamba_84143.csv",
+  "estaciones_inamhi": 37,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "el_oro": {
+  "nombre": "Rio Chico-El Oro",
+  "archivo": "inamhi/el_oro/m0747.csv",
+  "estaciones_inamhi": 45,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "esmeraldas": {
+  "nombre": "La Concordia",
+  "archivo": "synop/esmeraldas_la_concordia_84050.csv",
+  "estaciones_inamhi": 24,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "galapagos": {
+  "nombre": "Baltra",
+  "archivo": "redes/galapagos_baltra_84001.csv",
+  "estaciones_inamhi": 0,
+  "anios_calibracion": 0,
+  "anios_verificacion": 0
+ },
+ "guayas": {
+  "nombre": "Simon Bolivar Intl / Jose Joaquin De Olmedo Intl",
+  "archivo": "synop/guayas_simon_bolivar_intl_jose_joaqui_84203.csv",
+  "estaciones_inamhi": 69,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "imbabura": {
+  "nombre": "Inguincho",
+  "archivo": "synop/imbabura_inguincho_84045.csv",
+  "estaciones_inamhi": 51,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "loja": {
+  "nombre": "Loja/La Argelia",
+  "archivo": "synop/loja_loja_la_argelia_84270.csv",
+  "estaciones_inamhi": 62,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "los_rios": {
+  "nombre": "Pichilingue",
+  "archivo": "synop/los_rios_pichilingue_84140.csv",
+  "estaciones_inamhi": 31,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "manabi": {
+  "nombre": "Manta Aeropuerto Eloy Alfaro (METAR)",
+  "archivo": "manabi_manta_aeropuerto_semt_metar.csv",
+  "estaciones_inamhi": 73,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "morona_santiago": {
+  "nombre": "Coronel Edmundo Carvajal",
+  "archivo": "synop/morona_santiago_coronel_edmundo_carvajal_84217.csv",
+  "estaciones_inamhi": 22,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "napo": {
+  "nombre": "Baeza",
+  "archivo": "inamhi/napo/m0215.csv",
+  "estaciones_inamhi": 25,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "orellana": {
+  "nombre": "Nuevo Rocafuerte",
+  "archivo": "synop/orellana_nuevo_rocafuerte_84132.csv",
+  "estaciones_inamhi": 8,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "pastaza": {
+  "nombre": "Puyo",
+  "archivo": "synop/pastaza_puyo_84179.csv",
+  "estaciones_inamhi": 7,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "pichincha": {
+  "nombre": "Izobamba",
+  "archivo": "synop/pichincha_izobamba_84088.csv",
+  "estaciones_inamhi": 89,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "santa_elena": {
+  "nombre": "General Ulpiano Paez",
+  "archivo": "synop/santa_elena_general_ulpiano_paez_84200.csv",
+  "estaciones_inamhi": 21,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "santo_domingo_de_los_tsachilas": {
+  "nombre": "Puerto Ila",
+  "archivo": "synop/santo_domingo_de_los_tsachilas_puerto_ila_84105.csv",
+  "estaciones_inamhi": 13,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "sucumbios": {
+  "nombre": "Limoncocha",
+  "archivo": "synop/sucumbios_limoncocha_84075.csv",
+  "estaciones_inamhi": 11,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "tungurahua": {
+  "nombre": "Querochaca",
+  "archivo": "synop/tungurahua_querochaca_84160.csv",
+  "estaciones_inamhi": 24,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ },
+ "zamora_chinchipe": {
+  "nombre": "Zamora",
+  "archivo": "inamhi/zamora_chinchipe/m0207.csv",
+  "estaciones_inamhi": 16,
+  "anios_calibracion": 14,
+  "anios_verificacion": 20
+ }
+}
