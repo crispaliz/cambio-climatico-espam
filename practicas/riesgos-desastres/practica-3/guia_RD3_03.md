@@ -100,7 +100,7 @@
 - **Día A, lluvioso corriente:** el modelo da 46,2 mm, entre sus percentiles 89,5 (45,0 mm) y 90,5 (46,3 mm). En las estaciones esos puestos valen 12,4 y 13,3 mm. Corregido = 13,2 mm.
 
 **Cómo se lee:** el día A se multiplicó por 0,29 y el B por 0,33: cada puesto tiene su corrección. En la figura, la flecha baja del modelo a la observación **sin cambiar de puesto**.
-**Para 4.1 alcanza una frase:** «La corrección por cuantiles cambia cada día del modelo por el que ocupa el mismo puesto en ___, con los años 1981–1994».
+**Para 4.1 alcanza una frase:** «La corrección por cuantiles cambia cada día del modelo por el que ocupa el mismo puesto en \_\_\_, con los años 1981–1994».
 **Si en su salida los dos multiplicadores se parecen,** ese modelo se equivoca casi igual en los días corrientes y en los extremos, y un solo factor habría bastado en ese mes. Si son distintos, el factor único fallaría. El modelo y el mes del ejemplo los eligió el curso porque la diferencia se ve bien; no tienen que ser los suyos.
 **Error frecuente:** decir que «se resta el error». No se resta: se cambia por el del mismo puesto.
 
@@ -154,7 +154,7 @@
 **Cómo se lee `g5`.** Cada punto es un modelo; los azules son los elegidos. La raya **azul** es el promedio de los elegidos (las filas «elegidos» de las tablas) y la **naranja**, el de todos los puntos (las filas «los 12»). En Santa Elena, sin ajustar, la azul está en 54 mm y la naranja en 68 mm. Las líneas horizontales que cruzan todo el panel son las observaciones. Si las dos rayas casi coinciden, la azul tapa a la naranja.
 
 **Lectura del ejemplo:** «Frente a las estaciones, NEX-GDDP es la versión más cercana en los dos índices (+13 % en el Rx1day y +16 % en el R95p). La corrección por cuantiles con las estaciones reduce mucho el error del R95p (de +202 % a +31 %) y menos el del Rx1day (de +92 % a +51 %), en parte por el peso de El Niño de 1983. CORDEX no mejora a los modelos globales: en 1986–2005 da +541 % en el R95p frente a +164 %. El problema es sobre todo de RCA4 (+593 %); REMO2009 da +24 %, pero es una sola corrida».
-**Frase modelo:** «En 1995–2014 y frente a ___, los modelos elegidos sin ajustar se equivocan en ___ mm (___ %) en el Rx1day y en ___ mm/año (___ %) en el R95p. Corregidos por cuantiles con ___, en ___ y ___. NEX-GDDP, en ___ y ___. La versión más cercana es ___; con el juez ___, en cambio, es ___».
+**Frase modelo:** «En 1995–2014 y frente a \_\_\_, los modelos elegidos sin ajustar se equivocan en \_\_\_ mm (\_\_\_ %) en el Rx1day y en \_\_\_ mm/año (\_\_\_ %) en el R95p. Corregidos por cuantiles con \_\_\_, en \_\_\_ y \_\_\_. NEX-GDDP, en \_\_\_ y \_\_\_. La versión más cercana es \_\_\_; con el juez \_\_\_, en cambio, es \_\_\_».
 **Error frecuente:** «la corregida es la mejor», sin decir frente a quién.
 
 **Camino A: la cuenta con sus propios modelos (tabla D).** *Supongamos que en Santa Elena el equipo hubiera elegido MRI-ESM2-0, NorESM2-MM y CESM2, que no son los de la salida.* Para el Rx1day sin ajustar:
@@ -178,7 +178,7 @@ Con números redondeados, el porcentaje puede variar en 1 o 2 puntos frente al d
 
 ### 5.1 Hoja de trabajo (llénenla antes de redactar)
 
-**Juez elegido: ______** (las estaciones, o ERA5 si su provincia no las tiene) · **Modelos: ______**
+**Juez elegido: \_\_\_\_\_\_** (las estaciones, o ERA5 si su provincia no las tiene) · **Modelos: \_\_\_\_\_\_**
 
 | Versión | Periodo | Rx1day (mm) | Error (mm) | Error (%) | R95p (mm/año) | Error (mm/año) | Error (%) |
 |---|---|---|---|---|---|---|---|
@@ -193,8 +193,8 @@ Con números redondeados, el porcentaje puede variar en 1 o 2 puntos frente al d
 
 **Galápagos:** dejen vacías la fila «Corregido con las estaciones» (no hay) y la de CORDEX, y escriban la razón: el dominio de Sudamérica termina cerca de 91° O y solo cubre el 37 % del área de las islas.
 
-Con **otro juez** (______), la versión más cercana es: Rx1day ______; R95p ______.
-Días extremos en los meses correctos, sin ajustar: ______ (modelo ______). Efecto de quitar 1983: ______ puntos en el Rx1day.
+Con **otro juez** (\_\_\_\_\_\_), la versión más cercana es: Rx1day \_\_\_\_\_\_; R95p \_\_\_\_\_\_.
+Días extremos en los meses correctos, sin ajustar: \_\_\_\_\_\_ (modelo \_\_\_\_\_\_). Efecto de quitar 1983: \_\_\_\_\_\_ puntos en el Rx1day.
 
 ### 5.2 Qué va en cada apartado
 
@@ -228,7 +228,7 @@ No hay una respuesta única. Decidan con estas cuatro preguntas y escriban la re
 
 **Advertencia para el capítulo.** El Rx1day de este cuaderno es un **promedio de 20 años**. Sirve para comparar versiones; **no es un caudal ni una lluvia de diseño**. Una obra se diseña con periodos de retorno y datos del sitio.
 
-**Plantilla para 5.1:** «Mantenemos / cambiamos los modelos ___, ___ y ___ de la sección 3.6, porque antes de corregir se equivocan en ___ y ponen ___ de cada 100 días extremos en los meses correctos. En la Unidad IV trabajaremos con el método ___, porque frente a ___ (juez) su error en el ___ (índice de nuestra amenaza) es ___. Aceptamos el riesgo de que ___».
+**Plantilla para 5.1:** «Mantenemos / cambiamos los modelos \_\_\_, \_\_\_ y \_\_\_ de la sección 3.6, porque antes de corregir se equivocan en \_\_\_ y ponen \_\_\_ de cada 100 días extremos en los meses correctos. En la Unidad IV trabajaremos con el método \_\_\_, porque frente a \_\_\_ (juez) su error en el \_\_\_ (índice de nuestra amenaza) es \_\_\_. Aceptamos el riesgo de que \_\_\_».
 
 **Tres reglas para decidir sin equivocarse:**
 1. Los **modelos** se eligen por su desempeño **antes** de corregir; el **método**, por lo que vieron en este cuaderno.
@@ -261,17 +261,17 @@ En la **Unidad IV** proyectarán la amenaza de su provincia con los modelos y el
 ## Anexo A. Preguntas para el capítulo 3 (las mismas del cuaderno)
 
 1. **(4.1)** ¿De dónde sale cada versión, qué le hace el método a los datos y con qué observación se corrigió? ¿Cuál es dinámica y cuáles son estadísticas?
-   *Empiecen así:* «La versión ___ proviene de ___ y ___».
+   *Empiecen así:* «La versión \_\_\_ proviene de \_\_\_ y \_\_\_».
 2. **(4.1)** ¿Por qué CORDEX se compara en 1986–2005 y no en 1995–2014?
-   *Empiecen así:* «Porque sus corridas históricas ___».
+   *Empiecen así:* «Porque sus corridas históricas \_\_\_».
 3. **(4.2)** ¿Cuánto valen el Rx1day y el R95p de su provincia según cada observación? ¿Cuál usarán como juez y por qué?
-   *Empiecen así:* «Según las estaciones, ___; según ERA5, ___».
+   *Empiecen así:* «Según las estaciones, \_\_\_; según ERA5, \_\_\_».
 4. **(4.2)** ¿Cuánto se equivoca cada versión en el Rx1day y en el R95p, en mm y en %? ¿Cuál se parece más y cambia la respuesta con otro juez?
    *Usen la frase modelo de la sección 4.6.*
 5. **(4.2)** ¿CORDEX mejora a los modelos globales sin ajustar en su provincia? Usen solo la tabla B. En Galápagos, expliquen por qué no se puede comparar.
-   *Empiecen así:* «En 1986–2005, CORDEX se equivoca en ___, y los modelos globales en ___».
+   *Empiecen así:* «En 1986–2005, CORDEX se equivoca en \_\_\_, y los modelos globales en \_\_\_».
 6. **(4.3)** ¿Qué gana y qué arriesga cada método? Usen el modelo de la sección 7.1 para mostrar lo que la corrección no arregla.
-   *Empiecen así:* «El método ___ gana ___, pero arriesga ___: en nuestra provincia, ___».
+   *Empiecen así:* «El método \_\_\_ gana \_\_\_, pero arriesga \_\_\_: en nuestra provincia, \_\_\_».
 7. **(4.3)** ¿Qué método conviene para diseñar medidas en su provincia? ¿Hacia qué lado se equivoca y quién asume ese error?
    *Usen las cuatro preguntas de la sección 5.4.*
 8. **(5.1)** ¿Mantienen o cambian los modelos de la sección 3.6? ¿Con qué método trabajarán en la Unidad IV y qué número lo sustenta?
