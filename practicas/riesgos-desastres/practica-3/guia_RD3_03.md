@@ -12,17 +12,17 @@
 | Va al capítulo 3 | **Sección 4** (4.1, 4.2 y 4.3) y la base de la **5.1** (decisión final) y la **5.2** (limitaciones). Es el criterio 3 de la [guía sumativa](guia_sumativa.md) |
 | Nivel | No se programa. El trabajo es **leer e interpretar**: cada frase lleva un número, dice con qué observación se compara y en qué años |
 
-**Cómo usar esta guía.** La sección 2 explica cinco ideas con un ejemplo cotidiano cada una. La sección 3 dice qué hay en cada parte de la salida. La sección 4 enseña a leer cada tabla y cada figura, con el ejemplo resuelto y el error frecuente. La sección 5 dice cómo escribir 4.1, 4.2, 4.3 y 5.1. Los ejemplos son de **Santa Elena**, que no tiene ningún equipo (salida del curso, modelos MPI-ESM1-2-HR, MRI-ESM2-0 y ACCESS-CM2). **Sus números serán otros**: usen los ejemplos para ver la forma, no para copiar.
+**Cómo usar esta guía.** La sección 2 explica cinco ideas con un ejemplo cotidiano cada una. La sección 3 dice qué hay en cada parte de la salida. La sección 4 enseña a leer cada tabla y cada figura, con el ejemplo resuelto y el error frecuente. La sección 5 dice cómo escribir 4.1, 4.2, 4.3 y 5.1. Los ejemplos son de **Santa Elena**, que no tiene ningún equipo (salida del curso, con los modelos MRI-ESM2-0, CESM2 y MPI-ESM1-2-HR: la alternativa B del ejemplo resuelto de la [guía de RD3_02](guia_RD3_02.md)). **Sus números serán otros**: usen los ejemplos para ver la forma, no para copiar.
 
 ## 1. Antes de empezar
 
 - [ ] Abran la [salida de su provincia](RD3_03_salidas/README.md). Si GitHub no la muestra, recarguen la página o ábranla en Colab (la dirección está en ese mismo índice).
-- [ ] Vayan a la **sección 4.1 de la salida** y comparen los tres modelos con los de su sección 3.6:
+- [ ] Vayan a la **sección 4.1 de la salida** y comparen los tres modelos con los de su sección 3.6. La salida usa los tres primeros de la línea base **C1** de `RD3_02` (pesos 1, 1, 1, 1, 0). Si su equipo decidió con otros pesos (C2), es normal que algún modelo sea otro:
 
 | Qué encuentran | Qué hacen |
 |---|---|
 | Son los mismos | Usen las filas «elegidos» |
-| Son otros | **Camino A, sin internet estable:** usen las filas «los 12» y, para sus modelos, la tabla por modelo de la sección 7, que trae los 12: promedien los suyos (ejemplo en la sección 4.3 de esta guía). **Camino B:** ejecuten el cuaderno con sus modelos en `MODELOS_ELEGIDOS` (sección 3 de esta guía) |
+| Son otros | **Camino A, sin ejecutar:** promedien sus tres modelos con la **tabla D** de la salida (sección 8), que trae los 12 modelos en cada versión. La cuenta está resuelta en la sección 4.6 de esta guía. **No copien las filas «elegidos»**: son de otros modelos. **Camino B:** ejecuten el cuaderno con sus modelos en `MODELOS_ELEGIDOS` (sección 3 de esta guía) |
 | Eligieron «los 12» | Usen las filas «los 12» |
 
 - [ ] Tengan a mano la amenaza prioritaria y las medidas del capítulo 2, y los meses en que ocurre.
@@ -30,7 +30,7 @@
 
 **Decimales:** Python escribe con punto (0.29) y esta guía con coma (0,29). En el capítulo, usen coma.
 
-**Reparto sugerido.** Los dos leen toda la salida. Integrante 1: secciones 5 a 7.2 (la observación, el método y lo que no arregla), y redacta 4.1 y 4.3. Integrante 2: secciones 8 a 10 (las versiones, CORDEX y la estación), y redacta 4.2. La 5.1 la deciden juntos.
+**Reparto (el de la plantilla).** Los dos leen toda la salida. El integrante 1 redacta la sección 4 y el integrante 2 la revisa: comprueba cada número en la salida. La hoja de trabajo (sección 5.1 de esta guía) la llenan juntos, y juntos deciden la 5.1 del capítulo.
 
 ## 2. Cinco ideas antes de leer
 
@@ -42,7 +42,7 @@
 4. **La corrección copia a su referencia, con sus errores.** *Quien copia la tarea del compañero copia también lo que está mal.* ERA5 no es una medición y en muchas provincias da días extremos más fuertes que las estaciones. Hay que decir siempre **con qué** se corrigió y **contra qué** se compara.
 5. **CORDEX vive en otro periodo.** Sus corridas están forzadas por modelos de **CMIP5** (la generación anterior) y su parte histórica termina en **2005**. Se compara con la observación de **1986–2005**, en una tabla aparte. El curso usa 11 corridas: 10 con el modelo regional RCA4 (Suecia) y 1 con REMO2009 (Alemania).
 
-**Palabras que verán.** **Juez:** la observación contra la que se mide cada versión. **Error de +50 %:** el modelo da una vez y media lo observado; **−50 %:** la mitad. **Error típico:** el promedio de los errores de cada modelo sin signo. **Percentil 95:** el valor que solo superan 5 de cada 100 días con lluvia. **SAM-44:** el dominio de Sudamérica de CORDEX, con celdas de 0,44° (unos 50 km). **GMFD:** la observación con que la NASA ajustó NEX-GDDP (Universidad de Princeton). **Thiessen:** forma de promediar estaciones en la que cada una pesa según el área que le queda más cerca. **CHIRPS:** lluvia estimada con satélite y estaciones.
+**Palabras que verán.** **Juez:** la observación contra la que se mide cada versión. **Error de +50 %:** el modelo da una vez y media lo observado; **−50 %:** la mitad. **Error típico:** el promedio de los errores de cada modelo sin signo; con errores de +40 % y −20 %, el error del promedio es +10 % y el error típico, 30 %. **Punto:** la diferencia entre dos porcentajes; de +20 % a +12 % hay 8 puntos. **Extremos en los meses correctos:** cuánto se parece el calendario de los días extremos del modelo al observado, de 0 a 100 (la cuenta está en 4.4). **Percentil 95:** el valor que solo superan 5 de cada 100 días con lluvia. **SAM-44:** el dominio de Sudamérica de CORDEX, con celdas de 0,44° (unos 50 km). **GMFD:** la observación con que la NASA ajustó NEX-GDDP (Universidad de Princeton). **Thiessen:** forma de promediar estaciones en la que cada una pesa según el área que le queda más cerca. **CHIRPS:** lluvia estimada con satélite y estaciones.
 
 ## 3. Qué hay en cada sección de la salida
 
@@ -50,16 +50,16 @@
 |---|---|---|---|
 | **1 y 2.** Datos y entorno | Nada, si leen la salida ya corrida | Su provincia | — |
 | **3. Índices y versiones** | Leen las dos tablas: son la base de 4.1 | Texto | — |
-| **4. Los datos** | Anotan cuántas estaciones tiene su provincia | Tabla de tres filas: 12 modelos, 12 de NEX-GDDP y 11 corridas de CORDEX | Galápagos no tiene estaciones con serie completa: allí la corrección es con ERA5 |
+| **4. Los datos** | Anotan cuántas estaciones tiene su provincia | Tabla de tres filas: 12 modelos, 12 de NEX-GDDP y 11 corridas de CORDEX | Galápagos no tiene estaciones con serie completa (la corrección es con ERA5) ni CORDEX (el dominio no cubre las islas occidentales) |
 | **4.1 Los modelos** | Comprueban si son los suyos | Tres nombres y de dónde salieron | Ver la tabla de la sección 1 de esta guía |
 | **5. La observación** | Eligen a su juez y anotan cuánto difieren | Tabla de 3 o 4 observaciones y figura `g1` | ⚠ sobre ERA5: es un hallazgo |
 | **6. Un día con la calculadora** | Repiten la cuenta del día B | Dos bloques de tres pasos y figura `g2` | Diferencias en el último decimal son de redondeo |
 | **7. Antes y después** | Leen los 12 modelos | Tabla de 12 filas y figura `g3` | ⚠ «EMPEORA»: es un hallazgo, va en 4.3 |
 | **7.1 Lo que no arregla** | Leen en qué meses caen los extremos | Dos tablas y figura `g4` | — |
 | **7.2 El peso de 1983** | Ven si la corrección depende de un año | Tabla de tres filas y una o dos frases | ⚠: va en 5.2 |
-| **8. Todas las versiones** | Copian los números a la hoja de trabajo | Tabla A (1995–2014), tabla B (1986–2005), figura `g5` y la lista de ganadoras | La ganadora cambia con el juez: es lo normal |
+| **8. Todas las versiones** | Copian los números a la hoja de trabajo | Tabla A (1995–2014), tabla B (1986–2005), tabla D (los 12 modelos uno por uno), figura `g5` y la lista de ganadoras | La ganadora cambia con el juez: es lo normal |
 | **9. La estación** | Leen el resultado en un punto | Tabla C y figura `g6` | En Galápagos queda vacía |
-| **10. Resumen** | Lo usan de lista de control | Cuatro o cinco frases y una línea por modelo | — |
+| **10. Resumen** | Lo usan de lista de control | Entre cuatro y seis frases y una línea por modelo | — |
 
 **Si necesitan ejecutarlo (camino B).** Abran el cuaderno en Colab; **Archivo › Guardar una copia en Drive**; llenen la sección 1 (nombres, provincia y modelos separados por comas, por ejemplo `MRI-ESM2-0, CESM2, MIROC6`); **Entorno de ejecución › Ejecutar todas**; acepten la conexión con Drive. Tarda unos dos minutos. Basta con que lo ejecute un integrante. Si antes ejecutaron `RD3_02` en ese mismo Drive y dejan vacío `MODELOS_ELEGIDOS`, el cuaderno toma los tres primeros del **último** criterio que ejecutaron: comprueben que sea el de su decisión.
 
@@ -85,6 +85,7 @@
 | Qué les salió | Qué conviene |
 |---|---|
 | Aviso ⚠: ERA5 da 1,5 veces o más que las estaciones en algún índice | Juez principal: las estaciones. No presenten el valor de ERA5 como el de la provincia |
+| Aviso ⚠: ERA5 **se queda corto** (0,67 veces o menos) | Juez principal: las estaciones. Con ERA5, un modelo que se queda corto parecería bueno. Si su provincia tiene pocas estaciones, digan también la limitación de la fila «Pocas estaciones» |
 | ERA5 y las estaciones se parecen | Cualquiera de los dos; digan cuál y muestren el otro |
 | Pocas estaciones (Amazonía) | Las estaciones siguen siendo lo más cercano a una medición, pero representan pocos puntos: díganlo en 5.2 |
 | No hay estaciones (Galápagos) | ERA5, con CORe como contraste. Es la primera limitación |
@@ -100,6 +101,7 @@
 
 **Cómo se lee:** el día A se multiplicó por 0,29 y el B por 0,33: cada puesto tiene su corrección. En la figura, la flecha baja del modelo a la observación **sin cambiar de puesto**.
 **Para 4.1 alcanza una frase:** «La corrección por cuantiles cambia cada día del modelo por el que ocupa el mismo puesto en ___, con los años 1981–1994».
+**Si en su salida los dos multiplicadores se parecen,** ese modelo se equivoca casi igual en los días corrientes y en los extremos, y un solo factor habría bastado en ese mes. Si son distintos, el factor único fallaría. El modelo y el mes del ejemplo los eligió el curso porque la diferencia se ve bien; no tienen que ser los suyos.
 **Error frecuente:** decir que «se resta el error». No se resta: se cambia por el del mismo puesto.
 
 ### 4.3 Antes y después, figura `g3` (sección 7) → 4.2 y 5.1
@@ -107,7 +109,7 @@
 **Qué muestra:** los 12 modelos sin ajustar, con un factor por mes y por cuantiles.
 **Ejemplo (Santa Elena; estaciones: Rx1day 28 mm):** «Sin ajustar, el Rx1day de los 12 modelos va de 24 a 152 mm; con un factor por mes, de 16 a 64; por cuantiles, de 34 a 60. Los cuantiles juntan a los modelos, pero en Santa Elena los dejan a todos **por encima** de las estaciones».
 **Cómo se lee:** que se junten no los hace buenos: se los obligó. La calidad de un modelo se juzga con las columnas **sin ajustar**.
-**Cómo promediar sus modelos (camino A).** Si sus modelos fueran MPI-ESM1-2-HR, MRI-ESM2-0 y ACCESS-CM2, el error del Rx1day sin ajustar sería (+34 + 128 + 54) ÷ 3 = +72 %, y por cuantiles, (+65 + 47 + 49) ÷ 3 = +54 % (la salida, con más decimales, da +53 %). Hagan la misma cuenta con los suyos.
+**Los modelos elegidos** llevan una ★ en la tabla y son las líneas azules de la figura. Si los suyos son otros, busquen sus filas.
 **Si aparece «⚠ EMPEORA»:** ese modelo ya estaba cerca, o los años de cálculo fueron distintos de los de comprobación. Es un buen número para 4.3.
 **Error frecuente:** «después de corregir, los 12 modelos son confiables».
 
@@ -115,13 +117,16 @@
 
 **Ejemplo (Santa Elena, ACCESS-CM2):** «Sin ajustar, el mes con más días extremos es septiembre; en las estaciones es marzo. Solo 34 de cada 100 días extremos caen en los meses correctos. Corregido con una sola curva para el año, el R95p baja de 543 a 135 mm (estaciones: 111 mm), pero el mes pasa a ser julio y siguen siendo solo 33 de cada 100. Con una curva por mes sube a 77 de cada 100, porque se le impuso el calendario observado».
 **Cómo se lee:** *es pintar una pared con humedad: se ve bien, pero la humedad sigue.* El tamaño del aguacero se corrige; la época en que el modelo lo produce, no. Para riesgos importa: con esa serie se prepararían los albergues en el mes equivocado. Es la idea que pide el criterio 3 (c).
-**La racha seca.** La segunda tabla muestra algo que nadie pidió corregir: en Santa Elena, el error del CDD pasa de −83 % a −37 %. Mejora, pero sigue lejos: el método cambia cuánto llueve cada día, no el orden de los días.
+**Qué es «extremos en los meses correctos».** Compara dos calendarios. En cada mes se toma el **menor** de dos números: de cada 100 días extremos, cuántos caen en ese mes en el modelo y cuántos en la observación. Luego se suman los 12 meses. *Ejemplo con dos meses: el modelo pone 70 en marzo y 30 en julio; la observación, 90 y 10. Los menores son 70 y 10: coinciden 80 de cada 100.*
+**Si en su provincia el mes con más extremos es el mismo** en el modelo y en la observación (pasa en Galápagos), no escriban «el mes equivocado»: usen el número de los meses correctos.
+**El Rx1day con una sola curva** puede acercarse o alejarse de la observación. Digan qué pasó en su tabla.
+**La racha seca.** La segunda tabla muestra algo que nadie pidió corregir: en Santa Elena, el error del CDD pasa de −67 % a −19 %. Aquí mejora; en otras provincias empeora (en Orellana pasa de +1 % a +42 %), y la salida lo dice. El método cambia cuánto llueve cada día, no el orden de los días.
 **Error frecuente:** presentar los 77 de cada 100 como mérito del modelo.
 
 ### 4.5 El peso de un solo año (sección 7.2) → 5.2
 
-**Ejemplo (Santa Elena):** «Corregidos con 1981–1994, los modelos elegidos quedan a +53 % en el Rx1day y +34 % en el R95p. Si se quita 1983, el año de El Niño, quedan a +16 % y −8 %. Un solo año de los 14 mueve el resultado 37 y 42 puntos».
-**Cómo se lee:** en una provincia seca hay pocos aguaceros para aprender, y El Niño aporta casi todos. No quiere decir que haya que borrar 1983: quiere decir que 14 años son pocos y que el valor corregido no es exacto.
+**Ejemplo (Santa Elena):** «Corregidos con 1981–1994, los modelos elegidos quedan a +50,7 % en el Rx1day y +30,8 % en el R95p. Si se quita 1983, el año de El Niño, quedan a +17,5 % y −8,7 %. Un solo año de los 14 mueve el resultado 33,3 y 39,5 puntos».
+**Cómo se lee:** en una provincia seca hay pocos aguaceros para aprender, y El Niño de 1983 aporta varios de los más fuertes. No quiere decir que haya que borrar 1983: quiere decir que 14 años son pocos y que el valor corregido no es exacto.
 **En la mayoría de las provincias** la frase dirá que ese año no domina la corrección. También es un resultado: escríbanlo.
 
 ### 4.6 Tablas A y B, figura `g5` (sección 8) → 4.2
@@ -130,29 +135,42 @@
 
 | Versión | Periodo | Rx1day (mm) | Error (mm) | Error (%) | R95p (mm/año) | Error (mm/año) | Error (%) |
 |---|---|---|---|---|---|---|---|
-| CMIP6 sin ajustar | 1995–2014 | 48 | +20 | +72 | 388 | +277 | +251 |
-| Corregido con las estaciones | 1995–2014 | 43 | +15 | +53 | 148 | +38 | +34 |
-| Corregido con ERA5 | 1995–2014 | 45 | +17 | +62 | 248 | +138 | +124 |
-| NEX-GDDP | 1995–2014 | 31 | +3 | +12 | 124 | +13 | +12 |
+| CMIP6 sin ajustar | 1995–2014 | 54 | +26 | +92 | 335 | +224 | +202 |
+| Corregido con las estaciones | 1995–2014 | 42 | +14 | +51 | 145 | +34 | +31 |
+| Corregido con ERA5 | 1995–2014 | 45 | +17 | +61 | 243 | +132 | +119 |
+| NEX-GDDP | 1995–2014 | 32 | +4 | +13 | 128 | +17 | +16 |
 | CORDEX, las 11 corridas | **1986–2005** | 60 | +30 | +99 | 784 | +662 | +541 |
 | CORDEX, solo RCA4 | **1986–2005** | 61 | +31 | +101 | 848 | +725 | +593 |
 | CORDEX, solo REMO2009 | **1986–2005** | 53 | +23 | +76 | 152 | +30 | +24 |
-| CMIP6 sin ajustar, en los años de CORDEX | **1986–2005** | 47 | +17 | +55 | 384 | +262 | +214 |
+| CMIP6 sin ajustar, en los años de CORDEX | **1986–2005** | 51 | +21 | +70 | 323 | +200 | +164 |
 
 **Cómo se leen, en cinco reglas:**
-1. **Digan el juez en la misma frase que el número.** Con las estaciones, los modelos sin ajustar se pasan 72 % en el Rx1day; con ERA5, solo 4 %. No es que mejoraron: cambió el juez.
-2. **Cada versión corregida juega de local con su juez.** Miren cómo le va con los otros. NEX-GDDP tampoco rinde una prueba independiente: su ajuste ya usó 1995–2014, con otra observación (GMFD).
-3. **Los modelos elegidos juegan con ventaja ante ERA5:** en `RD3_02` se eligieron por parecerse a ERA5.
+1. **Digan el juez en la misma frase que el número.** Con las estaciones, los modelos sin ajustar se pasan 92 % en el Rx1day; con ERA5, solo 16 %. No es que mejoraron: cambió el juez.
+2. **Cada versión corregida juega de local con su juez.** Suele tener ventaja, pero no siempre gana: los años de cálculo y los de comprobación son distintos. Miren cómo le va con los otros. NEX-GDDP tampoco rinde una prueba independiente: su ajuste ya usó 1995–2014, con otra observación (GMFD).
+3. **Los modelos elegidos juegan con ventaja ante ERA5:** en `RD3_02` se eligieron comparándolos con ERA5.
 4. **Nunca comparen un número de la tabla A con uno de la B.** CORDEX se compara con las filas de CMIP6 de su misma tabla.
 5. **Un error cercano a 0 % en un promedio puede ser una compensación.** Miren los puntos de `g5` y el error típico.
 
-**Lectura del ejemplo:** «Frente a las estaciones, NEX-GDDP es la versión más cercana en los dos índices (+12 %). La corrección por cuantiles reduce mucho el error del R95p (de +251 % a +34 %) y poco el del Rx1day (de +72 % a +53 %), en parte por el peso de El Niño de 1983. CORDEX no mejora a los modelos globales: en 1986–2005 da +541 % en el R95p frente a +214 %. El problema es sobre todo de RCA4 (+593 %); REMO2009 da +24 %, pero es una sola corrida».
+**Cómo se lee `g5`.** Cada punto es un modelo; los azules son los elegidos. La raya **azul** es el promedio de los elegidos (las filas «elegidos» de las tablas) y la **naranja**, el de todos los puntos (las filas «los 12»). En Santa Elena, sin ajustar, la azul está en 54 mm y la naranja en 68 mm. Las líneas horizontales que cruzan todo el panel son las observaciones. Si las dos rayas casi coinciden, la azul tapa a la naranja.
+
+**Lectura del ejemplo:** «Frente a las estaciones, NEX-GDDP es la versión más cercana en los dos índices (+13 % en el Rx1day y +16 % en el R95p). La corrección por cuantiles con las estaciones reduce mucho el error del R95p (de +202 % a +31 %) y menos el del Rx1day (de +92 % a +51 %), en parte por el peso de El Niño de 1983. CORDEX no mejora a los modelos globales: en 1986–2005 da +541 % en el R95p frente a +164 %. El problema es sobre todo de RCA4 (+593 %); REMO2009 da +24 %, pero es una sola corrida».
 **Frase modelo:** «En 1995–2014 y frente a ___, los modelos elegidos sin ajustar se equivocan en ___ mm (___ %) en el Rx1day y en ___ mm/año (___ %) en el R95p. Corregidos por cuantiles con ___, en ___ y ___. NEX-GDDP, en ___ y ___. La versión más cercana es ___; con el juez ___, en cambio, es ___».
 **Error frecuente:** «la corregida es la mejor», sin decir frente a quién.
 
+**Camino A: la cuenta con sus propios modelos (tabla D).** *Supongamos que en Santa Elena el equipo hubiera elegido MRI-ESM2-0, NorESM2-MM y CESM2, que no son los de la salida.* Para el Rx1day sin ajustar:
+
+1. Busquen sus tres modelos en la tabla D, columna «CMIP6 sin ajustar»: 64, 24 y 59 mm.
+2. Promedien: (64 + 24 + 59) ÷ 3 = 49 mm.
+3. Resten la observación de su juez (las estaciones, 28 mm; está en el título de la tabla A): 49 − 28 = +21 mm.
+4. Dividan para la observación: 21 ÷ 28 = 0,75, es decir, +75 %.
+5. Repitan con cada columna. Corregido con las estaciones: (41 + 42 + 39) ÷ 3 = 40,7 mm; 40,7 − 28 = +12,7 mm; 12,7 ÷ 28 = +45 %.
+6. Hagan lo mismo con el R95p. Para «CMIP6 sin ajustar, 1986–2005» resten la observación del título de la **tabla B**, que es la de esos años.
+
+Con números redondeados, el porcentaje puede variar en 1 o 2 puntos frente al del cuaderno. CORDEX no cambia: sus corridas no dependen de los modelos que eligieron. Lo que **no** podrán calcular a mano es el efecto de 1983 (sección 7.2) y la racha seca: citen los de la salida y digan que son de los modelos del curso.
+
 ### 4.7 La estación, figura `g6` (sección 9) → 4.2 y 5.2
 
-**Ejemplo (Santa Elena, estación General Ulpiano Páez):** «En ese punto el Rx1day medio es 15 mm. Sin ajustar, los modelos dan 48 mm (+222 %); corregidos con la estación, 20 mm (+31 %). El valor vale para ese punto, no para la provincia: el promedio de las 21 estaciones es 28 mm».
+**Ejemplo (Santa Elena, estación General Ulpiano Páez):** «En ese punto el Rx1day medio es 15 mm. Sin ajustar, los modelos dan 54 mm (+258 %); corregidos con la estación, 19 mm (+29 %). El valor vale para ese punto, no para la provincia: el promedio de las 21 estaciones es 28 mm».
 **Cuándo usarlo:** si su medida del capítulo 2 está cerca de la estación.
 **Error frecuente:** escribir «el Rx1day de la provincia es el de la estación».
 
@@ -166,11 +184,14 @@
 |---|---|---|---|---|---|---|---|
 | Observación (juez) | 1995–2014 | | — | — | | — | — |
 | CMIP6 sin ajustar | 1995–2014 | | | | | | |
-| Corregido con las estaciones (o ERA5) | 1995–2014 | | | | | | |
+| Corregido con las estaciones | 1995–2014 | | | | | | |
+| Corregido con ERA5 | 1995–2014 | | | | | | |
 | NEX-GDDP | 1995–2014 | | | | | | |
 | Observación (juez), años de CORDEX | 1986–2005 | | — | — | | — | — |
 | CORDEX, las 11 corridas | 1986–2005 | | | | | | |
 | CMIP6 sin ajustar, años de CORDEX | 1986–2005 | | | | | | |
+
+**Galápagos:** dejen vacías la fila «Corregido con las estaciones» (no hay) y la de CORDEX, y escriban la razón: el dominio de Sudamérica termina cerca de 91° O y solo cubre el 37 % del área de las islas.
 
 Con **otro juez** (______), la versión más cercana es: Rx1day ______; R95p ______.
 Días extremos en los meses correctos, sin ajustar: ______ (modelo ______). Efecto de quitar 1983: ______ puntos en el Rx1day.
@@ -185,16 +206,16 @@ Días extremos en los meses correctos, sin ajustar: ______ (modelo ______). Efec
 | **5.1** Decisión final | ¿Mantienen o cambian los modelos de la 3.6? ¿Con qué método trabajarán en la Unidad IV? ¿Qué número lo sustenta? | Sección 10 y todo lo anterior | 8 |
 | **5.2** Limitaciones | Las que les salieron: juez incierto, pocos años, El Niño de 1983, CORDEX de CMIP5, un solo punto | Avisos ⚠ | — |
 
-**La «corrección con la estación» que pide el criterio 3 (a)** es la fila «Corregido con las estaciones» de la tabla A. La corrección con una sola estación (tabla C) es un complemento. En Galápagos no hay estaciones con años suficientes: escriban esa razón y usen «Corregido con ERA5».
+**La «corrección con la estación» que pide el criterio 3 (a)** es la fila «Corregido con las estaciones» de la tabla A. La corrección con una sola estación (tabla C) es un complemento. En Galápagos no hay estaciones con años suficientes: escriban esa razón y usen «Corregido con ERA5». Tampoco hay CORDEX: escriban por qué, y la advertencia de que está forzado por CMIP5 y termina en 2005 va igual en 4.1.
 
 ### 5.3 Ejemplos de redacción (Santa Elena)
 
 | Débil | Buena |
 |---|---|
-| «La corrección de sesgo mejoró los modelos.» | «Frente a las estaciones, la corrección por cuantiles baja el error del R95p de +251 % a +34 % en 1995–2014, años que no usó para calcularse. En el Rx1day mejora poco: de +72 % a +53 % (Tabla 4.1).» |
-| «CORDEX es mejor porque tiene más resolución.» | «En 1986–2005, CORDEX da +99 % en el Rx1day y los modelos globales elegidos, +55 %. Con más resolución, el modelo regional no mejora los extremos de Santa Elena.» |
+| «La corrección de sesgo mejoró los modelos.» | «Frente a las estaciones, la corrección por cuantiles baja el error del R95p de +202 % a +31 % en 1995–2014, años que no usó para calcularse. En el Rx1day mejora menos: de +92 % a +51 % (Tabla 4.1).» |
+| «CORDEX es mejor porque tiene más resolución.» | «En 1986–2005, CORDEX da +99 % en el Rx1day y los modelos globales elegidos, +70 %. Con más resolución, el modelo regional no mejora los extremos de Santa Elena.» |
 | «La corrección tiene limitaciones.» | «La corrección no arregla la época: con una sola curva para el año, ACCESS-CM2 sigue con solo 33 de cada 100 días extremos en los meses correctos (Figura 4.2).» |
-| «Usaremos NEX-GDDP porque es de la NASA.» | «Usaremos NEX-GDDP porque frente a las estaciones se pasa 12 % en los dos índices. El riesgo es que se ajustó con otra observación y con estos mismos años.» |
+| «Usaremos NEX-GDDP porque es de la NASA.» | «Usaremos NEX-GDDP porque frente a las estaciones se pasa 13 % en el Rx1day y 16 % en el R95p. El riesgo es que se ajustó con otra observación y con estos mismos años.» |
 
 ### 5.4 Qué método conviene para diseñar medidas
 
@@ -219,13 +240,17 @@ No hay una respuesta única. Decidan con estas cuatro preguntas y escriban la re
 | Mensaje | Qué significa | Qué hacen |
 |---|---|---|
 | «⚠ ERA5 da … veces el Rx1day y … veces el R95p de las estaciones» | ERA5 exagera los extremos frente a los pluviómetros | Usen las estaciones como juez principal y díganlo |
+| «⚠ ERA5 se queda corto…» | ERA5 da extremos más débiles que los pluviómetros | Igual: las estaciones como juez principal |
+| «⚠ En NEX-GDDP los modelos discrepan mucho…» | El resultado depende de cuáles modelos se elijan | Den el rango en 4.2 y el riesgo en 4.3 |
+| «Racha seca… Aquí EMPEORA» | Corregir la cantidad no corrige el orden de los días | Buen número para 4.3 |
 | «⚠ La corrección por cuantiles EMPEORA el … en: …» | En esos modelos corregir no ayudó | Úsenlo en 4.3. Si uno es suyo, vuelvan a pensarlo en 5.1 |
 | «⚠ Quitar UN año de los 14 cambia…» | La corrección depende de El Niño de 1983 | Limitación para 5.2 |
 | «⚠ Aun corregidos, los modelos elegidos quedan a…» | La corrección no alcanzó | Den ese error en 4.2; no presenten el valor corregido como exacto |
 | «⚠ La versión más cercana CAMBIA según la observación o el índice» | La respuesta depende del juez | Digan con qué juez concluyen y por qué |
-| «⚠ … los modelos SIN ajustar son los más cercanos» | Con ese juez, ajustar no mejoró | Si el juez es ERA5, recuerden que esos modelos se eligieron por parecerse a él |
+| «⚠ … los modelos SIN ajustar son los más cercanos» | Con ese juez, ajustar no mejoró | Si el juez es ERA5, recuerden que esos modelos se eligieron comparándolos con él |
 | «⚠ Con el mismo modelo global, un modelo regional da 1,5 veces o más…» | CORDEX depende del modelo regional | Escriban «CORDEX con RCA4» o «con REMO2009» |
 | «⚠ Galápagos…» | Las islas son más pequeñas que una celda | Es la primera limitación de su capítulo |
+| «⚠ Su provincia no tiene CORDEX…» (Galápagos) | El dominio de Sudamérica no cubre las islas occidentales | Escriban la razón en 4.1 y no respondan la comparación de la pregunta 5: expliquen por qué no se puede |
 | «⚠ Los datos diarios de CORDEX no están…» (solo si ejecutan) | Falta actualizar el código del curso | **Entorno de ejecución › Desconectar y eliminar**, y ejecuten de nuevo |
 | «No reconozco estos modelos» (solo si ejecutan) | Un nombre está mal escrito | Copien los nombres de la lista del mensaje |
 
@@ -243,7 +268,7 @@ En la **Unidad IV** proyectarán la amenaza de su provincia con los modelos y el
    *Empiecen así:* «Según las estaciones, ___; según ERA5, ___».
 4. **(4.2)** ¿Cuánto se equivoca cada versión en el Rx1day y en el R95p, en mm y en %? ¿Cuál se parece más y cambia la respuesta con otro juez?
    *Usen la frase modelo de la sección 4.6.*
-5. **(4.2)** ¿CORDEX mejora a los modelos globales sin ajustar en su provincia? Usen solo la tabla B.
+5. **(4.2)** ¿CORDEX mejora a los modelos globales sin ajustar en su provincia? Usen solo la tabla B. En Galápagos, expliquen por qué no se puede comparar.
    *Empiecen así:* «En 1986–2005, CORDEX se equivoca en ___, y los modelos globales en ___».
 6. **(4.3)** ¿Qué gana y qué arriesga cada método? Usen el modelo de la sección 7.1 para mostrar lo que la corrección no arregla.
    *Empiecen así:* «El método ___ gana ___, pero arriesga ___: en nuestra provincia, ___».

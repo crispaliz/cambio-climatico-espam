@@ -36,15 +36,42 @@ def _ligera(png: str) -> str:
     return base64.b64encode(b.getvalue()).decode()
 
 
+def ejemplo(slug: str, base: pathlib.Path) -> tuple[str, str]:
+    """Modelo y mes de la sección 6 en que un día lluvioso corriente y uno extremo necesitan correcciones más distintas."""
+    import numpy as np
+
+    from herramientas import limites
+    from herramientas.modelos import cmip6, evaluacion as ev, extremos_sesgo as xs
+
+    if slug == "santa_elena":
+        return "CanESM5", "mar"          # el ejemplo resuelto de la guía
+    obs, _ = xs.leer_observacion(RAIZ, slug)
+    ref = obs["estaciones"] if obs["estaciones"].notnull().any() else obs["ERA5"]
+    z = limites.zona(provincias()[slug])
+    prd = cmip6.leer_ancho(cmip6.obtener(z, base / "CC_datos" / slug, diario=True)["cmip6_diario"])
+    mejor = (0.0, "CanESM5", "mar")
+    for m in prd:
+        for k in range(1, 13):
+            qm, qo = xs.curvas(prd[m], ref, k)
+            if min(qm[90], qo[90]) < 3 or abs(qm[90] - qo[90]) < 0.15 * max(qm[-1], qo[-1]):
+                continue                 # días casi secos, o una flecha que no se vería en la figura g2
+            mejor = max(mejor, (abs(np.log((qo[90] / qm[90]) / (qo[-1] / qm[-1]))), m, ev.MESES[k - 1]))
+    return mejor[1:]
+
+
 def correr(slug: str, nombre: str, base: pathlib.Path) -> str:
     import nbformat
     from nbclient import NotebookClient
 
     nb = nbformat.read(CUADERNO, 4)
+    modelo, mes = ejemplo(slug, base)
     for c in nb.cells:
         if c.cell_type == "code" and "PROVINCIA = \"" in c.source:
             c.source = re.sub(r'PROVINCIA = "[^"]*"', f'PROVINCIA = "{nombre}"', c.source, count=1)
             c.source = c.source.replace('"Nombre Apellido"', '"Salida del curso"').replace('f"{INTEGRANTE_1} y {INTEGRANTE_2}"', "INTEGRANTE_1")
+        if c.cell_type == "code" and "MODELO_EJEMPLO = \"" in c.source:
+            c.source = re.sub(r'MODELO_EJEMPLO = "[^"]*"', f'MODELO_EJEMPLO = "{modelo}"', c.source, count=1)
+            c.source = re.sub(r'MES_EJEMPLO = "[^"]*"', f'MES_EJEMPLO = "{mes}"', c.source, count=1)
     NotebookClient(nb, timeout=300, kernel_name="python3").execute()
     for c in nb.cells:
         c.get("metadata", {}).pop("execution", None)
@@ -56,7 +83,7 @@ def correr(slug: str, nombre: str, base: pathlib.Path) -> str:
     c0 = nb.cells[0]
     c0.source = (f"> **Salida ya corrida · {nombre}.** Se lee sin ejecutar nada. Usa tres modelos elegidos por el curso (sección 4.1), "
                  "que pueden no ser los de su sección 3.6: compruébelo antes de citar las filas «elegidos». Si no coinciden, "
-                 "use la tabla por modelo de la sección 7 o ejecute [el cuaderno](../RD3_03_downscaling_sesgo.ipynb) con los suyos.\n\n"
+                 "use la tabla D de la sección 8 (los 12 modelos en cada versión) o ejecute [el cuaderno](../RD3_03_downscaling_sesgo.ipynb) con los suyos.\n\n"
                  + c0.source.replace("](guia_RD3_03.md)", "](../guia_RD3_03.md)").replace("](RD3_03_salidas/README.md)", "](README.md)"))
     nbformat.write(nb, SALIDAS / f"{slug}.ipynb")
     return slug
@@ -83,13 +110,13 @@ El cuaderno [`RD3_03_downscaling_sesgo`](../RD3_03_downscaling_sesgo.ipynb) ya e
 
 **Para qué sirven:** son la base del trabajo sumativo. No hace falta ejecutar el cuaderno, salvo que los modelos que eligieron en la sección 3.6 sean otros.
 
-**Qué debe saber:** las filas «elegidos» usan los tres modelos con menor suma de puestos en Rx1day, R95p y CDD frente a ERA5. **Compruebe en la sección 4.1 de la salida si son los suyos.** Las filas «los 12» son iguales para todos los equipos.
+**Qué debe saber:** las filas «elegidos» usan los tres primeros de la línea base **C1** de `RD3_02` (Rx1day, R95p, CDD y El Niño, con pesos iguales); en Santa Elena, los de la decisión del ejemplo resuelto (criterio C2). Si su equipo eligió con otros pesos, sus modelos pueden ser otros. **Compruebe en la sección 4.1 de la salida si son los suyos.** Si no lo son, usen la **tabla D** de la sección 8, que trae los 12 modelos en cada versión.
 
 **Si GitHub no muestra el cuaderno** («Unable to render»), recargue la página o ábralo en Colab: `https://colab.research.google.com/github/crispaliz/cambio-climatico-espam/blob/main/practicas/riesgos-desastres/practica-3/RD3_03_salidas/<provincia>.ipynb`. En Colab también se lee sin ejecutar.
 
 ## Resumen por provincia (los 12 modelos; 1995–2014, salvo CORDEX)
 
-La segunda columna es el Rx1day observado, en mm, según ERA5, CORe y el promedio de las estaciones del INAMHI. Las cuatro últimas son el error del **Rx1day / R95p** frente al juez de la tercera columna. La de CORDEX usa sus 11 corridas y **otro periodo** (1986–2005): no se compara directamente con las demás.
+La segunda columna es el Rx1day observado, en mm, según ERA5, CORe y el promedio de las estaciones del INAMHI. Las cuatro últimas son el error del **Rx1day / R95p** frente al juez de la tercera columna. La de CORDEX usa sus 11 corridas y **otro periodo** (1986–2005): no se compara directamente con las demás. En Galápagos no hay CORDEX: su dominio termina cerca de 91° O y solo cubre el 37 % de las islas.
 
 | Provincia | Rx1day: ERA5 / CORe / estaciones (mm) | Juez | CMIP6 sin ajustar | Corregido por cuantiles con ese juez | NEX-GDDP | CORDEX (1986–2005) |
 |---|---|---|---|---|---|---|

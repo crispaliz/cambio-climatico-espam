@@ -29,6 +29,7 @@ from herramientas.modelos import cmip6, evaluacion as ev, extremos_sesgo as xs
 RAIZ = pathlib.Path(__file__).resolve().parents[2]
 SALIDA = RAIZ / xs.CARPETA
 CORDEX_RECORTE = "cordex_sam44_diario_ecuador_1986_2005.npz"
+COBERTURA_MINIMA = 0.95      # fracción del área de la provincia que deben cubrir las celdas de CORDEX
 NEX_URL = "https://nex-gddp-cmip6.s3.us-west-2.amazonaws.com/"
 NEX_MIEMBRO = {"CESM2": "r4i1p1f1"}      # NEX-GDDP no usa r1i1p1f1 en CESM2; los demás miembros son los de cmip6.MODELOS
 
@@ -221,10 +222,15 @@ def cordex(trabajo):
         cuenta = dict(zip(*np.unique(a, return_counts=True)))
         idx = fechas(a, ymd // 100 % 100, ymd % 100, [cuenta[x] for x in a])
         for s, g in geoms.items():
-            x = pd.Series(_media(pr, pesos_curvilineos(g, lat.astype("f8"), lon.astype("f8"))), index=idx)
+            w = pesos_curvilineos(g, lat.astype("f8"), lon.astype("f8"))
+            cubierto = w.sum() / (g.area * 111.32 ** 2 * np.cos(np.deg2rad(g.centroid.y)))
+            if cubierto < COBERTURA_MINIMA:      # Galápagos: el dominio termina cerca de 91° O y deja fuera Isabela y Fernandina
+                print(f"  {s}: CORDEX solo cubre el {100 * cubierto:.0f} % de la provincia; no se usa")
+                continue
+            x = pd.Series(_media(pr, w), index=idx)
             filas[s][f"{k[0]} · {k[2]}"] = x.clip(lower=0).reindex(pd.date_range("1986-01-01", "2005-12-31"))
         print("CORDEX", k, set(cuenta.values()), flush=True)
-    for s in geoms:
+    for s in (q for q in geoms if filas[q]):
         _guardar(pd.DataFrame(filas[s]), f"cordex_diario_{s}.csv.gz")
 
 
