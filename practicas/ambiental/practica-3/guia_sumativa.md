@@ -1,6 +1,6 @@
 # Guía de la evaluación sumativa — Capítulo 3 (definitivo y presentación en video)
 
-**Cambio Climático · Ingeniería Ambiental · ESPAM MFL** · Guía CC-IAM-C3-S · Versión 1.1 · diciembre de 2026
+**Cambio Climático · Ingeniería Ambiental · ESPAM MFL** · Guía CC-IAM-C3-S · Versión 1.2 · diciembre de 2026
 
 | | |
 |---|---|
