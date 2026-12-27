@@ -1,6 +1,6 @@
 # Guía de la evaluación sumativa — Capítulo 3 (definitivo y presentación en video)
 
-**Cambio Climático · Ingeniería en Riesgos de Desastres · ESPAM MFL** · Guía CC-IRD-C3-S · Versión 1.3 · diciembre de 2026
+**Cambio Climático · Ingeniería en Riesgos de Desastres · ESPAM MFL** · Guía CC-IRD-C3-S · Versión 1.4 · diciembre de 2026
 
 | | |
 |---|---|
@@ -13,7 +13,7 @@
 | Valor | **8 puntos**: 8 criterios de 1,00, con 5 niveles de logro |
 | Entrega | **Una sola entrega por equipo**, hasta el **lunes 4 de enero de 2027, 23:59** (contingencia: sección 6) |
 
-**Qué cambió en la versión 1.3.** Ya están publicadas la guía y las salidas del paso 4, y la sección 3.2 y el criterio 3 dicen cómo se usan (también en Galápagos). **Desde la versión 1.2:** la fecha es el 4 de enero (antes, 17 al 19 de enero). El caso ya no se publica aparte: se resuelve en la sección 5.3 con las tablas que ustedes ya tienen. La presentación es un video. El paso 4 se interpreta con salidas ya corridas.
+**Qué cambió en la versión 1.4.** El video dura entre 8 y 10 minutos (antes, 8), de 4 a 5 por integrante. **Desde la versión 1.3:** ya están publicadas la guía y las salidas del paso 4, y la sección 3.2 y el criterio 3 dicen cómo se usan (también en Galápagos). **Desde la versión 1.2:** la fecha es el 4 de enero (antes, 17 al 19 de enero). El caso ya no se publica aparte: se resuelve en la sección 5.3 con las tablas que ustedes ya tienen. La presentación es un video. El paso 4 se interpreta con salidas ya corridas.
 
 ## 1. Qué prácticas sostienen cada evaluación
 
@@ -55,7 +55,7 @@ El borrador comprobó que los cuadernos estuvieran bien ejecutados y sus salidas
 | Entregable | Formato | Nombre del archivo |
 |---|---|---|
 | Capítulo 3 definitivo: introducción, secciones 1 a 5 y anexos A, B y C | Un PDF por equipo, 12 a 16 páginas sin portada ni anexos, **con el enlace al video en la portada** | `CC-IRD-C3_final_<provincia>_<apellido1>-<apellido2>.pdf` |
-| Presentación oral | Video de **8 minutos**, 4 por integrante (sección 6) | Sin archivo: el enlace va en la portada del capítulo |
+| Presentación oral | Video de **entre 8 y 10 minutos**, de 4 a 5 por integrante (sección 6) | Sin archivo: el enlace va en la portada del capítulo |
 
 ### 3.1 Cómo armar el definitivo, paso a paso
 
@@ -216,14 +216,14 @@ Cada observación del docente (O1, O2, …) se responde en una fila del anexo C:
 
 ## 6. Presentación en video y modalidad de contingencia
 
-La presentación oral es **un video de 8 minutos, 4 por integrante**, con los hallazgos más importantes del capítulo. No se expone en vivo.
+La presentación oral es **un video de entre 8 y 10 minutos, de 4 a 5 por integrante**, con los hallazgos más importantes del capítulo. No se expone en vivo.
 
 | Aspecto | Qué debe cumplir |
 |---|---|
 | Qué se entrega | El **enlace al video, escrito en la portada del capítulo**, debajo de los nombres. No se sube el archivo del video |
 | Cuándo | Con el capítulo: hasta el lunes 4 de enero de 2027, 23:59 |
-| Quién habla | Los dos, 4 minutos cada uno, y cada uno dice su nombre al empezar. Si no pueden reunirse, graben dos videos de 4 minutos y pongan los dos enlaces |
-| Estructura sugerida | El modelo más simple y la amenaza (1,5 min) · los modelos frente a la provincia: medias, extremos y El Niño (2,5 min) · downscaling de los extremos (2 min) · qué modelos y qué método usarán en la Unidad IV y por qué (2 min) |
+| Quién habla | Los dos, de 4 a 5 minutos cada uno, y cada uno dice su nombre al empezar. Si no pueden reunirse, graben dos videos de 4 a 5 minutos y pongan los dos enlaces |
+| Estructura sugerida | El modelo más simple y la amenaza (1,5 min) · los modelos frente a la provincia: medias, extremos y El Niño (2,5 a 3,5 min) · downscaling de los extremos (2 a 3 min) · qué modelos y qué método usarán en la Unidad IV y por qué (2 min) |
 | Dominio de todo el capítulo | Cada integrante explica, con un número, al menos un resultado de una sección que redactó el otro, y distingue, con un ejemplo, el error de un modelo de la incertidumbre entre modelos |
 | Apoyo visual | 6 a 8 diapositivas, una idea y una figura por diapositiva, con su fuente |
 | Cómo se graba | Con la pantalla y su voz (una videollamada grabada entre los dos, la grabadora de pantalla o el teléfono) |
@@ -245,7 +245,7 @@ Ocho criterios de **1,00 punto** cada uno, con cinco niveles de logro. La nota s
 | **5. Forma, reproducibilidad y evidencia de la TAC** (todo el documento; anexos A y B) | (a) figuras y tablas numeradas, con título, unidad y fuente, leídas en el texto; (b) respuestas de los cuadernos integradas; (c) citas APA 7; (d) anexo A con el registro completo; (e) anexo B con métricas, enlaces a los cuadernos de los dos integrantes, lista de archivos y declaración de IA; (f) los números coinciden con los archivos | Falta uno | Faltan dos o tres, o varias figuras sin fuente o unidad | No se puede rastrear de dónde sale cada número | Sin anexos y sin formato mínimo |
 | **6. Habilidad blanda: resolución de problemas complejos** (sección 5.3) | Resuelve una de las tres situaciones con las salidas de `RD3_02`, en las cinco etapas: (a) define el problema con sus números y su restricción; (b) compara al menos tres alternativas distintas, con números que coinciden con sus archivos; (c) decide con criterios y pesos explícitos, muestra la cuenta y comprueba si la decisión se mantiene con pesos iguales; (d) anticipa consecuencias (qué pasa si se equivoca y a quién afecta); (e) dice quién lo aplica, en qué instrumento y cómo comunica la incertidumbre | Falta una de las etapas, o una es débil (por ejemplo, alternativas que no son reales) | Faltan dos o tres etapas, o decide sin criterios explícitos o sin usar su análisis | Respuesta general que serviría para cualquier provincia | No presenta la sección 5.3 |
 | **7. Atención a las observaciones del borrador** (anexo C) | Todas las observaciones atendidas | 75 % o más atendidas | Al menos la mitad atendidas | Menos de la mitad, o matriz sin cambios verificables | Sin matriz o sin borrador previo |
-| **8. Presentación en video** (individual: cada integrante recibe su propia nota) | (a) presenta hallazgos de su parte, cada uno con un número de su provincia; (b) habla 4 ± 0,5 min; (c) las diapositivas de su parte tienen una idea y una figura cada una, con su fuente, y las explica con su propia voz; (d) explica con un número un resultado de una sección que redactó el otro integrante; (e) distingue el error de un modelo de la incertidumbre entre modelos | Falta uno: por ejemplo, hasta 2 min de exceso, o un hallazgo sin número | Faltan dos o tres, o lee el texto de las diapositivas más de la mitad del tiempo | Recorre el capítulo sin destacar ningún hallazgo | No participa, o el enlace no está en el capítulo o no se puede abrir |
+| **8. Presentación en video** (individual: cada integrante recibe su propia nota) | (a) presenta hallazgos de su parte, cada uno con un número de su provincia; (b) habla entre 4 y 5 min (± 0,5); (c) las diapositivas de su parte tienen una idea y una figura cada una, con su fuente, y las explica con su propia voz; (d) explica con un número un resultado de una sección que redactó el otro integrante; (e) distingue el error de un modelo de la incertidumbre entre modelos | Falta uno: por ejemplo, hasta 2 min de exceso, o un hallazgo sin número | Faltan dos o tres, o lee el texto de las diapositivas más de la mitad del tiempo | Recorre el capítulo sin destacar ningún hallazgo | No participa, o el enlace no está en el capítulo o no se puede abrir |
 
 **Penalizaciones** (se descuentan del total; la nota mínima es 0): documento fuera de plazo sin justificación, 0,50 por día; números que no corresponden a los productos de los cuadernos de la provincia declarada, el criterio afectado se califica como «Inicial»; texto copiado sin cita, según el reglamento de la ESPAM MFL. En la modalidad de contingencia, los plazos se cuentan desde que se restablece el servicio, con la justificación correspondiente.
 
@@ -271,7 +271,7 @@ Revisen la [lista de verificación](capitulo-3_plantilla.md#lista-de-verificaci�
 - [ ] La sección 5.1 dice si mantienen o cambian la decisión de la sección 3.6, y por qué.
 - [ ] La sección 5.3 tiene los cinco subtítulos, tres alternativas distintas con números de sus archivos, la cuenta con sus pesos y con pesos iguales, y una figura.
 - [ ] El anexo B incluye el enlace a las salidas de `RD3_03` que usaron.
-- [ ] El enlace al video está en la portada, se abre en una ventana de incógnito y los dos integrantes hablan 4 minutos cada uno.
+- [ ] El enlace al video está en la portada, se abre en una ventana de incógnito y los dos integrantes hablan de 4 a 5 minutos cada uno.
 - [ ] El capítulo tiene el nombre de archivo indicado en la sección 3.
 
 © 2026 Cristian Omar Paliz Acosta · ESPAM MFL · Todos los derechos reservados
