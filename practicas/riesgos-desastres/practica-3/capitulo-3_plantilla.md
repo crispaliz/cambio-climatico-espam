@@ -67,7 +67,7 @@ Ajústelo a las fechas del aula virtual: esas son las que valen.
 | 28 dic – 3 ene | Sin docente: corregir y escribir la sección 5 y el anexo C | Avance del definitivo |
 | 4 – 15 ene | Vacaciones | — |
 | Hasta el dom 17 ene | Revisión final y preparación de la presentación | **Capítulo definitivo entregado** |
-| Lun 18 ene | Sumativa: caso de resolución de problemas y presentación | Nota técnica del caso y presentación |
+| Lun 18 ene | Sumativa: caso de resolución de problemas y presentación | Presentación; nota técnica del caso hasta el mar 19 ene, 23:59 |
 
 ## Estructura y de dónde sale cada parte
 
@@ -157,7 +157,7 @@ Nada de esto se da por sabido: úselo tal como está y cítelo en su texto cuand
 |---|---|---|
 | La misma provincia en todos los cuadernos y en el capítulo 1 | ✔ | ✔ |
 | Ningún aviso «⚠ Falta…» sin atender en los cuadernos (o explicado en el texto) | ✔ | ✔ |
-| El anexo A tiene el registro de simulaciones completo (E0–E8 y al menos un experimento propio) | ✔ | ✔ |
+| El anexo A tiene el registro de simulaciones completo (E0–E8 y los dos experimentos propios, P1 y P2, uno por integrante) | ✔ | ✔ |
 | Cada figura y tabla tiene número, título, unidad y fuente, y se lee en el texto | ✔ | ✔ |
 | Cada comparación entre modelos lleva un número | ✔ | ✔ |
 | Las respuestas de los cuadernos están integradas en las secciones | ✔ | ✔ |
