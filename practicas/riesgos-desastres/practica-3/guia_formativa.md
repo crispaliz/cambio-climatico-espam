@@ -14,7 +14,7 @@
 | Tipo | Formativa: revisión preliminar con retroalimentación para el capítulo definitivo |
 | Valor | **2,00 puntos**: 5 criterios de 0,40, con 5 niveles de logro |
 | Entrega | Hasta el **domingo 20 de diciembre de 2026, 23:59**, en el aula virtual. Si un cuaderno de la práctica se publica después de la clase prevista, el plazo del borrador se corre hasta 5 días después de su publicación, y el aula virtual lo anuncia |
-| Retroalimentación | Nota por criterio y observaciones numeradas (O1, O2, …) el lunes 21 de diciembre |
+| Retroalimentación | Nota por criterio y observaciones numeradas (O1, O2, …), por el aula virtual |
 | Docente | Ing. Cristian Omar Paliz Acosta, MSc. |
 
 ## 1. Para qué sirve esta evaluación
@@ -28,7 +28,7 @@ El borrador es la **primera versión del trabajo final de la unidad**. No busca 
 4. Que **lee cada figura correctamente** y no confunde las métricas ni el error con la incertidumbre (criterios 2 y 3).
 5. Que **resuelve un problema complejo con sus resultados**: decide qué modelos usar con criterios explícitos, compara alternativas, anticipa consecuencias y dice cómo se aplicaría (habilidad blanda, criterio 4).
 
-El docente devuelve observaciones numeradas (O1, O2, …). Atenderlas es un criterio de la [evaluación sumativa](guia_sumativa.md) (criterio 7, 1 punto). La habilidad blanda se vuelve a calificar en la sumativa con un caso nuevo (criterio 6, 1 punto): la retroalimentación de la sección 3.6 sirve para llegar preparados.
+El docente devuelve observaciones numeradas (O1, O2, …). Atenderlas es un criterio de la [evaluación sumativa](guia_sumativa.md) (criterio 7, 1 punto). La habilidad blanda se vuelve a calificar en la sumativa con un problema nuevo, dentro del capítulo (sección 5.3; criterio 6, 1 punto): la retroalimentación de la sección 3.6 sirve para llegar preparados.
 
 ## 2. Qué se entrega
 
@@ -39,7 +39,7 @@ El docente devuelve observaciones numeradas (O1, O2, …). Atenderlas es un crit
 | Portada | Asignatura, título del capítulo, provincia, integrantes y fecha |
 | Contenido | Introducción, secciones 1 a 3 de la plantilla (con la **3.6, decisión preliminar**) con sus figuras y tablas, las **respuestas a las preguntas de los cuadernos integradas en el texto**, y los anexos A y B |
 | Extensión | 6 a 9 páginas sin portada ni anexos (la sección 3.6, hasta 1,5 páginas de texto, sin contar su tabla y su figura); letra de 11 puntos, interlineado 1,15 |
-| No se entrega aún | Secciones 4 (downscaling) y 5 (discusión y conclusiones) y anexo C: van en el definitivo. El borrador se califica **solo con los pasos 1 a 3** de la práctica; el paso 4 (`RD3_03`, downscaling y corrección de sesgo de los extremos) se ejecuta después y se califica en la [sumativa](guia_sumativa.md#1-qué-prácticas-sostienen-cada-evaluación) |
+| No se entrega aún | Secciones 4 (downscaling) y 5 (discusión y conclusiones) y anexo C: van en el definitivo. El borrador se califica **solo con los pasos 1 a 3** de la práctica; el paso 4 (`RD3_03`, downscaling y corrección de sesgo de los extremos) se trabaja después, con salidas ya corridas, y se califica en la [sumativa](guia_sumativa.md#1-qué-prácticas-sostienen-cada-evaluación) |
 | Uso de IA | Permitido como apoyo si se declara en el anexo B (herramienta y para qué). Los números, las figuras, su lectura y **la decisión de la sección 3.6** deben ser del equipo |
 
 ## 3. Cómo armar el borrador, paso a paso
@@ -159,7 +159,7 @@ Cinco criterios de **0,40 puntos** cada uno, con cinco niveles de logro. La nota
 
 **Cómo se asigna el nivel.** Se asigna un solo nivel por criterio. Los elementos de «Logrado» están numerados (a), (b), (c)… para poder contarlos: *Logrado*, cumple todos; *Suficiente*, falta uno; *En proceso*, faltan dos o tres, o comete uno de los errores de esa columna; *Inicial*, faltan más de tres; *No presenta*, la parte no existe. Si coinciden un error y omisiones, vale el nivel más bajo de los dos. Un elemento «sin interpretar» (la figura o el número está, pero no se lee en el texto) cuenta como faltante.
 
-**La decisión no se califica por el modelo elegido**, sino por cómo se llegó a ella. Dos equipos de la misma región pueden elegir modelos distintos y los dos tener «Logrado» si justifican con sus números. Las alternativas A, B, C y D del cuaderno cuentan como distintas aunque compartan modelos. Las cinco etapas son las mismas que la sumativa pide en el caso (criterio 6); en el borrador se piden además dos limitaciones, porque aquí la decisión es sobre su propia comparación.
+**La decisión no se califica por el modelo elegido**, sino por cómo se llegó a ella. Dos equipos de la misma región pueden elegir modelos distintos y los dos tener «Logrado» si justifican con sus números. Las alternativas A, B, C y D del cuaderno cuentan como distintas aunque compartan modelos. Las cinco etapas son las mismas que la sumativa pide en la sección 5.3 (criterio 6); en el borrador se piden además dos limitaciones, porque aquí la decisión es sobre su propia comparación.
 
 **Penalizaciones** (se descuentan del total del borrador; la nota mínima es 0):
 
@@ -195,6 +195,6 @@ Si hay cortes de energía, de internet o inundaciones que impidan trabajar, avis
 
 ## 8. Cómo se devuelve la retroalimentación
 
-El docente devuelve el borrador el lunes 21 de diciembre, con la nota de cada criterio y observaciones numeradas por sección (O1, O2, …). Cada observación se responde en el **anexo C** del capítulo definitivo: qué se cambió y dónde, o por qué no se cambió, argumentado con los datos (ver la [guía sumativa](guia_sumativa.md#5-atención-a-las-observaciones-del-borrador)). La decisión de la sección 3.6 se revisa en la sección 5 del definitivo, ya con los resultados del downscaling.
+El docente devuelve el borrador por el aula virtual, con la nota de cada criterio y observaciones numeradas por sección (O1, O2, …). Cada observación se responde en el **anexo C** del capítulo definitivo: qué se cambió y dónde, o por qué no se cambió, argumentado con los datos (ver la [guía sumativa](guia_sumativa.md#5-atención-a-las-observaciones-del-borrador)). La decisión de la sección 3.6 se revisa en la sección 5 del definitivo, ya con los resultados del downscaling.
 
 © 2026 Cristian Omar Paliz Acosta · ESPAM MFL · Todos los derechos reservados

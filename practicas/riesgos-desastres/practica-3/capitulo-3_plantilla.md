@@ -1,6 +1,6 @@
 # Capítulo 3 — Modelos climáticos y su evaluación para la amenaza
 
-**Cambio Climático · Ingeniería en Riesgos de Desastres · ESPAM MFL** · Plantilla CC-IRD-C3 · Versión 1.0 · diciembre de 2026
+**Cambio Climático · Ingeniería en Riesgos de Desastres · ESPAM MFL** · Plantilla CC-IRD-C3 · Versión 1.1 · diciembre de 2026
 
 Evidencia el **RA C** de la Unidad III: *comparar los fundamentos, alcances y limitaciones de los principales modelos climáticos utilizados en la simulación de escenarios de cambio climático*. Es el tercer capítulo del proyecto, que se defiende en la Unidad IV, y usa como referencia las observaciones del capítulo 1. En esta práctica se aplica la **TAC** (simulación digital): su evidencia es el registro de simulaciones del anexo A. Trabajo en equipo de dos, la misma provincia de las prácticas 1 y 2.
 
@@ -12,10 +12,10 @@ Se escribe para un lector externo: **la unidad de gestión de riesgos del GAD**,
 
 | | Borrador (formativa, 2 pts) · [guía y rúbrica](guia_formativa.md) | Capítulo definitivo (sumativa, 8 pts) · [guía y rúbrica](guia_sumativa.md) |
 |---|---|---|
-| Cuándo | Hasta el domingo 20 de diciembre de 2026, 23:59, o la fecha que fije el docente en el aula virtual | Capítulo hasta el domingo 17 de enero de 2027, 23:59; caso y presentación el lunes 18 de enero de 2027, 10:00–12:00 (virtual) |
-| Qué se entrega | Introducción, secciones 1 a 3 (con la 3.6, decisión preliminar) y anexos A y B | El capítulo completo, corregido con la retroalimentación, con las secciones 4 y 5 y el anexo C; además, la nota técnica del caso y la presentación |
-| Qué se revisa | Que los cuadernos estén bien ejecutados, que cada figura y cada número estén bien leídos y que el equipo decida con criterios explícitos qué modelos usar (habilidad blanda: **resolución de problemas complejos**) | Que el análisis compare los modelos, justifique cuáles usar, atienda las observaciones y que el equipo resuelva un problema nuevo con sus resultados |
-| Extensión orientativa | 6 a 9 páginas sin portada ni anexos | 10 a 14 páginas sin portada ni anexos |
+| Cuándo | Hasta el domingo 20 de diciembre de 2026, 23:59, o la fecha que fije el docente en el aula virtual | Una sola entrega, hasta el lunes 4 de enero de 2027, 23:59 |
+| Qué se entrega | Introducción, secciones 1 a 3 (con la 3.6, decisión preliminar) y anexos A y B | El capítulo completo, corregido con la retroalimentación, con las secciones 4 y 5 y el anexo C, y con el enlace al video de la presentación en la portada |
+| Qué se revisa | Que los cuadernos estén bien ejecutados, que cada figura y cada número estén bien leídos y que el equipo decida con criterios explícitos qué modelos usar (habilidad blanda: **resolución de problemas complejos**) | Que el análisis compare los modelos, justifique cuáles usar, atienda las observaciones y que el equipo resuelva un problema nuevo con sus resultados (sección 5.3) |
+| Extensión orientativa | 6 a 9 páginas sin portada ni anexos | 12 a 16 páginas sin portada ni anexos |
 | Si se pasa de la extensión | No se penaliza por sí mismo; pero un texto que repite o que no lee sus figuras baja en el criterio de forma | Igual |
 
 ## Cadena de trabajo
@@ -29,13 +29,13 @@ Capítulo 1 (observaciones)  →  paso 1: balance de energía  →  pasos 2 y 3:
 |---|---|---|---|---|---|
 | 1 | Vie 11 dic | `RD3_01_balance_energia`  | [guia_RD3_01](guia_RD3_01.md) | Modelo de balance de energía (TAC) y lluvia extrema | 1 |
 | 2 y 3 | Vie 18 dic | `RD3_02_evaluacion_modelos`  | [guia_RD3_02](guia_RD3_02.md) | Paso 2: simulación histórica de CMIP6 frente a la observación. Paso 3: métricas, extremos, El Niño, rankings, incertidumbre y decisión con criterios propios | 2 y 3 |
-| 4 | Vie 25 dic (feriado, sin docente) | `RD3_03_downscaling_sesgo` (en preparación) | guia_RD3_03 (se publica con el cuaderno) | Downscaling y corrección de sesgo en los extremos | 4 |
+| 4 | Después del borrador, hasta el 4 ene | `RD3_03_downscaling_sesgo`, con salidas ya corridas por provincia (en preparación) | guia_RD3_03 (se publica con el cuaderno) | Downscaling y corrección de sesgo en los extremos: se interpreta, no hace falta ejecutarlo | 4 |
 
-Cada cuaderno tiene su guía con el paso a paso, lo que debe ver después de cada celda, cómo leer cada salida y qué hacer si algo sale mal. Las guías de los pasos que dicen «en preparación» se publican junto con su cuaderno. Todos los productos quedan en `Mi unidad/CC_Riesgos/practica-3/<provincia>/`.
+Cada cuaderno tiene su guía con el paso a paso, lo que debe ver después de cada celda, cómo leer cada salida y qué hacer si algo sale mal. Los productos de los pasos 1 a 3 quedan en `Mi unidad/CC_Riesgos/practica-3/<provincia>/`.
 
 ## Cómo organizar el trabajo del equipo
 
-**Regla 1. Los dos ejecutan todo.** Cada integrante corre todos los cuadernos en su Drive. La presentación de la sumativa se califica a cada uno, y cualquiera de los dos puede recibir preguntas sobre cualquier sección.
+**Regla 1. Los dos dominan todo.** En los pasos 1 a 3, cada integrante corre los cuadernos en su Drive; para el definitivo no hace falta volver a correrlos ([cuándo sí](guia_sumativa.md#11-cuándo-sí-hay-que-volver-a-correr-un-cuaderno)). La presentación de la sumativa se califica a cada uno, y cada uno explica también un resultado del otro.
 
 **Regla 2. Una sola versión de los resultados.** Acuerden qué Drive es el oficial; las figuras y tablas del capítulo salen de ahí. El registro de simulaciones del anexo A es el del integrante 1 (E0 a E8 y su experimento propio, P1), con el experimento propio del integrante 2 agregado como P2. Si falta P1 o P2, el criterio 1 no supera «Suficiente».
 
@@ -62,12 +62,11 @@ Ajústelo a las fechas del aula virtual: esas son las que valen.
 | Lun 14 dic | Clase virtual: fuentes de datos y métricas de evaluación | — |
 | Vie 18 dic | Clase: `RD3_02` (histórico de CMIP6 y evaluación) | Secciones 2 y 3 en borrador |
 | Sáb 19 – dom 20 dic | Sin docente: completar las secciones 1 a 3 y los anexos A y B; revisión cruzada | **Borrador entregado (formativa)** |
-| Lun 21 dic | Clase virtual de downscaling; el docente devuelve las observaciones (O1, O2, …) | Retroalimentación |
-| Vie 25 dic (feriado) | Sin docente, con la guía: `RD3_03` (downscaling y corrección de sesgo) | Sección 4 en borrador |
-| 28 dic – 3 ene | Sin docente: corregir y escribir la sección 5 y el anexo C | Avance del definitivo |
-| 4 – 15 ene | Vacaciones | — |
-| Hasta el dom 17 ene | Revisión final y preparación de la presentación | **Capítulo definitivo entregado** |
-| Lun 18 ene | Sumativa: caso de resolución de problemas y presentación | Presentación; nota técnica del caso hasta el mar 19 ene, 23:59 |
+| Lun 21 dic | Clase virtual de downscaling | — |
+| Desde ya | Sin esperar las observaciones: resolver la sección 5.3 con las tablas de `RD3_02` | Sección 5.3 |
+| Al recibir las observaciones (O1, O2, …) | Llenar el anexo C y corregir las secciones 1 a 3 | Secciones 1 a 3 corregidas |
+| Hasta el dom 3 ene | Interpretar las salidas de `RD3_03`, escribir las secciones 4 y 5 y grabar el video | Capítulo completo y enlace al video |
+| Lun 4 ene, hasta las 23:59 | Revisión final y entrega | **Capítulo definitivo entregado (sumativa)** |
 
 ## Estructura y de dónde sale cada parte
 
@@ -77,8 +76,8 @@ Ajústelo a las fechas del aula virtual: esas son las que valen.
 | **1. El modelo más simple** | 1.1 La ecuación del balance de energía y sus términos · 1.2 Qué produce el CO₂ y qué las retroalimentaciones (E2 frente a E3; E4 y E5) · 1.3 La inercia del océano y lo que implica para los plazos de la gestión del riesgo · 1.4 Primera estimación del cambio del Rx1day de 25 años (Clausius-Clapeyron) y sus supuestos | `RD3_01_registro_simulaciones_*.csv`, `RD3_01_rx1day_clausius_clapeyron_*.csv`, gráficas `RD3_01_g1` a `g5` | `RD3_01`, preguntas 1–7 | ✔ | ✔ |
 | **2. Los modelos CMIP6 frente a su provincia** | 2.1 Los modelos usados (centro, resolución, sensibilidad) · 2.2 Climatología y ciclo anual 1995–2014 de los modelos frente a ERA5 y la estación del capítulo 1 | Productos de `RD3_02` (primera parte) | `RD3_02` | ✔ | ✔ |
 | **3. Evaluación de los modelos para la amenaza** | 3.1 Métricas en las medias, sobre la climatología 1995–2014 (12 valores mensuales del modelo frente a 12 de la observación): sesgo, RMSE, correlación y variabilidad, con su fórmula y su lectura · 3.2 Extremos: Rx1day, R95p y CDD de los modelos frente a ERA5 y CORe 1995–2014 (el capítulo 1 como contraste), recordando que el valor de una celda de 100 a 500 km es un promedio de área: por la escala se esperaría menor que el de ERA5 y que el de una estación; si es mayor, la escala no lo explica · 3.3 El Niño: si cada modelo reproduce el aumento de la lluvia en **sus propios** años de El Niño (factor del modelo frente al observado) · 3.4 Ranking para la amenaza y por qué difiere del ranking en las medias · 3.5 Incertidumbre: por qué los modelos no coinciden (relación con E4 y E5 del paso 1) · 3.6 **Decisión preliminar**: qué modelos usar para proyectar la amenaza, razonada en cinco etapas (problema, alternativas, criterios y comprobación, consecuencias, aplicación); es la evidencia de la habilidad blanda **resolución de problemas complejos** | Productos de `RD3_02` (segunda parte y sección 12) | `RD3_02`, preguntas 3–8 | ✔ | ✔ |
-| **4. Downscaling y corrección de sesgo en los extremos** | 4.1 Las tres versiones de los extremos de su provincia: CMIP6 sin ajustar, CORDEX (dinámico) y corrección con la estación (estadístico); NEX-GDDP como referencia · 4.2 Cuánto cambian el Rx1day y el R95p con cada método · 4.3 Qué método conviene para diseñar medidas y por qué | Productos de `RD3_03` | `RD3_03` | — | ✔ |
-| **5. Discusión y conclusiones** | Qué modelos y qué método usará en la Unidad IV para proyectar la amenaza, y por qué; limitaciones (resolución, extremos de un día, estación única, CMIP5 en CORDEX); qué implica para las medidas del capítulo 2; respuesta a la pregunta del capítulo | Todo lo anterior | — | — | ✔ |
+| **4. Downscaling y corrección de sesgo en los extremos** | 4.1 Las tres versiones de los extremos de su provincia: CMIP6 sin ajustar, CORDEX (dinámico) y corrección con la estación, o con ERA5 si su provincia no la tiene (estadístico); NEX-GDDP como referencia · 4.2 Cuánto cambian el Rx1day y el R95p con cada método · 4.3 Qué método conviene para diseñar medidas y por qué | Productos de `RD3_03` | `RD3_03` | — | ✔ |
+| **5. Discusión y conclusiones** | 5.1 Decisión final: qué modelos y qué método usará en la Unidad IV, y por qué (revisa la 3.6) · 5.2 Limitaciones (resolución, extremos de un día, estación única, CMIP5 en CORDEX) y qué implica para las medidas del capítulo 2 · 5.3 **Resolución de un problema complejo** (habilidad blanda, [guía sumativa, sección 4](guia_sumativa.md#4-resolución-de-un-problema-complejo-habilidad-blanda)) · 5.4 Conclusiones: respuesta a la pregunta del capítulo | Todo lo anterior; la 5.3, solo `RD3_02` | — | — | ✔ |
 | **Anexo A** | Registro de simulaciones de `RD3_01` (evidencia de la TAC) | `RD3_01_registro_simulaciones_*.csv` | — | ✔ | ✔ |
 | **Anexo B** | Tabla completa de métricas por modelo, variable e índice; enlaces a los cuadernos de **los dos integrantes**; lista de archivos; declaración de uso de IA | `RD3_02`, `RD3_03` | — | ✔ | ✔ |
 | **Anexo C** | Matriz de atención a las observaciones del borrador | Observaciones del docente | — | — | ✔ |
@@ -133,7 +132,7 @@ Nada de esto se da por sabido: úselo tal como está y cítelo en su texto cuand
 |---|---|
 | Archivo | Un solo PDF por equipo, generado desde Word o Google Docs |
 | Nombre | Borrador: `CC-IRD-C3_borrador_<provincia>_<apellido1>-<apellido2>.pdf` · Definitivo: `CC-IRD-C3_final_<provincia>_<apellido1>-<apellido2>.pdf` |
-| Portada | Asignatura, título del capítulo, provincia, integrantes y fecha |
+| Portada | Asignatura, título del capítulo, provincia, integrantes y fecha; en el definitivo, el enlace al video |
 | Letra | 11 puntos, interlineado 1,15, márgenes de 2,5 cm |
 | Figuras y tablas | Numeradas por sección (Figura 2.1, Tabla 3.2), con título, unidad, fuente y lectura en el texto **antes** de que aparezcan |
 | Fuente de una figura propia | «Elaboración propia con `RD3_02`, datos de CMIP6 (ESGF) y ERA5» (ajústela a cada figura) |
@@ -164,7 +163,8 @@ Nada de esto se da por sabido: úselo tal como está y cítelo en su texto cuand
 | Los enlaces a los cuadernos se abren (compartidos «cualquier persona con el enlace») | ✔ | ✔ |
 | Declaración de uso de IA en el anexo B | ✔ | ✔ |
 | La sección 3.6 tiene las cinco etapas y el registro de decisiones tiene la línea base C1 y el criterio del equipo C2 | ✔ | ✔ |
-| Secciones 4 y 5 | — | ✔ |
+| Secciones 4 y 5, con la 5.3 en cinco etapas | — | ✔ |
+| El enlace al video está en la portada y se abre sin pedir permiso | — | ✔ |
 | Cada observación del borrador tiene su fila en el anexo C | — | ✔ |
 
 © 2026 Cristian Omar Paliz Acosta · ESPAM MFL · Todos los derechos reservados
