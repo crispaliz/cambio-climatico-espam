@@ -1,6 +1,6 @@
 # Guía de la evaluación sumativa — Capítulo 3 (definitivo y presentación en video)
 
-**Cambio Climático · Ingeniería en Riesgos de Desastres · ESPAM MFL** · Guía CC-IRD-C3-S · Versión 1.2 · diciembre de 2026
+**Cambio Climático · Ingeniería en Riesgos de Desastres · ESPAM MFL** · Guía CC-IRD-C3-S · Versión 1.3 · diciembre de 2026
 
 | | |
 |---|---|
@@ -13,7 +13,7 @@
 | Valor | **8 puntos**: 8 criterios de 1,00, con 5 niveles de logro |
 | Entrega | **Una sola entrega por equipo**, hasta el **lunes 4 de enero de 2027, 23:59** (contingencia: sección 6) |
 
-**Qué cambió en la versión 1.2.** La fecha es el 4 de enero (antes, 17 al 19 de enero). El caso ya no se publica aparte: se resuelve en la sección 5.3 con las tablas que ustedes ya tienen. La presentación es un video. El paso 4 se interpreta con salidas ya corridas.
+**Qué cambió en la versión 1.3.** Ya están publicadas la guía y las salidas del paso 4, y la sección 3.2 y el criterio 3 dicen cómo se usan (también en Galápagos). **Desde la versión 1.2:** la fecha es el 4 de enero (antes, 17 al 19 de enero). El caso ya no se publica aparte: se resuelve en la sección 5.3 con las tablas que ustedes ya tienen. La presentación es un video. El paso 4 se interpreta con salidas ya corridas.
 
 ## 1. Qué prácticas sostienen cada evaluación
 
@@ -23,7 +23,7 @@ La formativa (borrador) se calificó con los pasos 1 a 3. **La sumativa necesita
 |---|---|---|---|---|
 | 1 | `RD3_01_balance_energia` · [guia_RD3_01](guia_RD3_01.md) | **No lo vuelven a correr.** Usan su registro y sus gráficas, y corrigen el texto | ✔ Sección 1 | ✔ Sección 1, corregida |
 | 2 y 3 | `RD3_02_evaluacion_modelos` · [guia_RD3_02](guia_RD3_02.md) | **No lo vuelven a correr.** Usan sus tablas y figuras, corrigen el texto y resuelven con ellas la sección 5.3 | ✔ Secciones 2 y 3 (con la 3.6) | ✔ Secciones 2 y 3, corregidas, y 5.3 |
-| **4** | **`RD3_03_downscaling_sesgo`** · su guía y sus salidas ya corridas (en preparación: se publican en esta misma carpeta) | **Abren las salidas de su provincia y las interpretan** con su guía. No hace falta ejecutar nada | — | ✔ **Sección 4 (nueva)**, y base de la 5.1 y del video |
+| **4** | **`RD3_03_downscaling_sesgo`** · [guia_RD3_03](guia_RD3_03.md) · [salidas ya corridas](RD3_03_salidas/README.md) | **Abren las salidas de su provincia y las interpretan** con su guía. No hace falta ejecutar nada, aunque sus modelos sean otros: la tabla D trae los 12 | — | ✔ **Sección 4 (nueva)**, y base de la 5.1 y del video |
 
 ### 1.1 Cuándo sí hay que volver a correr un cuaderno
 
@@ -39,7 +39,7 @@ El cierre de la formativa no borró nada: los cuadernos siguen abiertos en Colab
 
 Si corren algo de nuevo, digan en el anexo C qué corrieron y por qué, y revisen que los números del texto coincidan con los archivos nuevos.
 
-**Si no trabajan el paso 4:** el criterio 3 se califica «No presenta», y el criterio 4 no supera «En proceso», porque la decisión final pide comparar los métodos de downscaling. El criterio 6 no depende del paso 4. Si las salidas de su provincia no estuvieran publicadas a tiempo, esta regla no se aplica: valdrá lo que indique el docente en el aula virtual.
+**Si no trabajan el paso 4:** el criterio 3 se califica «No presenta», y el criterio 4 no supera «En proceso», porque la decisión final pide comparar los métodos de downscaling. El criterio 6 no depende del paso 4.
 
 ## 2. Qué cambia respecto del borrador
 
@@ -66,7 +66,7 @@ El orden es sugerido; la fecha que vale es la del aula virtual. Lo que no depend
 | 1 | Resuelven el problema de la sección 5.3 con las tablas de `RD3_02` (sección 4 de esta guía) | Los dos, juntos | Sección 5.3 |
 | 2 | Copian cada observación (O1, O2, …) en una fila del anexo C, **antes** de corregir | Quien tiene la versión oficial | Anexo C con la columna de observaciones llena |
 | 3 | Corrigen las secciones 1 a 3 y completan cada fila del anexo C con el cambio, la sección y la página | Cada uno, las secciones que redactó | Secciones 1 a 3 |
-| 4 | Abren las salidas de `RD3_03` de su provincia y escriben la sección 4 con su guía | Integrante 1 redacta, integrante 2 revisa | Sección 4 |
+| 4 | Abren las [salidas de `RD3_03`](RD3_03_salidas/README.md) de su provincia, comprueban si los tres modelos son los suyos, llenan juntos la [hoja de trabajo](guia_RD3_03.md#51-hoja-de-trabajo-llénenla-antes-de-redactar) y escriben la sección 4 | Integrante 1 redacta, integrante 2 revisa | Sección 4 |
 | 5 | Vuelven a la decisión de la sección 3.6 y escriben las secciones 5.1, 5.2 y 5.4 | Los dos, juntos | Capítulo completo |
 | 6 | Actualizan el anexo B: enlace a las salidas de `RD3_03` que usaron, lista de archivos y declaración de IA | Quien tiene la versión oficial | Anexos A, B y C |
 | 7 | Preparan las diapositivas, graban el video y pegan el enlace en la portada | Los dos | Enlace probado en una ventana de incógnito |
@@ -76,9 +76,9 @@ El orden es sugerido; la fecha que vale es la del aula virtual. Lo que no depend
 
 | Parte | Cómo se escribe | Criterio |
 |---|---|---|
-| **4.1 Las versiones de los extremos de su provincia** | Una frase por versión: de dónde sale y qué hace el método (CMIP6 sin ajustar; CORDEX, dinámico; corrección por *quantile mapping*, estadística; NEX-GDDP, como referencia). Digan con qué observación se corrigió. Adviertan que CORDEX usa modelos de CMIP5 y se compara en 1986–2005 | 3 (b) y (d) |
-| **4.2 Cuánto cambian el Rx1day y el R95p** | Para cada versión, el número frente a la observación, en mm y en %. Digan siempre **cuál observación** (ERA5, CORe o la estación), porque pueden diferir mucho entre sí. Cierren con cuál versión se parece más y por qué | 3 (a) |
-| **4.3 Qué gana y qué arriesga cada método** | Una ventaja y un riesgo de cada uno, apoyados en lo que vieron en 4.2, y cuál conviene para diseñar medidas | 3 (c) |
+| **4.1 Las versiones de los extremos de su provincia** | Una frase por versión: de dónde sale y qué hace el método (CMIP6 sin ajustar; CORDEX, dinámico; corrección por *quantile mapping*, estadística; NEX-GDDP, como referencia). Digan con qué observación se corrigió. Adviertan que CORDEX usa modelos de CMIP5 y se compara en 1986–2005. **Galápagos** no tiene CORDEX ni corrección con las estaciones: ese equipo escribe la razón y no pierde puntos por eso | 3 (b) y (d) |
+| **4.2 Cuánto cambian el Rx1day y el R95p** | La hoja de trabajo como tabla y la figura `RD3_03_g5`: para cada versión, el número frente a la observación, en mm y en %. Digan siempre **cuál observación** usan como juez (las estaciones, o ERA5 en Galápagos) y contrasten con otra, porque pueden diferir mucho. CORDEX va aparte, en 1986–2005. Cierren con cuál versión se parece más y por qué | 3 (a) |
+| **4.3 Qué gana y qué arriesga cada método** | Una ventaja y un riesgo de cada uno, apoyados en lo que vieron en 4.2, y cuál conviene para diseñar medidas. Usen la figura `RD3_03_g4` para mostrar lo que la corrección no arregla | 3 (c) |
 | **5.1 Decisión final** | Digan si **mantienen o cambian** los modelos de la sección 3.6, con qué método trabajarán en la Unidad IV y qué número lo sustenta | 4 (a) |
 | **5.2 Limitaciones e implicaciones** | Al menos tres limitaciones, cada una con su consecuencia (periodo, una estación, el reanálisis como «observación», CORDEX forzado por CMIP5), y qué significa el resultado para la amenaza y las medidas del capítulo 2 | 4 (b) y (c) |
 | **5.3 Resolución de un problema complejo** | Una de las tres situaciones de la [sección 4](#4-resolución-de-un-problema-complejo-habilidad-blanda), con cinco subtítulos (hasta 2 páginas) | 6 |
@@ -240,7 +240,7 @@ Ocho criterios de **1,00 punto** cada uno, con cinco niveles de logro. La nota s
 |---|---|---|---|---|---|
 | **1. Fundamento y simulación histórica** (introducción y secciones 1 y 2) | (a) el modelo más simple explicado con los números del registro (CO₂, retroalimentaciones, inercia y Rx1day con sus supuestos); (b) los modelos CMIP6 descritos (centro, resolución); (c) su ciclo anual y su climatología 1995–2014 comparados con la observación con números; (d) una causa física de los errores | Falta uno, o la lectura es general sin cifras | Faltan dos o tres, o figuras sin lectura, o presenta el 3,00 °C de E2 como un descubrimiento | Solo figuras o tablas copiadas | No se presenta |
 | **2. Evaluación de los modelos** (sección 3) | (a) las métricas en las medias (sesgo, RMSE, correlación) sobre la climatología 1995–2014, con su fórmula y su unidad; (b) los extremos (Rx1day, R95p, CDD) de los modelos comparados con ERA5 y CORe en 1995–2014, con números y con la advertencia de escala (celda frente a estación); (c) el factor de El Niño de cada modelo, calculado con **sus propios** años de El Niño, frente al observado; (d) el ranking para la amenaza explicado y contrastado con el de las medias; (e) distingue el error de un modelo de la dispersión entre modelos, con un número de cada uno | Falta uno de los elementos (a) a (e), o uno está sin interpretar | Faltan dos o tres elementos (por ejemplo, solo las medias); o lee una correlación alta como «sin error»; o usa los años de El Niño observados para el modelo | Solo la tabla o el ranking | No se presenta |
-| **3. Downscaling y corrección de sesgo** (sección 4; `RD3_03`, paso 4 de la práctica) | (a) las tres versiones (CMIP6 sin ajustar, CORDEX y corrección con la estación, o con ERA5 si su provincia no la tiene) y NEX-GDDP comparadas con la observación, con números, en el Rx1day y el R95p; (b) explica qué hace cada método; (c) qué gana y qué arriesga cada uno (por ejemplo, que la corrección de sesgo no arregla un ciclo anual mal simulado); (d) advierte que CORDEX está forzado por modelos de CMIP5 y que sus corridas históricas terminan en 2005 (se compara 1986–2005) | Falta uno: por ejemplo, un método sin interpretar o sin la advertencia sobre CORDEX | Faltan dos o tres, o presenta las versiones sin decir cuál se parece más a la observación ni por qué | Solo las figuras | No se presenta |
+| **3. Downscaling y corrección de sesgo** (sección 4; `RD3_03`, paso 4 de la práctica) | (a) las tres versiones (CMIP6 sin ajustar, CORDEX y corrección con las estaciones, o con ERA5 en Galápagos) y NEX-GDDP comparadas con la observación, diciendo cuál, con números, en el Rx1day y el R95p; (b) explica qué hace cada método; (c) qué gana y qué arriesga cada uno (por ejemplo, que la corrección de sesgo no arregla un ciclo anual mal simulado); (d) advierte que CORDEX está forzado por modelos de CMIP5 y que sus corridas históricas terminan en 2005 (se compara 1986–2005). En Galápagos, que no tiene CORDEX, se escribe la razón y no se descuenta | Falta uno: por ejemplo, un método sin interpretar o sin la advertencia sobre CORDEX | Faltan dos o tres, o presenta las versiones sin decir cuál se parece más a la observación ni por qué | Solo las figuras | No se presenta |
 | **4. Discusión, selección de modelos y conclusiones** (secciones 5.1, 5.2 y 5.4) | (a) elige los modelos y el método para la Unidad IV con criterios explícitos y sus métricas; (b) discute al menos tres limitaciones de su análisis; (c) explica qué implica para la amenaza y las medidas del capítulo 2; (d) las conclusiones responden la pregunta del capítulo | Falta uno (por ejemplo, sin limitaciones o sin el vínculo con el capítulo 2) | Faltan dos o tres, o las conclusiones repiten resultados sin decidir | Afirmaciones generales sin vínculo con su análisis | No se presenta |
 | **5. Forma, reproducibilidad y evidencia de la TAC** (todo el documento; anexos A y B) | (a) figuras y tablas numeradas, con título, unidad y fuente, leídas en el texto; (b) respuestas de los cuadernos integradas; (c) citas APA 7; (d) anexo A con el registro completo; (e) anexo B con métricas, enlaces a los cuadernos de los dos integrantes, lista de archivos y declaración de IA; (f) los números coinciden con los archivos | Falta uno | Faltan dos o tres, o varias figuras sin fuente o unidad | No se puede rastrear de dónde sale cada número | Sin anexos y sin formato mínimo |
 | **6. Habilidad blanda: resolución de problemas complejos** (sección 5.3) | Resuelve una de las tres situaciones con las salidas de `RD3_02`, en las cinco etapas: (a) define el problema con sus números y su restricción; (b) compara al menos tres alternativas distintas, con números que coinciden con sus archivos; (c) decide con criterios y pesos explícitos, muestra la cuenta y comprueba si la decisión se mantiene con pesos iguales; (d) anticipa consecuencias (qué pasa si se equivoca y a quién afecta); (e) dice quién lo aplica, en qué instrumento y cómo comunica la incertidumbre | Falta una de las etapas, o una es débil (por ejemplo, alternativas que no son reales) | Faltan dos o tres etapas, o decide sin criterios explícitos o sin usar su análisis | Respuesta general que serviría para cualquier provincia | No presenta la sección 5.3 |
